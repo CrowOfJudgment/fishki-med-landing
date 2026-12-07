@@ -1,8 +1,8 @@
 "use client";
 
-import Image from "next/image";
 import { LANDING_DETAILS } from "@/lib/landing-screenshots";
 import { useT } from "@/lib/i18n-context";
+import { CroppedScreenshot } from "./study-screenshot-details";
 
 const iconPaths = [
   "M12 19h8M16 3a2.1 2.1 0 0 1 3 3L8 17l-4 1 1-4Z M14 5l3 3",
@@ -90,12 +90,12 @@ export default function Problem() {
               )}
             </ol>
           </div>
-          <div className="mx-auto w-full max-w-[25rem] overflow-hidden rounded-[1.75rem] border border-[#B9DDD5] bg-white shadow-sm xl:max-w-[28rem]">
-            <Image
-              {...LANDING_DETAILS.todayPlan}
+          <div className="mx-auto w-full max-w-[25rem] xl:max-w-[28rem]">
+            <CroppedScreenshot
+              screenshot={LANDING_DETAILS.todayPlan}
               alt={t.examPlanning.screenshotAlt}
+              crop={{ top: 42, bottom: 9, horizontal: 30 }}
               sizes="(min-width: 1280px) 448px, (min-width: 640px) 400px, calc(100vw - 32px)"
-              className="h-auto w-full"
             />
           </div>
         </div>

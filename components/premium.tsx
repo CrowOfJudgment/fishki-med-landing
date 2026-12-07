@@ -34,28 +34,26 @@ export default function Premium({ pricingRegion }: { pricingRegion: PricingRegio
           <div className="rounded-[22px] border border-[#E8D19C] bg-[#F7EAC8] p-[18px]">
             <h3 className="text-lg font-bold text-[#805C16]">✦ Premium</h3>
             <p className="mt-1.5 text-sm leading-6 text-[#002838]">{copy.summary.paid}</p>
+            <dl className="mt-4 grid w-full max-w-[18rem] grid-cols-2 gap-2 sm:gap-3">
+              <div className="rounded-2xl border border-[#E8D19C] bg-white/70 px-3 py-2.5">
+                <dt className="text-sm font-semibold">{copy.pricing.monthly}</dt>
+                <dd className="mt-1 font-semibold tabular-nums">{formatter.format(prices.monthly)}</dd>
+              </div>
+              <div className="rounded-2xl border border-[#E8D19C] bg-white/70 px-3 py-2.5">
+                <dt className="text-sm font-semibold">{copy.pricing.yearly}</dt>
+                <dd className="mt-1 font-semibold tabular-nums">{formatter.format(prices.yearly)}</dd>
+              </div>
+            </dl>
           </div>
         </div>
 
-        <div>
-          <dl className="mt-6 grid w-full max-w-[18rem] grid-cols-2 gap-2 sm:gap-3">
-            <div className="rounded-2xl border border-[#B9DDD5] bg-[#F4F7F5] px-3 py-2.5">
-              <dt className="text-sm font-semibold">{copy.pricing.monthly}</dt>
-              <dd className="mt-1 font-semibold tabular-nums">{formatter.format(prices.monthly)}</dd>
-            </div>
-            <div className="rounded-2xl border border-[#B9DDD5] bg-[#F4F7F5] px-3 py-2.5">
-              <dt className="text-sm font-semibold">{copy.pricing.yearly}</dt>
-              <dd className="mt-1 font-semibold tabular-nums">{formatter.format(prices.yearly)}</dd>
-            </div>
-          </dl>
-          <div className="mt-5 flex flex-wrap items-center gap-x-5 gap-y-2">
-            <a href={APP_STORE_URL} data-analytics-click="app_store" data-analytics-section="premium"
-              className="inline-flex min-h-11 items-center rounded-full bg-[#0F766E] px-5 text-sm font-semibold text-white hover:bg-[#002838]">{t.hero.appStore}</a>
-            <Link href={localizedPath(PLANS_PATH, locale)} data-analytics-click="premium_navigation" data-analytics-section="premium"
-              className="inline-flex min-h-11 items-center text-sm font-semibold text-[#0F766E] underline underline-offset-2">{copy.comparePlans}</Link>
-            <Link href={localizedPath("/premium-terms", locale)} data-analytics-click="premium_terms" data-analytics-section="premium"
-              className="inline-flex min-h-11 items-center text-sm font-semibold text-[#0F766E] underline underline-offset-2">{t.footer.premiumTerms}</Link>
-          </div>
+        <div className="mt-5 flex flex-wrap items-center gap-x-5 gap-y-2">
+          <a href={APP_STORE_URL} data-analytics-click="app_store" data-analytics-section="premium"
+            className="inline-flex min-h-11 items-center rounded-full bg-[#0F766E] px-5 text-sm font-semibold text-white hover:bg-[#002838]">{t.hero.appStore}</a>
+          <Link href={localizedPath(PLANS_PATH, locale)} data-analytics-click="premium_navigation" data-analytics-section="premium"
+            className="inline-flex min-h-11 items-center text-sm font-semibold text-[#0F766E] underline underline-offset-2">{copy.comparePlans}</Link>
+          <Link href={localizedPath("/premium-terms", locale)} data-analytics-click="premium_terms" data-analytics-section="premium"
+            className="inline-flex min-h-11 items-center text-sm font-semibold text-[#0F766E] underline underline-offset-2">{t.footer.premiumTerms}</Link>
         </div>
       </div>
     </section>
