@@ -7,20 +7,20 @@ const imageClass = "h-auto w-full rounded-2xl border border-[#B9DDD5] bg-white s
 export function StudySetup({ copy }: { copy: Messages["screenshotDetails"]["setup"] }) {
   return (
     <section aria-labelledby="study-setup-title" className="py-8 sm:py-12">
-      <div className="mx-auto max-w-6xl px-4 sm:px-6">
-        <div className="grid items-center gap-6 rounded-[2rem] border border-[#B9DDD5] bg-[#E7F1EE] p-5 sm:p-8 lg:grid-cols-[1.4fr_1fr] lg:gap-10">
+      <div className="mx-auto max-w-6xl px-4 sm:px-6 xl:max-w-7xl">
+        <div className="grid items-center gap-6 rounded-[2rem] border border-[#B9DDD5] bg-[#E7F1EE] p-5 sm:p-8 lg:grid-cols-[minmax(0,1.2fr)_minmax(0,1fr)] lg:gap-10">
           <div className="mx-auto w-full max-w-[36rem]">
             <h2 id="study-setup-title" className="text-balance font-display text-3xl font-semibold leading-tight text-[#002838] sm:text-4xl">
               {copy.title}
             </h2>
             <p className="mb-5 mt-3 max-w-prose leading-7 text-[#274D53]">{copy.description}</p>
             <Image {...LANDING_DETAILS.decks} alt={copy.decks}
-              sizes="(min-width: 1024px) 540px, (min-width: 640px) 576px, calc(100vw - 72px)"
+              sizes="(min-width: 1280px) 576px, (min-width: 1024px) min(576px, calc(54.55vw - 84px)), (min-width: 640px) 576px, calc(100vw - 74px)"
               className={imageClass} />
           </div>
-          <div className="mx-auto w-full max-w-[20rem]">
+          <div className="mx-auto w-full max-w-[20rem] lg:max-w-none">
             <Image {...LANDING_DETAILS.studyMode} alt={copy.studyMode}
-              sizes="(min-width: 400px) 320px, calc(100vw - 72px)"
+              sizes="(min-width: 1280px) 512px, (min-width: 1152px) 454px, (min-width: 1024px) calc(45.45vw - 70px), (min-width: 394px) 320px, calc(100vw - 74px)"
               className={imageClass} />
           </div>
         </div>
