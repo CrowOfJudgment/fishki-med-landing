@@ -145,66 +145,94 @@ export default function ProductShowcaseSection() {
             >
               ›
             </button>
-            <button type="button" onClick={() => setPaused((value) => !value)}
-              className="min-h-11 rounded-full px-3 text-xs font-semibold text-[#0F766E] underline underline-offset-2">
-              {paused ? controls.play : controls.pause}
+            <button
+              type="button"
+              onClick={() => setPaused((value) => !value)}
+              className="grid min-h-11 place-items-center rounded-full px-3 text-xs font-semibold text-[#0F766E] underline underline-offset-2"
+            >
+              <span className={`col-start-1 row-start-1 ${paused ? "" : "invisible"}`}>
+                {controls.play}
+              </span>
+              <span className={`col-start-1 row-start-1 ${paused ? "invisible" : ""}`}>
+                {controls.pause}
+              </span>
             </button>
           </div>
 
           <div aria-live={rotating ? "off" : "polite"} className="relative grid items-center gap-8 px-5 pb-8 pt-5 sm:px-9 sm:pb-10 lg:min-h-[760px] lg:grid-cols-[0.85fr_1.15fr] lg:gap-12 lg:px-14 lg:pb-12">
-            <div
-              key={`copy-${screen.number}`}
-              className="order-2 pb-2 text-center motion-safe:animate-[demo-in_280ms_ease-out] lg:order-1 lg:pb-0 lg:text-left"
-            >
-              <span className="inline-flex rounded-full border border-[#B9DDD5] bg-[#F4F7F5] px-3 py-1.5 text-[10px] font-bold uppercase tracking-[0.22em] text-[#0F766E]">
-                {screen.label}
-              </span>
-              <h3 className="mx-auto mt-5 max-w-md font-display text-3xl font-semibold leading-tight text-[#002838] sm:text-4xl lg:mx-0">
-                {screen.title}
-              </h3>
-              <p className="mx-auto mt-4 max-w-md text-base leading-7 text-[#274D53] lg:mx-0">
-                {screen.description}
-              </p>
-              {screen.images.length > 1 ? (
-                <div className="mt-5">
-                  <p className="text-xs font-medium text-[#274D53]">
-                    {t.demo.screenshotViews}
-                  </p>
+            {/* Overlapping panels reserve space for the tallest caption at this width. */}
+            <div className="order-2 grid min-w-0 pb-2 text-center lg:order-1 lg:pb-0 lg:text-left">
+              {screens.map((item) => {
+                const isActive = item.key === screen.key;
+
+                return (
                   <div
-                    role="group"
-                    aria-label={t.demo.screenshotViews}
-                    className="mt-2 flex flex-wrap justify-center gap-2 lg:justify-start"
+                    key={item.key}
+                    inert={!isActive}
+                    aria-hidden={!isActive}
+                    className={`col-start-1 row-start-1 motion-safe:transition-opacity ${isActive
+                      ? "opacity-100 motion-safe:delay-150 motion-safe:duration-300 motion-safe:ease-out"
+                      : "opacity-0 motion-safe:duration-150 motion-safe:ease-in"}`}
                   >
-                    {screen.images.map((item, index) => (
-                      <button
-                        key={item.view}
-                        type="button"
-                        aria-pressed={activeView === index}
-                        onClick={() => setActiveView(index)}
-                        className={`min-h-10 rounded-full border px-3 py-2 text-xs font-semibold transition ${activeView === index ? "border-[#0F766E] bg-[#0F766E] text-white" : "border-[#B9DDD5] bg-white/70 text-[#0F766E] hover:bg-white"}`}
-                      >
-                        {t.demo.screenshotViewLabels[item.view]}
-                      </button>
-                    ))}
+                    <span className="inline-flex rounded-full border border-[#B9DDD5] bg-[#F4F7F5] px-3 py-1.5 text-[10px] font-bold uppercase tracking-[0.22em] text-[#0F766E]">
+                      {item.label}
+                    </span>
+                    <h3 className="mx-auto mt-5 max-w-md font-display text-3xl font-semibold leading-tight text-[#002838] sm:text-4xl lg:mx-0">
+                      {item.title}
+                    </h3>
+                    <p className="mx-auto mt-4 max-w-md text-base leading-7 text-[#274D53] lg:mx-0">
+                      {item.description}
+                    </p>
+                    {item.images.length > 1 ? (
+                      <div className="mt-5">
+                        <p className="text-xs font-medium text-[#274D53]">
+                          {t.demo.screenshotViews}
+                        </p>
+                        <div
+                          role="group"
+                          aria-label={t.demo.screenshotViews}
+                          className="mt-2 flex flex-wrap justify-center gap-2 lg:justify-start"
+                        >
+                          {item.images.map((image, index) => (
+                            <button
+                              key={image.view}
+                              type="button"
+                              aria-pressed={isActive && activeView === index}
+                              onClick={() => setActiveView(index)}
+                              className={`min-h-10 rounded-full border px-3 py-2 text-xs font-semibold transition ${isActive && activeView === index ? "border-[#0F766E] bg-[#0F766E] text-white" : "border-[#B9DDD5] bg-white/70 text-[#0F766E] hover:bg-white"}`}
+                            >
+                              {t.demo.screenshotViewLabels[image.view]}
+                            </button>
+                          ))}
+                        </div>
+                      </div>
+                    ) : null}
                   </div>
-                </div>
-              ) : null}
+                );
+              })}
             </div>
 
             <div className="order-1 flex items-center justify-center lg:order-2">
-              <div
-                key={`image-${screen.number}-${screenshot.view}`}
-                className="w-full max-w-[27rem] overflow-hidden rounded-[4.5rem] border-[10px] border-[#0B1418] bg-[#0B1418] shadow-[0_24px_60px_rgba(0,40,56,0.2)] motion-safe:animate-[demo-in_280ms_ease-out]"
-              >
-                <Image
-                  src={screenshot.src}
-                  alt={`${screen.label}: ${t.demo.screenshotViewLabels[screenshot.view]}`}
-                  width={SCREENSHOT_WIDTH}
-                  height={SCREENSHOT_HEIGHT}
-                  sizes="(min-width: 640px) 432px, calc(100vw - 72px)"
-                  className="h-auto w-full select-none rounded-[3.75rem]"
-                  draggable={false}
-                />
+              <div className="w-full max-w-[27rem] overflow-hidden rounded-[4.5rem] border-[10px] border-[#0B1418] bg-[#0B1418] shadow-[0_24px_60px_rgba(0,40,56,0.2)]">
+                <div className="isolate grid overflow-hidden rounded-[3.75rem]">
+                  {screens.flatMap((item) => item.images.map((image) => {
+                    const isActive = image.src === screenshot.src;
+
+                    return (
+                      <Image
+                        key={image.src}
+                        src={image.src}
+                        alt={`${item.label}: ${t.demo.screenshotViewLabels[image.view]}`}
+                        aria-hidden={!isActive}
+                        width={SCREENSHOT_WIDTH}
+                        height={SCREENSHOT_HEIGHT}
+                        sizes="(min-width: 640px) 432px, calc(100vw - 72px)"
+                        className={`col-start-1 row-start-1 h-auto w-full select-none mix-blend-plus-lighter motion-safe:transition-opacity motion-safe:duration-500 motion-safe:ease-in-out ${isActive ? "opacity-100" : "pointer-events-none opacity-0"}`}
+                        draggable={false}
+                      />
+                    );
+                  }))}
+                </div>
               </div>
             </div>
           </div>
