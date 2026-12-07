@@ -1,0 +1,1008 @@
+{
+  "seo": {
+    "title": "Fishki Premium - preorder 12 miesięcy",
+    "description": "Fishki: medyczne fiszki, inteligentne powtórki i plan nauki. Kup preorder 12-miesięcznej subskrypcji Premium od publicznej premiery."
+  },
+  "header": {
+    "problem": "Dlaczego Fishki",
+    "studentVoices": "Głos studentów",
+    "forMedicine": "Dla medycyny",
+    "features": "Funkcje",
+    "how": "Jak to działa",
+    "demo": "Demo",
+    "waitlist": "Aktualności",
+    "cta": "Aktualności",
+    "ctaAria": "Zapisz się na aktualności o Fishki",
+    "preorderCta": "Zamów Premium",
+    "preorderCtaAria": "Przejdź do preorderu rocznej subskrypcji Fishki Premium",
+    "openApp": "Otwórz aplikację",
+    "openAppAria": "Otwórz aplikację webową Fishki",
+    "pricing": "Cena",
+    "examPlanning": "Egzaminy",
+    "faq": "FAQ"
+  },
+  "hero": {
+    "badge": "FISHKI · FISZKI MEDYCZNE",
+    "title": "Mniej czasu na tworzenie fiszek. Więcej na zapamiętywanie.",
+    "subtitle": "Twórz fiszki z tekstem, obrazami i lukami. Inteligentne powtórki i planowanie egzaminów pomogą Ci utrzymać rytm nauki.",
+    "primaryCta": "Zamów Premium",
+    "secondaryCta": "Zobacz Fishki w akcji",
+    "validation": "Premium zaczyna się w dniu publicznej premiery.",
+    "mockup": {
+      "deck": "Farmakologia",
+      "count": "124 fiszki",
+      "newCard": "Nowa fiszka",
+      "frontLabel": "Przód",
+      "front": "Mechanizm działania beta-blokerów",
+      "backLabel": "Tył",
+      "back": "Blokada receptorów β-adrenergicznych",
+      "image": "Dodaj obraz",
+      "gap": "Utwórz lukę",
+      "save": "Zapisz kartę"
+    },
+    "priceBadge": "12 miesięcy Premium"
+  },
+  "problem": {
+    "badge": "Dlaczego Fishki",
+    "heading": "Wszystko, czego potrzebujesz, by tworzyć, pamiętać i przygotować się do egzaminu.",
+    "intro": "Prostota nowoczesnej aplikacji do fiszek, siła powtórek rozłożonych w czasie i plan nauki dopasowany do egzaminów.",
+    "tools": [
+      {
+        "name": "Twórz szybciej",
+        "text": "Bez skomplikowanej konfiguracji. Twórz fiszki z tekstem, obrazami i lukami w prostym, przejrzystym edytorze."
+      },
+      {
+        "name": "Pamiętaj dłużej",
+        "text": "Inteligentny harmonogram FSRS pomaga powtarzać fiszki we właściwym czasie, by poświęcać mniej czasu na to, co już wiesz."
+      },
+      {
+        "name": "Przygotuj się z planem",
+        "text": "Ustaw datę egzaminu, wybierz talie i pozwól Fishki uporządkować naukę z uwzględnieniem terminu."
+      }
+    ]
+  },
+  "features": {
+    "badge": "4 filary",
+    "heading": "Najważniejsze rzeczy bez przeładowania funkcjami.",
+    "intro": "Fishki skupia się na tym, co realnie skraca drogę od materiału z zajęć do aktywnej nauki.",
+    "planned": "Planowane",
+    "offlineHighlight": {
+      "badge": "Offline-first",
+      "heading": "Ucz się wszędzie. Nawet bez Wi-Fi.",
+      "text": "Twoje fiszki i sesje nauki są dostępne offline. Ucz się między zajęciami, w pociągu i wszędzie tam, gdzie jesteś."
+    },
+    "items": [
+      {
+        "icon": "edit",
+        "heading": "Twórz fiszki szybciej",
+        "text": "Dodawaj tekst, obrazy, luki w tekście i najważniejsze informacje z notatek bez przeklikiwania skomplikowanych ustawień."
+      },
+      {
+        "icon": "image",
+        "heading": "Ucz się obrazów, nie tylko tekstu",
+        "text": "Korzystaj z obrazów i zakrywania elementów na obrazkach do anatomii, histologii, schematów i materiałów z zajęć."
+      },
+      {
+        "icon": "reviews",
+        "heading": "Powtarzaj według planu",
+        "text": "Fishki podpowiadają, co warto powtórzyć dzisiaj, żeby materiał nie znikał tuż przed egzaminem."
+      },
+      {
+        "icon": "offline",
+        "heading": "Miej materiały offline",
+        "text": "Twórz fiszki, przeglądaj talie i ucz się także bez internetu. Zmiany zsynchronizują się po odzyskaniu połączenia."
+      }
+    ]
+  },
+  "demo": {
+    "badge": "Podgląd aplikacji",
+    "heading": "Stwórz pierwszą medyczną fiszkę w kilka chwil",
+    "intro": "Wypróbuj interaktywne demo i zobacz, jak łatwo zamienić medyczne notatki w fiszki gotowe do nauki.",
+    "screenLabel": "Interaktywny podgląd",
+    "showcaseBadge": "Jak działa Fishki",
+    "showcaseHeading": "Zobacz, jak wygląda prawdziwa nauka w Fishki",
+    "showcaseIntro": "Poznaj prawdziwą aplikację Fishki — od tworzenia fiszek po codzienne powtórki i planowanie egzaminów.",
+    "playBadge": "Utwórz pierwszą fiszkę",
+    "playHeading": "Wypróbuj demo i stwórz swoją pierwszą fiszkę",
+    "playIntro": "",
+    "stories": {
+      "choose": "Wybierz historyjkę",
+      "guide": "Przewodnik po demo",
+      "completed": "Gotowe. Doszedłeś do ekranu końcowego po nauce.",
+      "items": [
+        {
+          "key": "basic",
+          "title": "Stwórz medyczne fiszki",
+          "description": "Utwórz talię, dodaj dwie klasyczne fiszki i przejdź przez naukę do podsumowania.",
+          "steps": [
+            "Kliknij „Dodaj talię” i utwórz nowy zestaw.",
+            "Dodaj pierwszą klasyczną fiszkę i kliknij „Następna”.",
+            "Dodaj drugą fiszkę i kliknij „Zapisz”, aby wrócić do talii.",
+            "Kliknij „Ucz się” w prawym górnym rogu talii.",
+            "Wybierz szybki tryb nauki i kliknij „Rozpocznij”.",
+            "Przejdź przez fiszki do ekranu podsumowania."
+          ]
+        },
+        {
+          "key": "cloze",
+          "title": "Zamień notatki z farmakologii w fiszki z lukami",
+          "description": "Utwórz talię, dodaj fiszkę z lukami i zakończ krótką sesją nauki.",
+          "steps": [
+            "Kliknij „Dodaj talię” i utwórz nowy zestaw.",
+            "Kliknij „Dodaj fiszkę”.",
+            "Zaznacz fragment tekstu, utwórz lukę i kliknij „Zapisz”.",
+            "Kliknij „Ucz się” w prawym górnym rogu talii.",
+            "Wybierz szybki tryb nauki i kliknij „Rozpocznij”.",
+            "Przejdź przez naukę do ekranu podsumowania."
+          ]
+        },
+        {
+          "key": "study",
+          "title": "Powtórka przed kolokwium",
+          "description": "Rozpocznij naukę z przykładowej talii.",
+          "steps": [
+            "Kliknij „Ucz się” przy jednej z przykładowych talii.",
+            "Wybierz szybki tryb nauki i kliknij „Rozpocznij”.",
+            "Oceniaj kolejne fiszki jako „Umiem” albo „Nie umiem”.",
+            "Na ekranie końcowym wybierz powtórkę lub powrót do talii."
+          ]
+        }
+      ]
+    },
+    "resetInteractive": "Zresetuj interaktywne demo",
+    "carouselControls": {
+      "previous": "Poprzedni ekran",
+      "next": "Następny ekran",
+      "goTo": "Przejdź do ekranu"
+    },
+    "fixedScreens": [
+      {
+        "key": "dailyStudy",
+        "number": "01",
+        "label": "Codzienna nauka",
+        "title": "Twoja codzienna nauka, uporządkowana",
+        "description": "Otwórz Fishki i zobacz, co wymaga dziś Twojej uwagi."
+      },
+      {
+        "key": "editor",
+        "number": "02",
+        "label": "Edytor fiszek",
+        "title": "Twórz fiszki bez komplikacji",
+        "description": "Twórz konkretne fiszki z tekstem i obrazami w prostym, przejrzystym edytorze."
+      },
+      {
+        "key": "cloze",
+        "number": "03",
+        "label": "Fiszki z lukami",
+        "title": "Zamień notatki w aktywne przypominanie",
+        "description": "Zaznacz kluczową frazę i zamień ją w lukę, bez przepisywania tego samego faktu."
+      },
+      {
+        "key": "examPlanner",
+        "number": "04",
+        "label": "Planer egzaminów",
+        "title": "Przygotuj się do każdego egzaminu",
+        "description": "Wybierz datę egzaminu i materiał. Fishki pomoże uporządkować codzienną naukę."
+      },
+      {
+        "key": "smartReview",
+        "number": "05",
+        "label": "Inteligentne powtórki",
+        "title": "Powtarzaj to, co trzeba, wtedy, kiedy trzeba",
+        "description": "Inteligentny harmonogram FSRS pomaga skupić się na fiszkach wymagających powtórki."
+      }
+    ],
+    "tapHint": "Dwa przepływy produktu",
+    "createFlow": "Tworzenie i zarządzanie",
+    "studyFlow": "Nauka z talii",
+    "back": "Wstecz",
+    "next": "Dalej",
+    "startOver": "Zacznij od nowa",
+    "stepOf": "Krok {current} z {total}",
+    "steps": [
+      {
+        "key": "decks",
+        "flow": "create",
+        "nav": "Twoje talie",
+        "title": "Wybierz edycję albo rozpocznij naukę",
+        "description": "Każda talia ma osobną akcję zarządzania kartami i szybkiego rozpoczęcia sesji nauki."
+      },
+      {
+        "key": "type",
+        "flow": "create",
+        "nav": "Wnętrze talii",
+        "title": "Zobacz karty i dodaj kolejną",
+        "description": "Po otwarciu talii widzisz jej fiszki. Pływający przycisk otwiera bezpośrednio edytor nowej karty."
+      },
+      {
+        "key": "editor",
+        "flow": "create",
+        "nav": "Utwórz kartę",
+        "title": "Wpisz pytanie i odpowiedź",
+        "description": "Edytor jest prosty, ale wspiera formatowanie, obrazy i treści potrzebne w nauce medycyny."
+      },
+      {
+        "key": "preview",
+        "flow": "study",
+        "nav": "Wybierz tryb",
+        "title": "Wybierz sposób nauki",
+        "description": "Wybierz swobodną szybką naukę albo inteligentne powtórki wyznaczane przez FSRS. Oba tryby korzystają ze wspólnego postępu."
+      },
+      {
+        "key": "review",
+        "flow": "study",
+        "nav": "Szybka nauka",
+        "title": "Przechodź przez materiał bez zbędnych ocen",
+        "description": "Odwróć fiszkę i wybierz tylko „Umiem” albo „Nie umiem”."
+      },
+      {
+        "key": "result",
+        "flow": "study",
+        "nav": "Podsumowanie",
+        "title": "Zobacz wynik sesji",
+        "description": "Sprawdź opanowanie zestawu i w razie potrzeby powtórz karty wymagające dalszej nauki."
+      }
+    ],
+    "ui": {
+      "decksTitle": "Twoje talie",
+      "decksTab": "Fiszki",
+      "plannerTab": "Nauka",
+      "downloadsTab": "Odkrywaj",
+      "profileTab": "Profil",
+      "addDeck": "Dodaj talię",
+      "searchDecks": "Szukaj talii",
+      "newDeckTitle": "Nowa talia",
+      "deckNameLabel": "Nazwa talii",
+      "deckNamePlaceholder": "np. Immunologia",
+      "cancel": "Anuluj",
+      "createDeck": "Utwórz talię",
+      "backNavigation": "Wstecz",
+      "deckAnatomy": "Anatomia - klatka piersiowa",
+      "deckPharmacology": "Farmakologia - antybiotyki",
+      "deckPathology": "Patologia - zapalenie i martwica",
+      "demoTagThorax": "klatka piersiowa",
+      "demoTagExam": "egzamin",
+      "demoTagAntibiotics": "antybiotyki",
+      "demoTagMechanism": "mechanizm działania",
+      "demoTagInflammation": "zapalenie",
+      "demoTagHistology": "histologia",
+      "demoCardAnatomyOne": "Jakie struktury ograniczają trójkąt osłuchiwania?",
+      "demoCardAnatomyTwo": "Nerw przeponowy pochodzi z segmentów C3-C5.",
+      "demoCardAnatomyThree": "Wskaż przebieg układu bodźcoprzewodzącego serca.",
+      "demoCardAnatomyFour": "Rozpoznaj zakryte elementy układu bodźcoprzewodzącego.",
+      "demoCardAnatomyFive": "Jaka jest kolejność struktur w bruździe żebra?",
+      "demoImageQuestion": "Na którym etapie beta-laktamy hamują syntezę ściany komórkowej bakterii?",
+      "demoOcclusionQuestion": "Rozpoznaj zakryte elementy układu bodźcoprzewodzącego serca.",
+      "demoOcclusionHint": "Odwróć fiszkę, aby odsłonić odpowiedź",
+      "due": "na dziś",
+      "cards": "kart",
+      "addFlashcard": "Dodaj fiszkę",
+      "editDeck": "Edytuj",
+      "studyDeck": "Ucz się",
+      "addCardsBeforeStudy": "Dodaj przynajmniej jedną fiszkę, aby rozpocząć naukę",
+      "deleteCard": "Usuń",
+      "editCardTitle": "Edytuj fiszkę",
+      "deckCardsTitle": "Fiszki w talii",
+      "emptyDeck": "Ta talia nie ma jeszcze fiszek.",
+      "sampleCardOne": "Jakie struktury ograniczają trójkąt osłuchiwania?",
+      "sampleCardTwo": "Z jakich segmentów rdzenia pochodzi nerw przeponowy?",
+      "sampleCardThree": "Jaka jest prawidłowa kolejność pobudzenia serca?",
+      "sampleCardFour": "Rozpoznaj zakryte elementy układu bodźcoprzewodzącego.",
+      "sampleCardFive": "Jaka jest kolejność struktur w bruździe żebra?",
+      "sampleCardAnswerOne": "Mięsień czworoboczny, mięsień najszerszy grzbietu i przyśrodkowy brzeg łopatki.",
+      "sampleCardAnswerTwo": "C3-C5, przede wszystkim C4.",
+      "sampleCardAnswerThree": "Węzeł zatokowo-przedsionkowy, węzeł przedsionkowo-komorowy, pęczek Hisa, odnogi i włókna Purkinjego.",
+      "sampleCardAnswerFour": "Węzeł zatokowo-przedsionkowy oraz układ Hisa-Purkinjego.",
+      "sampleCardAnswerFive": "Od góry: żyła, tętnica i nerw międzyżebrowy.",
+      "sampleCardSix": "Przestrzenie anatomiczne pachy",
+      "sampleCardSeven": "Unerwienie mięśni ramienia",
+      "sampleCardAnswer": "Przykładowa odpowiedź medyczna",
+      "cardTypeButton": "Wybierz typ fiszki",
+      "typeTitle": "Typ fiszki",
+      "typeSubtitle": "Jak chcesz zapisać tę informację?",
+      "basicType": "Klasyczna fiszka",
+      "basicTypeDesc": "Klasyczna fiszka z przodem i tyłem",
+      "clozeType": "Luki w tekście",
+      "clozeTypeDesc": "Ukryj wybrane fragmenty notatki i odtwarzaj je z pamięci.",
+      "imageType": "Karta obrazkowa",
+      "imageTypeDesc": "Obraz na jednej lub obu stronach",
+      "occlusionType": "Zakrywanie obrazu",
+      "occlusionTypeDesc": "Zakryj elementy na schemacie, zdjęciu lub rycinie i ucz się ich rozpoznawania.",
+      "selectedType": "Wybrany format",
+      "useType": "Użyj tego typu",
+      "editorTitle": "Nowa fiszka",
+      "front": "Przód",
+      "back": "Tył",
+      "frontText": "Jaki nerw unerwia przeponę?",
+      "backText": "Nerw przeponowy - C3, C4, C5.",
+      "note": "Notatka",
+      "clozeBefore": "Przepona jest unerwiona przez",
+      "clozeTermOne": "nerw przeponowy",
+      "clozeMiddle": "wychodzący z segmentów",
+      "clozeTermTwo": "C3-C5",
+      "clozeQuestion": "Przepona jest unerwiona przez […] wychodzący z segmentów […].",
+      "clozeAnswer": "nerw przeponowy · C3-C5",
+      "imageArea": "Miejsce na obraz medyczny",
+      "addImage": "Dodaj obraz",
+      "removeImage": "Usuń obraz",
+      "formatText": "Formatuj tekst",
+      "addCloze": "Dodaj lukę w tekście",
+      "addOcclusion": "Dodaj zakrywanie obrazu",
+      "clozeActive": "Luka",
+      "clozeActivePlural": "Luki",
+      "medicalImage": "Obraz medyczny",
+      "uploadedImage": "Dodany obraz",
+      "drawOcclusionHint": "Przeciągnij palcem, aby zasłonić fragment",
+      "clearOcclusions": "Wyczyść",
+      "formatHint": "Pogrubienie, lista i wyróżnienie",
+      "save": "Zapisz i podejrzyj",
+      "previewAction": "Podgląd",
+      "saveAndNext": "Zapisz i następna",
+      "nextCard": "Następna",
+      "saveChanges": "Zapisz",
+      "editCard": "Wróć do edycji",
+      "closeEditor": "Zamknij edytor",
+      "closePreview": "Zamknij podgląd",
+      "closeStudy": "Zakończ naukę",
+      "quickEditCard": "Szybka edycja fiszki",
+      "flipCard": "Obróć fiszkę",
+      "tapForBack": "Dotknij fiszki, aby zobaczyć tył",
+      "tapForFront": "Dotknij fiszki, aby wrócić na przód",
+      "untitledCard": "Fiszka bez tytułu",
+      "previewTitle": "Podgląd fiszki",
+      "chooseStudyMode": "Wybierz tryb nauki",
+      "availableNow": "Dostępne",
+      "quickStudyTitle": "Szybka nauka",
+      "quickStudyDescription": "Błyskawiczna sesja z prostą oceną „Umiem / Nie umiem”. Idealna przed kolokwium lub po wykładzie.",
+      "quickStudyInfo": "Informacje o szybkiej nauce",
+      "cardDirection": "Kierunek fiszek",
+      "frontToBack": "Przód → tył",
+      "backToFront": "Tył → przód",
+      "mixedDirection": "Mieszany",
+      "startQuickStudy": "Rozpocznij szybką naukę",
+      "start": "Rozpocznij",
+      "smartStudyTitle": "Inteligentne powtórki",
+      "smartStudyDescription": "Inteligentny harmonogram powtórek do długoterminowego zapamiętywania dużej ilości materiału.",
+      "smartStudyInfo": "Informacje o inteligentnych powtórkach",
+      "sessionSummary": "Podsumowanie sesji",
+      "sessionDone": "Sesja zakończona",
+      "reviewedCards": "Fiszki",
+      "toRepeat": "Nie umiem",
+      "repeatUnknown": "Powtórz karty do utrwalenia",
+      "repeatAll": "Powtórz wszystko",
+      "backToDecks": "Wróć",
+      "frontSide": "Przód karty",
+      "backSide": "Odpowiedź",
+      "question": "Jaki nerw unerwia przeponę?",
+      "answer": "Nerw przeponowy - C3, C4, C5.",
+      "showAnswer": "Pokaż odpowiedź",
+      "continueReview": "Przejdź do oceny",
+      "reviewTitle": "Pierwsza powtórka",
+      "reviewProgress": "Nowa karta",
+      "smartMode": "Powtórki rozłożone w czasie",
+      "quickMode": "Szybka powtórka",
+      "again": "Jeszcze raz",
+      "hard": "Trudne",
+      "good": "Dobrze",
+      "easy": "Łatwe",
+      "dontKnow": "Nie umiem",
+      "know": "Umiem",
+      "chooseRating": "Jak dobrze pamiętasz odpowiedź?",
+      "resultsTitle": "Fiszka zapisana",
+      "savedTo": "Karta zapisana w talii",
+      "nextReview": "Następna powtórka: jutro",
+      "difficult": "Oznaczono jako trudną",
+      "scheduled": "Powtórka została zaplanowana",
+      "done": "Gotowe",
+      "startOver": "Utwórz kolejną fiszkę",
+      "planExamTitle": "Zaplanuj naukę",
+      "examLabel": "Egzamin",
+      "examName": "Egzamin z anatomii",
+      "examDate": "Data egzaminu",
+      "examDateValue": "24 czerwca",
+      "studyDays": "Czas na naukę",
+      "studyDaysValue": "12 dni",
+      "decksToMaster": "Zestawy do opanowania",
+      "createStudyPlan": "Utwórz plan nauki",
+      "plannerTitle": "Planner",
+      "examCountdown": "12 dni",
+      "today": "Dzisiaj",
+      "todayTotal": "75 fiszek do powtórzenia",
+      "todayAnatomy": "Nowe fiszki z anatomii",
+      "todayPhysiology": "Powtórki z fizjologii",
+      "todayPharmacology": "Trudne fiszki z farmakologii",
+      "plannedForToday": "Zaplanowane na dziś",
+      "startTodayPlan": "Rozpocznij plan na dziś",
+      "plannerChooseExam": "Wybierz egzamin",
+      "plannerChooseDate": "Ustaw datę egzaminu",
+      "plannerChooseDecks": "Wskaż zestawy do opanowania",
+      "plannerChooseDays": "Określ liczbę dni na naukę",
+      "plannerTodayExample": "Przykładowy plan na dziś:",
+      "plannerExampleAnatomy": "40 nowych fiszek z anatomii",
+      "plannerExamplePhysiology": "25 powtórek z fizjologii",
+      "plannerExamplePharmacology": "10 trudnych fiszek z farmakologii"
+    },
+    "postDemoLink": "Chcesz uczyć się skuteczniej? Zamów Premium za {price} →",
+    "screenshotViews": "Widoki ekranu",
+    "screenshotViewLabels": {
+      "dailyStudy": "Codzienna nauka",
+      "editor": "Edytor fiszek",
+      "question": "Pytanie",
+      "answer": "Odpowiedź",
+      "calendar": "Kalendarz",
+      "examDetails": "Szczegóły egzaminu",
+      "again": "Ponownie",
+      "hard": "Trudno",
+      "good": "Dobrze",
+      "easy": "Łatwo"
+    }
+  },
+  "useCases": {
+    "badge": "Stworzone pod medycynę",
+    "heading": "Materiał medyczny rzadko mieści się w jednym zdaniu.",
+    "intro": "Fishki obsługują obrazy, schematy, klasyfikacje i rozbudowane zagadnienia medyczne bez komplikowania tworzenia fiszek.",
+    "items": [
+      {
+        "label": "Anatomia",
+        "title": "Ucz się wizualnie",
+        "text": "Poznawaj struktury anatomiczne dzięki obrazom, schematom i zasłanianiu fragmentów obrazów."
+      },
+      {
+        "label": "Farmakologia",
+        "title": "Opanuj szczegóły",
+        "text": "Zamień mechanizmy działania, wskazania i działania niepożądane w konkretne pytania."
+      },
+      {
+        "label": "Egzaminy",
+        "title": "Połącz całą wiedzę",
+        "text": "Uporządkuj materiał z wielu przedmiotów i przygotuj się do kolejnego egzaminu."
+      }
+    ]
+  },
+  "howItWorks": {
+    "badge": "Jak to działa",
+    "heading": "Prosty rytm nauki, bez ustawiania systemu od zera.",
+    "steps": [
+      {
+        "number": "01",
+        "title": "Twórz własne karty w kilka sekund.",
+        "text": "Wpisz pytanie i odpowiedź, dodaj obraz albo zaznacz fragment tekstu jako lukę."
+      },
+      {
+        "number": "02",
+        "title": "Wybierz szybki tryb lub powtórki rozłożone w czasie.",
+        "text": "Powtarzaj po swojemu przed wejściówką albo pozwól systemowi zaplanować naukę długoterminową."
+      },
+      {
+        "number": "03",
+        "title": "Śledź trudne karty i przygotuj się do egzaminu.",
+        "text": "Wracaj do błędów, ustaw datę egzaminu i kontroluj rozmiar każdej sesji."
+      }
+    ]
+  },
+  "cta": {
+    "badge": "Aktualności",
+    "title": "Jeszcze nie chcesz zamawiać?",
+    "subtitle": "Otrzymuj informacje o premierze Fishki, nowych funkcjach i dostępności. Bez zobowiązań.",
+    "benefits": [
+      "Informacje o nowych wersjach bety",
+      "Konkretne aktualizacje o produkcie i platformach",
+      "Bez spamu i bez zobowiązań"
+    ],
+    "cta": "Zapisz mnie na aktualności",
+    "formNote": "Jeśli chcesz otrzymywać tylko informacje o rozwoju Fishki, zapisz się na aktualności. Preorder rocznej subskrypcji Premium kupisz poniżej.",
+    "preorderLink": "Kup preorder Premium",
+    "preorderAria": "Przejdź do preorderu rocznej subskrypcji Fishki Premium",
+    "emailLabel": "Twój adres e-mail",
+    "submitLabel": "Powiadom mnie",
+    "privacyNote": "Bez spamu. Możesz wypisać się w każdej chwili."
+  },
+  "proof": {
+    "badge": "TWORZONE ZE STUDENTAMI MEDYCYNY",
+    "heading": "Tworzone z uwzględnieniem opinii studentów medycyny.",
+    "description": "Rozmawialiśmy ze studentami medycyny o tym, co spowalnia ich naukę. Ich opinie pomogły ukształtować tworzenie fiszek, inteligentne powtórki i naukę offline w Fishki.",
+    "facts": ["Konsultacje ze studentami medycyny", "Trwają prywatne testy"]
+  },
+  "preorder": {
+    "badge": "Preorder rocznej subskrypcji",
+    "title": "12 miesięcy Fishki Premium za 69 zł",
+    "pricing": {
+      "pl": {
+        "title": "Zamów pełny rok Fishki Premium za 69 zł.",
+        "value": "69 zł",
+        "note": "Jednorazowa płatność za 12 miesięcy Premium od publicznej premiery. Planowana cena po premierze to 149 zł rocznie. Obowiązuje gwarancja zwrotu.",
+        "comparison": "69 zł za rok Premium w preorderze zamiast planowanych 149 zł rocznie",
+        "plannedAnnual": "Planowana cena roczna po premierze: 149 zł",
+        "savings": "54% poniżej planowanej ceny rocznej"
+      },
+      "eu": {
+        "title": "Zamów pełny rok Fishki Premium za 16,99 €.",
+        "value": "16,99 €",
+        "note": "Jednorazowa płatność za 12 miesięcy Premium od publicznej premiery. Planowana cena po premierze to 49,99 € rocznie. Obowiązuje gwarancja zwrotu.",
+        "comparison": "16,99 € za rok Premium w preorderze zamiast planowanych 49,99 € rocznie",
+        "plannedAnnual": "Planowana cena roczna po premierze: 49,99 €",
+        "savings": "66% poniżej planowanej ceny rocznej"
+      },
+      "us": {
+        "title": "Zamów pełny rok Fishki Premium za 18,99 USD.",
+        "value": "18,99 USD",
+        "note": "Jednorazowa płatność za 12 miesięcy Premium od publicznej premiery. Planowana cena po premierze to 59,99 USD rocznie. Obowiązuje gwarancja zwrotu.",
+        "comparison": "18,99 USD za rok Premium w preorderze zamiast planowanych 59,99 USD rocznie",
+        "plannedAnnual": "Planowana cena roczna po premierze: 59,99 USD",
+        "savings": "68% poniżej planowanej ceny rocznej"
+      }
+    },
+    "subtitle": "Zamów dziś 12 miesięcy Premium. Subskrypcja rozpocznie się w dniu publicznej premiery — bez automatycznego odnawiania.",
+    "deliveryGuaranteeLabel": "Gwarancja premiery",
+    "deliveryGuarantee": "Jeśli Fishki nie zostaną publicznie udostępnione do 31 marca 2027 roku, możesz zażądać pełnego zwrotu w ciągu dwóch miesięcy od tej daty.",
+    "includes": [
+      "12 miesięcy Fishki Premium",
+      "Od dnia publicznej premiery",
+      "Jednorazowa płatność, bez automatycznego odnawiania",
+      "Gwarancja zwrotu w razie braku premiery"
+    ],
+    "placeholderLabel": "Kup preorder 12 miesięcy Premium",
+    "fullNameLabel": "Imię i nazwisko",
+    "emailLabel": "E-mail",
+    "accountEmailHint": "Podaj ten sam adres e-mail podczas tworzenia konta Fishki. Powiążemy z nim zakup Premium.",
+    "formSaveError": "Nie udało się zapisać danych. Spróbuj ponownie - nie przekierujemy Cię do płatności, dopóki zgłoszenie nie zostanie bezpiecznie zapisane.",
+    "purchaseConsentBefore": "Akceptuję ",
+    "termsLink": "Regulamin sprzedaży preorderu Fishki Premium",
+    "purchaseConsentAfter": ".",
+    "documentsConsentBefore": "Zapoznałem/am się z ",
+    "termsOfUseLink": "Warunkami użytkowania",
+    "documentsConsentAfter": ".",
+    "privacyConsentBefore": "Zapoznałem/am się z ",
+    "privacyLink": "Polityką prywatności",
+    "privacyConsentAfter": ".",
+    "buyCta": "Kup preorder Premium",
+    "buyWithBlik": "Kup preorder przez BLIK lub szybki przelew",
+    "buyWithCard": "Zamów Premium",
+    "alreadyPurchasedError": "Ten adres e-mail ma już przypisany zakup preorderu Fishki Premium.",
+    "paymentProcessingError": "Płatność dla tego adresu e-mail została już przyjęta i jest właśnie przetwarzana.",
+    "buyCtaDisabled": "Wpisz imię i nazwisko oraz poprawny adres e-mail, a następnie zaznacz wymagane zgody.",
+    "redirecting": "Przygotowujemy bezpieczną płatność…",
+    "readTerms": "Przeczytaj warunki zakupu",
+    "faq": [
+      {
+        "question": "Co dokładnie kupuję?",
+        "answer": "Preorder 12-miesięcznej subskrypcji Fishki Premium. Okres Premium rozpocznie się w dniu publicznej premiery aplikacji."
+      },
+      {
+        "question": "Czy płacę za dostęp do bety?",
+        "answer": "Nie. Zamknięte testy beta są bezpłatne i opcjonalne. Fishki może zaprosić klientów preorderu przed premierą, ale zakup nie gwarantuje zaproszenia."
+      },
+      {
+        "question": "Czy subskrypcja odnowi się automatycznie?",
+        "answer": "Nie. To jednorazowa płatność za 12 miesięcy Premium od publicznej premiery; preorder nie odnawia się automatycznie."
+      },
+      {
+        "question": "Co, jeśli premiera się opóźni?",
+        "answer": "Jeśli Fishki nie wystartują publicznie do 31 marca 2027 roku, możesz zażądać pełnego zwrotu w ciągu kolejnych dwóch miesięcy. Jako konsument masz też 14 dni na odstąpienie od umowy bez podawania przyczyny."
+      },
+      {
+        "question": "Kiedy Fishki będzie dostępne publicznie?",
+        "answer": "Planujemy publiczną premierę do końca 2026 roku. To szacowany termin, który może się zmienić."
+      },
+      {
+        "question": "Czy mogę otrzymać zwrot?",
+        "answer": "Konsumentom przysługują ustawowe prawa, w tym prawo do odstąpienia od umowy. Pełne warunki i procedurę zwrotu znajdziesz w Regulaminie preorderu i sprzedaży."
+      }
+    ],
+    "faqTitle": "Najczęstsze pytania",
+    "expectedLaunch": "Planowana premiera: do końca 2026 roku",
+    "formSummary": "Zapłać raz dzisiaj. Twoje 12 miesięcy Premium rozpocznie się w dniu publicznej premiery Fishki.",
+    "paymentNote": "Jednorazowa płatność"
+  },
+  "footer": {
+    "tagline": "Proste tworzenie fiszek i poważny system powtórek dla studentów medycyny.",
+    "product": "Produkt",
+    "features": "Funkcje",
+    "how": "Jak to działa",
+    "demo": "Demo",
+    "waitlist": "Aktualności",
+    "social": "Kontakt",
+    "copyright": "Tworzone z myślą o studentach medycyny.",
+    "terms": "Warunki użytkowania",
+    "privacy": "Polityka prywatności",
+    "preorderTerms": "Warunki preorderu",
+    "deleteAccount": "Usuń konto",
+    "contactPlaceholder": "support@fishki-med.com"
+  },
+  "deleteAccount": {
+    "badge": "Konto i dane",
+    "title": "Usuń swoje konto Fishki",
+    "request": "Możesz poprosić o usunięcie swojego konta Fishki i powiązanych danych, pisząc na adres",
+    "emailHint": "Wyślij prośbę z adresu e-mail powiązanego z Twoim kontem Fishki.",
+    "deletion": "Po usunięciu konta Twoje konto i powiązane dane Fishki, w tym talie, fiszki i historia nauki, zostaną trwale usunięte. Tej operacji nie można cofnąć.",
+    "retention": "Niektóre dokumenty mogą być przechowywane, jeśli wymagają tego przepisy prawa lub jest to niezbędne do ustalenia, dochodzenia lub obrony roszczeń, zgodnie z naszą Polityką prywatności.",
+    "privacyLink": "Polityka prywatności",
+    "emailSubject": "Prośba o usunięcie konta Fishki"
+  },
+  "preorderThankYou": {
+    "badge": "Zamówienie preorderu przyjęte",
+    "title": "Dziękujemy za preorder Fishki Premium!",
+    "body": "Operator płatności przekazuje nam teraz potwierdzenie transakcji. Po jego otrzymaniu przypiszemy do podanego adresu e-mail 12 miesięcy Fishki Premium, liczone od dnia publicznej premiery.",
+    "accountHint": "Podczas tworzenia konta Fishki użyj adresu e-mail podanego przy zakupie. Przed premierą możemy dodatkowo zaprosić Cię bezpłatnie do zamkniętych testów beta; zaproszenie jest opcjonalne i nie wpływa na zakupione Premium.",
+    "receiptHint": "Potwierdzenie płatności lub rachunek otrzymasz od operatora płatności. Nie jest to potwierdzenie zaproszenia do bety.",
+    "back": "Wróć na stronę główną"
+  },
+  "terms": {
+    "back": "Wróć na stronę główną",
+    "badge": "Dokument",
+    "title": "Warunki użytkowania",
+    "intro": "To statyczna strona przygotowana pod warunki użytkowania Fishki. Wklej tutaj docelowy regulamin, gdy będzie gotowy.",
+    "placeholderTitle": "Miejsce na treść warunków",
+    "placeholderText": "Tutaj możesz wkleić pełne warunki użytkowania, zasady preorderu, informacje o zwrotach i pozostałe postanowienia. Ten tekst jest placeholderem i nie stanowi porady prawnej."
+  },
+  "preorderTerms": {
+    "back": "Wróć do preorderu",
+    "badge": "Regulamin preorderu",
+    "title": "Regulamin sprzedaży preorderu 12-miesięcznej subskrypcji Fishki Premium",
+    "lastUpdated": "Ostatnia aktualizacja: 28.09.2026 r.",
+    "intro": "",
+    "sections": [
+      {
+        "title": "1. Sprzedawca",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Sprzedawcą preorderu 12-miesięcznej subskrypcji Fishki Premium jest:"
+          },
+          {
+            "type": "paragraph",
+            "text": "Mateusz Buczak, osoba fizyczna prowadząca działalność nierejestrowaną"
+          },
+          {
+            "type": "paragraph",
+            "text": "Adres: ul. Ks. Alojzego Koziełka 106, 44-190 Knurów"
+          },
+          {
+            "type": "paragraph",
+            "text": "E-mail kontaktowy: support@fishki-med.com"
+          },
+          {
+            "type": "paragraph",
+            "text": "Dalej: „Sprzedawca”."
+          }
+        ]
+      },
+      {
+        "title": "2. Czym jest Fishki",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Fishki to aplikacja edukacyjna tworzona z myślą o studentach medycyny. Jej celem jest ułatwienie tworzenia fiszek, nauki z powtórkami, pracy z materiałami graficznymi oraz planowania nauki do kolokwiów, egzaminów i egzaminów końcowych."
+          },
+          {
+            "type": "paragraph",
+            "text": "Fishki jest produktem w trakcie tworzenia. Przedmiotem umowy jest preorder rocznej subskrypcji Fishki Premium, a nie dostęp do wersji testowej ani zakup gotowej aplikacji w dniu płatności."
+          }
+        ]
+      },
+      {
+        "title": "3. Przedmiot umowy i dodatkowe testy beta",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Przedmiotem umowy jest preorder 12-miesięcznej subskrypcji Fishki Premium. Okres subskrypcji rozpoczyna się w dniu publicznej premiery aplikacji, rozumianej jako udostępnienie Fishki wszystkim użytkownikom. Zakup nie uruchamia płatnego okresu Premium przed tą datą."
+          },
+          {
+            "type": "paragraph",
+            "text": "Kupujący płaci jednorazowo za jeden 12-miesięczny okres Premium. Preorder nie odnawia się automatycznie i nie powoduje kolejnych płatności."
+          },
+          {
+            "type": "paragraph",
+            "text": "Przed publiczną premierą Sprzedawca może dodatkowo zaprosić kupującego do bezpłatnych, zamkniętych testów beta na wybranej platformie. Udział jest dobrowolny, zależy od dostępności zaproszeń i nie jest przedmiotem sprzedaży ani warunkiem rozpoczęcia lub zachowania subskrypcji Premium. Zakup preorderu nie gwarantuje zaproszenia do testów beta."
+          },
+          {
+            "type": "paragraph",
+            "text": "Brak zaproszenia, rezygnacja z testów lub zakończenie testów nie skracają zakupionego okresu 12 miesięcy Premium od publicznej premiery."
+          }
+        ]
+      },
+      {
+        "title": "4. Cena preorderu",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Cena preorderu zależy od regionu użytkownika i wynosi: 69 PLN w Polsce, 16,99 EUR w Europie poza Polską albo 18,99 USD w USA i pozostałych krajach."
+          },
+          {
+            "type": "paragraph",
+            "text": "Planowana cena rocznego dostępu po publicznym uruchomieniu aplikacji wynosi odpowiednio: 149 PLN w Polsce, 49,99 EUR w Europie poza Polską albo 59,99 USD w USA i pozostałych krajach."
+          },
+          {
+            "type": "paragraph",
+            "text": "Jest to jednorazowa płatność wyłącznie za preorder 12-miesięcznej subskrypcji Fishki Premium. Ewentualne zaproszenie do testów beta jest bezpłatne."
+          },
+          {
+            "type": "paragraph",
+            "text": "Sprzedawca może w przyszłości zmienić cenę preorderu lub zakończyć jego sprzedaż. Zmiana ceny nie wpływa na osoby, które kupiły preorder przed zmianą."
+          }
+        ]
+      },
+      {
+        "title": "5. Publiczna premiera i początek subskrypcji",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Publiczna premiera Fishki jest planowana do końca 2026 roku. W tym dniu rozpocznie się zakupiony 12-miesięczny okres Fishki Premium."
+          },
+          {
+            "type": "paragraph",
+            "text": "Przez pełną wersję aplikacji rozumie się jej publiczne udostępnienie wszystkim użytkownikom. Określenie to nie oznacza gwarancji wdrożenia konkretnych funkcji ani niezmienności ich zakresu, ponieważ Fishki będzie nadal rozwijane także po publicznym uruchomieniu."
+          },
+          {
+            "type": "paragraph",
+            "text": "Planowany termin premiery może się zmienić, ponieważ aplikacja jest nadal rozwijana."
+          },
+          {
+            "type": "paragraph",
+            "text": "Jeżeli oficjalna premiera aplikacji nie odbędzie się do 31 marca 2027 roku, każdy kupujący będzie mógł zażądać pełnego zwrotu kwoty zapłaconej za preorder w ciągu dwóch miesięcy od tej daty."
+          }
+        ]
+      },
+      {
+        "title": "6. Planowany rozwój aplikacji",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Planowany zakres rozwoju Fishki obejmuje w szczególności:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "tworzenie talii i fiszek tekstowych,",
+              "dodawanie obrazów,",
+              "fiszki typu cloze deletion,",
+              "podstawowy tryb nauki,",
+              "image occlusion,",
+              "planner powtórek,",
+              "tryb offline dla pobranych materiałów,",
+              "statystyki, import, bibliotekę publiczną i funkcje udostępniania - w późniejszych etapach."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Lista opisuje kierunek rozwoju produktu i nie jest gwarancją wdrożenia każdej funkcji w dniu publicznej premiery. Uprawnienie do korzystania z planu Premium przez 12 miesięcy pozostaje przedmiotem umowy."
+          }
+        ]
+      },
+      {
+        "title": "7. Charakter bezpłatnych testów beta",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Jeśli Sprzedawca zaprosi kupującego do bezpłatnych, zamkniętych testów beta, wersja testowa:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "może zawierać błędy techniczne,",
+              "może mieć ograniczony zakres funkcji,",
+              "może działać niestabilnie,",
+              "może być czasowo niedostępna z powodu prac technicznych,",
+              "może różnić się od makiet, demo, materiałów marketingowych i opisów na stronie,",
+              "może zmieniać się w trakcie rozwoju produktu."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Testy beta mogą być zmieniane lub zakończone przed premierą. Udział w nich nie jest płatnym świadczeniem i nie wpływa na prawa kupującego wynikające z preorderu Premium."
+          }
+        ]
+      },
+      {
+        "title": "8. Jak działa zakup preorderu",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Zakup preorderu następuje przez:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "kliknięcie przycisku zakupu na stronie,",
+              "podanie danych wymaganych do realizacji zakupu,",
+              "zaakceptowanie niniejszego regulaminu,",
+              "dokonanie płatności przez dostępnego operatora płatności."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Po potwierdzeniu płatności kupujący zobaczy komunikat o zamówieniu; operator płatności może przesłać potwierdzenie transakcji na podany adres e-mail. Sprzedawca przekaże informacje o starcie zakupionej subskrypcji Premium przed publiczną premierą lub w jej dniu."
+          },
+          {
+            "type": "paragraph",
+            "text": "Kupujący powinien podać prawdziwy i aktualny adres e-mail, ponieważ będzie on używany do przypisania subskrypcji Premium oraz do komunikacji dotyczącej preorderu, ewentualnych bezpłatnych testów beta, zwrotów i reklamacji."
+          }
+        ]
+      },
+      {
+        "title": "9. Prawo odstąpienia od umowy",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Użytkownik będący konsumentem może odstąpić od umowy w terminie 14 dni od zakupu preorderu bez podawania przyczyny."
+          },
+          {
+            "type": "paragraph",
+            "text": "Aby odstąpić od umowy, należy wysłać wiadomość e-mail na adres:"
+          },
+          {
+            "type": "paragraph",
+            "text": "support@fishki-med.com"
+          },
+          {
+            "type": "paragraph",
+            "text": "Przykładowa treść wiadomości:"
+          },
+          {
+            "type": "quote",
+            "text": "Odstępuję od umowy zakupu preorderu 12-miesięcznej subskrypcji Fishki Premium. Proszę o zwrot płatności.\nAdres e-mail użyty przy zakupie: [adres e-mail]."
+          },
+          {
+            "type": "paragraph",
+            "text": "Zwrot zostanie dokonany przy użyciu tego samego sposobu płatności, którego użyto przy zakupie, chyba że strony uzgodnią inny sposób zwrotu."
+          }
+        ]
+      },
+      {
+        "title": "10. Dodatkowa gwarancja zwrotu",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Niezależnie od ustawowego prawa odstąpienia od umowy, Sprzedawca przyznaje użytkownikowi dodatkowe prawo do zwrotu."
+          },
+          {
+            "type": "paragraph",
+            "text": "Jeżeli oficjalna premiera aplikacji nie odbędzie się do 31 marca 2027 roku, użytkownik może zażądać pełnego zwrotu kwoty zapłaconej za preorder w ciągu dwóch miesięcy od tej daty."
+          },
+          {
+            "type": "paragraph",
+            "text": "Żądanie zwrotu należy wysłać na adres:"
+          },
+          {
+            "type": "paragraph",
+            "text": "support@fishki-med.com"
+          },
+          {
+            "type": "paragraph",
+            "text": "Zwrot obejmuje kwotę faktycznie zapłaconą przez użytkownika za preorder."
+          }
+        ]
+      },
+      {
+        "title": "11. Komunikacja z użytkownikami preorderu",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Sprzedawca może kontaktować się z użytkownikiem w sprawach dotyczących:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "potwierdzenia zakupu,",
+              "rozpoczęcia 12-miesięcznej subskrypcji Premium po publicznej premierze,",
+              "statusu rozwoju Fishki,",
+              "ewentualnego, bezpłatnego zaproszenia do testów beta,",
+              "zbierania opinii,",
+              "reklamacji i zwrotów."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Komunikacja będzie prowadzona na adres e-mail podany przy zakupie."
+          },
+          {
+            "type": "paragraph",
+            "text": "Wiadomości e-mail mogą być dostarczane za pośrednictwem zewnętrznego dostawcy komunikacji e-mail, obecnie Resend."
+          }
+        ]
+      },
+      {
+        "title": "12. Reklamacje",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Użytkownik może złożyć reklamację dotyczącą preorderu lub działania aplikacji, wysyłając wiadomość na adres:"
+          },
+          {
+            "type": "paragraph",
+            "text": "support@fishki-med.com"
+          },
+          {
+            "type": "paragraph",
+            "text": "Reklamacja powinna zawierać:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "adres e-mail użyty przy zakupie,",
+              "opis problemu,",
+              "oczekiwane rozwiązanie."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Sprzedawca odpowie na reklamację w terminie 14 dni od jej otrzymania."
+          }
+        ]
+      },
+      {
+        "title": "13. Dane osobowe",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Dane osobowe użytkownika są przetwarzane w celu obsługi preorderu Premium, płatności, przypisania 12-miesięcznej subskrypcji od publicznej premiery, ewentualnych bezpłatnych zaproszeń do testów beta, komunikacji, zwrotów i reklamacji."
+          },
+          {
+            "type": "paragraph",
+            "text": "Szczegółowe informacje dotyczące przetwarzania danych znajdują się w Polityce prywatności."
+          }
+        ]
+      },
+      {
+        "title": "14. Zmiany regulaminu preorderu",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Sprzedawca może zmienić niniejszy regulamin, w szczególności w przypadku:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "zmiany funkcjonalności aplikacji,",
+              "zmiany operatora płatności,",
+              "zmiany przepisów prawa,",
+              "zmiany danych Sprzedawcy,",
+              "potrzeby doprecyzowania zasad preorderu."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Zmiany nie pogorszą sytuacji użytkowników, którzy kupili preorder przed wejściem zmian w życie, chyba że zmiana wynika z obowiązujących przepisów prawa."
+          }
+        ]
+      },
+      {
+        "title": "15. Postanowienia końcowe",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "W sprawach nieuregulowanych niniejszym regulaminem zastosowanie ma prawo polskie."
+          },
+          {
+            "type": "paragraph",
+            "text": "Kontakt w sprawach preorderu:"
+          },
+          {
+            "type": "paragraph",
+            "text": "support@fishki-med.com"
+          }
+        ]
+      }
+    ]
+  },
+  "examPlanning": {
+    "badge": "INTELIGENTNY PLAN NAUKI",
+    "heading": "Egzamin ma datę. Twoja nauka powinna mieć plan.",
+    "intro": "Podaj datę egzaminu i wybierz talie do opanowania. Otrzymasz dzienny plan nauki, który dopasowuje się do Twoich postępów.",
+    "steps": [
+      {
+        "title": "Wybierz datę egzaminu",
+        "text": "Ustaw termin, do którego się przygotowujesz."
+      },
+      {
+        "title": "Wybierz talie",
+        "text": "Wskaż materiał, którego chcesz się nauczyć."
+      },
+      {
+        "title": "Realizuj dzienny plan",
+        "text": "Sprawdź, czego się uczyć i co powtarzać każdego dnia."
+      }
+    ],
+    "screenshotAlt": "Szczegóły egzaminu z anatomii w Fishki: plan nauki na dziś, prognozowane przypominanie i postęp materiału."
+  }
+}

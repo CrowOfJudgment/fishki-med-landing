@@ -1,6 +1,9 @@
 "use client";
 
 import Link from "next/link";
+import { useLocale } from "@/lib/i18n-context";
+import { localizedPath } from "@/lib/site";
+import LegalText from "./legal-text";
 
 export type LegalBlock =
   | { type: "paragraph"; text: string }
@@ -17,12 +20,14 @@ export type LegalDocumentCopy = {
 };
 
 export default function LegalDocument({ copy }: { copy: LegalDocumentCopy }) {
+  const locale = useLocale();
+
   return (
-    <main className="bg-[#F4F7F5] pb-20 pt-8">
+    <div className="bg-[#F4F7F5] pb-20 pt-8">
       <section className="mx-auto max-w-4xl px-4 sm:px-6">
         <div className="rounded-[2.25rem] border border-[#B9DDD5] bg-white/80 p-6 shadow-[0_24px_70px_rgba(39,77,83,0.08)] backdrop-blur-xl sm:p-10">
           <Link
-            href="/"
+            href={localizedPath("/", locale)}
             className="inline-flex rounded-full border border-[#B9DDD5] bg-[#E7F1EE] px-4 py-2 text-sm font-semibold text-[#0F766E] transition hover:bg-white"
           >
             {copy.back}
@@ -57,7 +62,7 @@ export default function LegalDocument({ copy }: { copy: LegalDocumentCopy }) {
                           key={`${section.title}-list-${index}`}
                           className="list-disc space-y-2 pl-5 text-sm leading-7 text-[#274D53] marker:text-[#0F766E]"
                         >
-                          {block.items.map((item) => <li key={item}>{item}</li>)}
+                          {block.items.map((item) => <li key={item}><LegalText text={item} /></li>)}
                         </ul>
                       );
                     }
@@ -67,11 +72,11 @@ export default function LegalDocument({ copy }: { copy: LegalDocumentCopy }) {
                           key={`${section.title}-quote-${index}`}
                           className="whitespace-pre-line rounded-[1.15rem] border border-[#B9DDD5] bg-white p-4 text-sm leading-7 text-[#274D53]"
                         >
-                          {block.text}
+                          <LegalText text={block.text} />
                         </blockquote>
                       );
                     }
-                    return <p key={`${section.title}-paragraph-${index}`} className="whitespace-pre-line text-sm leading-7 text-[#274D53]">{block.text}</p>;
+                    return <p key={`${section.title}-paragraph-${index}`} className="whitespace-pre-line text-sm leading-7 text-[#274D53]"><LegalText text={block.text} /></p>;
                   })}
                 </div>
               </article>
@@ -79,6 +84,6 @@ export default function LegalDocument({ copy }: { copy: LegalDocumentCopy }) {
           </div>
         </div>
       </section>
-    </main>
+    </div>
   );
 }

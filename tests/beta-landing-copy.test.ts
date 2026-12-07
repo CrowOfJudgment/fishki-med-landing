@@ -1,30 +1,41 @@
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import test from "node:test";
+import { getPricingRegion } from "../lib/pricing-region.ts";
+import { languageAlternates, preferredLocale } from "../lib/site.ts";
 import {
+  LANDING_DETAILS,
   LANDING_SCREENSHOTS,
   SCREENSHOT_WIDTH,
   SCREENSHOT_HEIGHT,
 } from "../lib/landing-screenshots.ts";
 
+test("Premium pricing follows the detected country and always has a currency", () => {
+  assert.equal(getPricingRegion("pl", "en"), "pl");
+  assert.equal(getPricingRegion("DE", "pl"), "eu");
+  assert.equal(getPricingRegion("US", "pl"), "us");
+  assert.equal(getPricingRegion("GB", "pl"), "us");
+  assert.equal(getPricingRegion(null, "pl"), "pl");
+  assert.equal(getPricingRegion(null, "en"), "us");
+});
+
+test("public pages offer stable locale URLs with automatic language at the entry URL", () => {
+  assert.equal(preferredLocale("fr,en-US;q=0.5,pl-PL;q=0.9"), "pl");
+  assert.equal(preferredLocale("pl;q=0,en;q=1"), "en");
+  assert.deepEqual(languageAlternates("/plans"), {
+    en: "/en/plans",
+    pl: "/pl/plans",
+    "x-default": "/plans",
+  });
+});
+
 type LandingMessages = {
-  hero: { badge: string; subtitle: string; validation: string };
+  hero: { iosAvailability: string; androidAvailability: string };
   demo: {
     showcaseIntro: string;
-    steps: Array<{ key: string; description: string }>;
-    fixedScreens: Array<{
-      key: string;
-      label: string;
-      title: string;
-      description: string;
-    }>;
-    ui: Record<string, string>;
+    fixedScreens: Array<{ key: string; label: string; title: string; description: string }>;
   };
-  preorder: {
-    subtitle: string;
-    includes: string[];
-    faq: Array<{ question: string; answer: string }>;
-  };
+  faq: { items: Array<{ question: string; answer: string }> };
 };
 
 function messages(locale: "pl" | "en") {
@@ -36,35 +47,23 @@ function messages(locale: "pl" | "en") {
   ) as LandingMessages;
 }
 
-test("hero explains the launch start without repeated beta promotion", () => {
-  assert.match(messages("en").hero.validation, /public launch/);
-  for (const locale of ["en", "pl"] as const)
-    assert.doesNotMatch(
-      messages(locale).hero.validation,
-      /beta|automatic renewal|automatycznego odnawiania/i,
-    );
+test("hero communicates public iOS availability and closed Android testing", () => {
+  for (const locale of ["en", "pl"] as const) {
+    const { hero } = messages(locale);
+    assert.match(hero.iosAvailability, /App Store/);
+    assert.match(hero.androidAvailability, /closed testing|testy zamknięte/);
+    assert.doesNotMatch(JSON.stringify(hero), /preorder|waitlist|lista oczekujących|beta/i);
+  }
 });
 
-test("English landing copy avoids literal or awkward product phrasing", () => {
-  const source = readFileSync(
-    new URL("../messages/en.json", import.meta.url),
-    "utf8",
-  );
-
-  assert.doesNotMatch(source, /plan your study with you/i);
-  assert.doesNotMatch(source, /comfortable offline study/i);
-  assert.doesNotMatch(source, /covered elements on images/i);
-  assert.doesNotMatch(source, /buy the preorder/i);
-  assert.match(source, /Private testing underway/i);
-});
-
-test("product showcase contains only features available in the beta", () => {
+test("product showcase contains only released features", () => {
   const expectedScreens = [
     "dailyStudy",
     "editor",
     "cloze",
     "examPlanner",
     "smartReview",
+    "imageOcclusion",
   ];
 
   for (const locale of ["pl", "en"] as const) {
@@ -80,63 +79,7 @@ test("product showcase contains only features available in the beta", () => {
   }
 });
 
-test("annual launch prices stay consistent in both locales", () => {
-  const polish = readFileSync(
-    new URL("../messages/pl.json", import.meta.url),
-    "utf8",
-  );
-  const english = readFileSync(
-    new URL("../messages/en.json", import.meta.url),
-    "utf8",
-  );
-
-  assert.match(polish, /49,99 € rocznie/);
-  assert.match(polish, /59,99 USD rocznie/);
-  assert.match(english, /€49\.99 per year/);
-  assert.match(english, /\$59\.99 per year/);
-  assert.doesNotMatch(`${polish}\n${english}`, /€35|35 €|35 EUR|\$40|40 USD/);
-  assert.doesNotMatch(
-    `${polish}\n${english}`,
-    /€129\.99|129,99 €|129,99 EUR|\$149\.99|149,99 USD/,
-  );
-});
-
-test("preorder sells 12 months of Premium and treats beta invitations as free and optional", () => {
-  for (const locale of ["pl", "en"] as const) {
-    const copy = messages(locale) as LandingMessages & {
-      header: { preorderCta: string };
-      preorderThankYou: { title: string; body: string; accountHint: string };
-      preorderTerms: {
-        sections: Array<{ title: string; blocks: Array<{ text?: string }> }>;
-      };
-      preorder: LandingMessages["preorder"] & {
-        pricing: Record<string, { title: string; value: string }>;
-        faq: Array<{ question: string; answer: string }>;
-        buyWithCard: string;
-      };
-    };
-    const offer = JSON.stringify([
-      copy.header.preorderCta,
-      copy.preorder.pricing,
-      copy.preorder.includes,
-      copy.preorder.buyWithCard,
-      copy.preorderThankYou,
-    ]);
-    const subject = JSON.stringify(copy.preorderTerms.sections[2]);
-
-    assert.match(offer, /12 (miesięcy|months).*Premium/i);
-    assert.match(subject, /12-(miesięcznej|month)|12 (miesięcy|months)/i);
-    assert.match(subject, /bezpłatn|free/i);
-    assert.match(subject, /nie gwarantuje|does not guarantee/i);
-    assert.match(copy.preorder.faq[1].answer, /bezpłatn|free/i);
-    assert.doesNotMatch(
-      offer,
-      /dostęp do bety \+|beta access \+|kup dostęp do bety|get beta access|Early Access/i,
-    );
-  }
-});
-
-test("showcase uses real screens and one discreet preorder link", () => {
+test("showcase uses real screens with the Android CTA in dedicated platform navigation", () => {
   const page = readFileSync(
     new URL("../app/(default)/page.tsx", import.meta.url),
     "utf8",
@@ -158,9 +101,8 @@ test("showcase uses real screens and one discreet preorder link", () => {
   assert.doesNotMatch(header, /\/#demo/);
   assert.doesNotMatch(footer, /\/#demo/);
   assert.doesNotMatch(showcaseSection, /DemoAppScreen|PhoneMockup|StaticDemo/);
-  assert.match(showcaseSection, /t\.demo\.postDemoLink/);
-  assert.doesNotMatch(showcaseSection, /href="#waitlist-form"/);
-  assert.match(showcaseSection, /href="#preorder"/);
+  assert.doesNotMatch(showcaseSection, /postDemoLink|ANDROID_SECTION/);
+  assert.doesNotMatch(showcaseSection, /href="#preorder"/);
 });
 
 test("header section links follow the landing page order", () => {
@@ -169,13 +111,10 @@ test("header section links follow the landing page order", () => {
     "utf8",
   );
   const orderedSections = [
-    "/#how-it-works",
-    "/#why-fishki",
-    "/#exam-planning",
-    "/#for-medicine",
-    "/#preorder",
-    "/#waitlist-form",
-    "/#faq",
+    '["#how-it-works"',
+    '["#premium"',
+    '[ANDROID_SECTION',
+    '["#faq"',
   ];
 
   const positions = orderedSections.map((section) => header.indexOf(section));
@@ -197,23 +136,36 @@ test("screenshot introduction describes real app screens without card-count fill
   }
 });
 
-test("landing uses all 12 genuine supplied screenshots shared by both locales", () => {
-  const screenshots = Object.values(LANDING_SCREENSHOTS).flat();
-  assert.equal(screenshots.length, 12);
-  assert.equal(new Set(screenshots.map((item) => item.src)).size, 12);
-  for (const item of screenshots) {
-    const image = readFileSync(
-      new URL(`../public${item.src}`, import.meta.url),
-    );
+function screenshotDimensions(src: string) {
+  const image = readFileSync(new URL(`../public${src}`, import.meta.url));
+  if (src.endsWith(".png")) {
     assert.equal(image.subarray(0, 8).toString("hex"), "89504e470d0a1a0a");
-    assert.equal(image.readUInt32BE(16), SCREENSHOT_WIDTH);
-    assert.equal(image.readUInt32BE(20), SCREENSHOT_HEIGHT);
+    return [image.readUInt32BE(16), image.readUInt32BE(20)];
   }
+
+  assert.equal(image.toString("ascii", 8, 16), "WEBPVP8 ");
+  assert.equal(image.subarray(23, 26).toString("hex"), "9d012a");
+  return [image.readUInt16LE(26) & 0x3fff, image.readUInt16LE(28) & 0x3fff];
+}
+
+test("carousel contains only full iPhone screens, with detail crops outside it", () => {
+  const screenshots = Object.values(LANDING_SCREENSHOTS).flat();
+  assert.equal(new Set(screenshots.map(({ src }) => src)).size, screenshots.length);
+  for (const { src } of screenshots) {
+    assert.match(src, /\/landing\//);
+    assert.deepEqual(screenshotDimensions(src), [SCREENSHOT_WIDTH, SCREENSHOT_HEIGHT]);
+  }
+
+  for (const { src, width, height } of Object.values(LANDING_DETAILS)) {
+    assert.notEqual(height, SCREENSHOT_HEIGHT);
+    assert.deepEqual(screenshotDimensions(src), [width, height]);
+  }
+
   const showcase = readFileSync(
     new URL("../components/product-showcase-section.tsx", import.meta.url),
     "utf8",
   );
-  assert.doesNotMatch(showcase, /useLocale|missingScreenshot/);
+  assert.doesNotMatch(showcase, /storeArtwork|storeScreens|LANDING_DETAILS/);
 });
 
 test("screenshots use one large automatically advancing carousel", () => {
@@ -230,7 +182,8 @@ test("screenshots use one large automatically advancing carousel", () => {
   assert.match(showcaseSection, /rounded-\[4\.5rem\]/);
   assert.match(showcaseSection, /border-\[10px\]/);
   assert.match(showcaseSection, /rounded-\[3\.75rem\]/);
-  assert.match(showcaseSection, /unoptimized/);
+  assert.match(showcaseSection, /prefers-reduced-motion/);
+  assert.match(showcaseSection, /controls\.pause/);
   assert.doesNotMatch(showcaseSection, /xl:grid-cols-5|lg:grid-cols-3/);
 });
 
@@ -240,11 +193,11 @@ test("screenshot documentation covers the supplied real app flows", () => {
     "utf8",
   );
   assert.match(plan, /wyłącznie zrzuty.*działającej aplikacji/is);
-  for (const item of Object.values(LANDING_SCREENSHOTS).flat())
-    assert.ok(plan.includes(item.src.split("/").at(-1)!));
+  const images = [...Object.values(LANDING_SCREENSHOTS).flat(), ...Object.values(LANDING_DETAILS)];
+  for (const { src } of images) assert.ok(plan.includes(src.split("/").at(-1)!));
 });
 
-test("offline section describes only local features present in the beta", () => {
+test("offline section describes local study", () => {
   for (const locale of ["pl", "en"] as const) {
     const source = readFileSync(
       new URL(`../messages/${locale}.json`, import.meta.url),
@@ -257,47 +210,16 @@ test("offline section describes only local features present in the beta", () => 
 });
 
 for (const locale of ["pl", "en"] as const) {
-  test(`${locale} FAQ keeps beta availability clear`, () => {
+  test(`${locale} FAQ covers product availability and free study`, () => {
     const copy = messages(locale);
-    const marketingCopy = [
-      copy.hero.badge,
-      copy.hero.subtitle,
-      copy.preorder.subtitle,
-      ...copy.preorder.faq.map((item: { answer: string }) => item.answer),
-    ].join(" ");
-
-    assert.match(marketingCopy, /beta/i);
-    assert.doesNotMatch(marketingCopy, /prototyp|prototype/i);
-    assert.doesNotMatch(
-      copy.hero.validation,
-      /planowan.{0,20}września|planned for the end of september/i,
-    );
+    assert.doesNotMatch(JSON.stringify(copy.faq), /preorder/i);
+    assert.match(JSON.stringify(copy.faq), /bezpłatn|free/i);
   });
 
-  test(`${locale} checkout keeps optional beta separate from the purchase`, () => {
-    const copy = messages(locale) as LandingMessages & {
-      preorder: { faq: Array<{ answer: string }> };
-    };
-    assert.match(copy.preorder.faq[1].answer, /free|bezpłatn/i);
-    assert.match(
-      copy.preorder.faq[1].answer,
-      /does not guarantee|nie gwarantuje/i,
-    );
-  });
-
-  test(`${locale} smart reviews are no longer presented as a future feature`, () => {
-    const copy = messages(locale);
-    const modeStep = copy.demo.steps.find((step) => step.key === "preview");
-
-    assert.ok(modeStep);
-    assert.match(modeStep.description, /FSRS/i);
-    assert.doesNotMatch(modeStep.description, /planowan|planned/i);
-  });
-
-  test(`${locale} preorder does not promise feature-priority voting`, () => {
-    const copy = messages(locale);
-
-    assert.doesNotMatch(copy.preorder.includes.join(" "), /głosowan|vot/i);
+  test(`${locale} features include FSRS and avoid future promises`, () => {
+    const features = JSON.stringify(messages(locale).demo.fixedScreens);
+    assert.match(features, /FSRS/i);
+    assert.doesNotMatch(features, /planowan|planned|coming soon|wkrótce/i);
   });
 }
 
@@ -348,5 +270,19 @@ test("active legal documents disclose Resend and use the Fishki support address"
       legal,
       /zgłoszeń dotyczących wsparcia|support requests, bug reports/i,
     );
+  }
+});
+
+test("retired preorder preserves original contracts and removes purchase surfaces", () => {
+  for (const locale of ["pl", "en"] as const) {
+    const current = JSON.parse(readFileSync(new URL(`../messages/${locale}.json`, import.meta.url), "utf8"));
+    const archived = JSON.parse(readFileSync(new URL(`../legal/archive/2026-11-07-before-app-legal-update/${locale}.json`, import.meta.url), "utf8"));
+    assert.deepEqual(current.preorderTerms.sections, archived.preorderTerms.sections);
+    assert.ok(current.preorderTerms.archiveNotice);
+    assert.equal(current.preorder, undefined);
+  }
+  for (const file of ["app/(default)/page.tsx", "components/hero-home.tsx", "components/product-showcase-section.tsx", "components/ui/header.tsx"]) {
+    const source = readFileSync(new URL(`../${file}`, import.meta.url), "utf8");
+    assert.doesNotMatch(source, /href=["']#preorder|href: ["']\/#preorder|<Preorder/);
   }
 });

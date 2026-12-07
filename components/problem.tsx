@@ -1,11 +1,7 @@
 "use client";
 
 import Image from "next/image";
-import {
-  EXAM_PLANNING_SCREENSHOT,
-  SCREENSHOT_WIDTH,
-  SCREENSHOT_HEIGHT,
-} from "@/lib/landing-screenshots";
+import { LANDING_DETAILS } from "@/lib/landing-screenshots";
 import { useT } from "@/lib/i18n-context";
 
 const iconPaths = [
@@ -94,15 +90,12 @@ export default function Problem() {
               )}
             </ol>
           </div>
-          <div className="mx-auto w-full max-w-[22rem] overflow-hidden rounded-[3rem] border-[8px] border-[#0B1418] bg-[#0B1418] shadow-[0_24px_60px_rgba(0,40,56,0.2)]">
+          <div className="mx-auto w-full max-w-[25rem] overflow-hidden rounded-[1.75rem] border border-[#B9DDD5] bg-white shadow-sm">
             <Image
-              src={EXAM_PLANNING_SCREENSHOT}
+              {...LANDING_DETAILS.todayPlan}
               alt={t.examPlanning.screenshotAlt}
-              width={SCREENSHOT_WIDTH}
-              height={SCREENSHOT_HEIGHT}
-              sizes="(min-width: 640px) 352px, calc(100vw - 32px)"
-              className="h-auto w-full rounded-[2.5rem]"
-              unoptimized
+              sizes="(min-width: 640px) 400px, calc(100vw - 32px)"
+              className="h-auto w-full"
             />
           </div>
         </div>

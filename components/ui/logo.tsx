@@ -1,5 +1,9 @@
+"use client";
+
 import Image from "next/image";
 import Link from "next/link";
+import { useLocale } from "@/lib/i18n-context";
+import { localizedPath } from "@/lib/site";
 import logoImage from "../../logo.png";
 
 export default function Logo({
@@ -9,13 +13,14 @@ export default function Logo({
   className?: string;
   horizontal?: boolean;
 }) {
+  const locale = useLocale();
   return (
     <Link
-      href="/#top"
+      href={`${localizedPath("/", locale)}#top`}
       aria-label="Fishki"
       data-analytics-click="logo_home"
       data-analytics-section="navigation"
-      className={`inline-flex shrink-0 items-center ${horizontal ? "gap-3" : "gap-2.5"} ${className}`.trim()}
+      className={`inline-flex shrink-0 items-center ${horizontal ? "gap-1.5 sm:gap-3" : "gap-2.5"} ${className}`.trim()}
     >
       <Image
         src={logoImage}
@@ -25,7 +30,7 @@ export default function Logo({
         sizes={horizontal ? "48px" : "64px"}
         className={
           horizontal
-            ? "h-10 w-10 shrink-0 rounded-[22%] object-contain sm:h-11 sm:w-11"
+            ? "h-8 w-8 shrink-0 rounded-[22%] object-contain sm:h-11 sm:w-11"
             : "h-auto w-[38%] max-w-16 shrink-0 rounded-[22%] object-contain"
         }
       />

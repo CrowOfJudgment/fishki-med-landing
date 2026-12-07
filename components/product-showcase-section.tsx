@@ -2,15 +2,12 @@
 
 import Image from "next/image";
 import {
-  useCallback,
   useEffect,
   useRef,
   useState,
   type TouchEvent,
 } from "react";
 import { useT } from "@/lib/i18n-context";
-
-import type { PricingRegion } from "@/lib/pricing-region";
 
 import {
   LANDING_SCREENSHOTS,
@@ -29,49 +26,47 @@ type ShowcaseScreen = {
 const AUTOPLAY_INTERVAL_MS = 5000;
 const SWIPE_THRESHOLD_PX = 48;
 
-export default function ProductShowcaseSection({
-  pricingRegion,
-}: {
-  pricingRegion: PricingRegion;
-}) {
+export default function ProductShowcaseSection() {
   const t = useT();
   const [active, setActive] = useState(0);
   const [activeView, setActiveView] = useState(0);
-  const intervalRef = useRef<ReturnType<typeof setInterval> | null>(null);
+  const [paused, setPaused] = useState(true);
+  const [interacting, setInteracting] = useState(false);
   const touchStartX = useRef<number | null>(null);
-  const screens = (t.demo.fixedScreens as ShowcaseScreen[]).map((screen) => {
-    return { ...screen, images: LANDING_SCREENSHOTS[screen.key] };
-  });
+  const screens = (t.demo.fixedScreens as ShowcaseScreen[]).map((screen) => ({
+    ...screen, images: LANDING_SCREENSHOTS[screen.key],
+  }));
   const controls = t.demo.carouselControls;
   const screen = screens[active] ?? screens[0];
   const screenshot = screen?.images[activeView] ?? screen?.images[0];
+  const rotating = !paused && !interacting;
 
-  const stopAutoplay = useCallback(() => {
-    if (intervalRef.current) clearInterval(intervalRef.current);
-    intervalRef.current = null;
+  useEffect(() => {
+    const preference = window.matchMedia("(prefers-reduced-motion: reduce)");
+    const sync = () => setPaused(preference.matches);
+    sync();
+    preference.addEventListener("change", sync);
+    return () => preference.removeEventListener("change", sync);
   }, []);
 
-  const startAutoplay = useCallback(() => {
-    if (intervalRef.current || screens.length < 2) return;
-    intervalRef.current = setInterval(() => {
+  useEffect(() => {
+    if (!rotating || screens.length < 2) return;
+    const interval = setInterval(() => {
+      if (document.hidden) return;
       setActive((current) => (current + 1) % screens.length);
       setActiveView(0);
     }, AUTOPLAY_INTERVAL_MS);
-  }, [screens.length]);
+    return () => clearInterval(interval);
+  }, [rotating, screens.length]);
 
   const goToSlide = (index: number) => {
     setActive((index + screens.length) % screens.length);
     setActiveView(0);
   };
 
-  useEffect(() => {
-    startAutoplay();
-    return stopAutoplay;
-  }, [startAutoplay, stopAutoplay]);
-
   const handleTouchStart = (event: TouchEvent<HTMLDivElement>) => {
     touchStartX.current = event.touches[0]?.clientX ?? null;
-    stopAutoplay();
+    setPaused(true);
   };
 
   const handleTouchEnd = (event: TouchEvent<HTMLDivElement>) => {
@@ -83,7 +78,6 @@ export default function ProductShowcaseSection({
       }
     }
     touchStartX.current = null;
-    startAutoplay();
   };
 
   if (!screen || !screenshot) return null;
@@ -106,19 +100,19 @@ export default function ProductShowcaseSection({
         <div
           className="relative mx-auto mt-12 max-w-6xl overflow-hidden rounded-[2rem] border border-[#B9DDD5] bg-[#E7F1EE] shadow-[0_28px_70px_rgba(39,77,83,0.12)]"
           style={{ touchAction: "pan-y" }}
-          onMouseEnter={stopAutoplay}
-          onMouseLeave={startAutoplay}
-          onFocusCapture={stopAutoplay}
-          onBlurCapture={startAutoplay}
+          onMouseEnter={() => setInteracting(true)}
+          onMouseLeave={() => setInteracting(false)}
+          onFocusCapture={() => setPaused(true)}
           onTouchStart={handleTouchStart}
           onTouchEnd={handleTouchEnd}
+          onTouchCancel={() => { touchStartX.current = null; }}
           aria-roledescription="carousel"
           aria-label={t.demo.showcaseHeading}
         >
           <div className="pointer-events-none absolute -left-28 top-10 h-72 w-72 rounded-full bg-[#B9DDD5]/55 blur-3xl" />
           <div className="pointer-events-none absolute -right-20 bottom-0 h-64 w-64 rounded-full bg-[#78C2B7]/20 blur-3xl" />
 
-          <div className="relative flex items-center justify-center gap-3 px-5 pt-6 sm:px-9 sm:pt-8 lg:justify-start lg:px-14">
+          <div className="relative flex flex-wrap items-center justify-center gap-x-3 gap-y-1 px-4 pt-6 sm:px-9 sm:pt-8 lg:justify-start lg:px-14">
             <button
               type="button"
               onClick={() => goToSlide(active - 1)}
@@ -127,7 +121,7 @@ export default function ProductShowcaseSection({
             >
               ‹
             </button>
-            <div className="flex gap-2">
+            <div className="flex">
               {screens.map((item, index) => (
                 <button
                   key={item.number}
@@ -135,12 +129,12 @@ export default function ProductShowcaseSection({
                   onClick={() => goToSlide(index)}
                   aria-label={`${controls.goTo} ${index + 1}`}
                   aria-current={index === active ? "true" : undefined}
-                  className={`h-2 rounded-full transition-all ${
-                    index === active
-                      ? "w-7 bg-[#0F766E]"
-                      : "w-2 bg-[#78C2B7]/45 hover:bg-[#78C2B7]"
-                  }`}
-                />
+                  className="inline-flex h-11 min-w-7 items-center justify-center rounded-full"
+                >
+                  <span className={`h-2 rounded-full transition-all ${index === active
+                    ? "w-5 bg-[#0F766E]"
+                    : "w-2 bg-[#5D797D]"}`} />
+                </button>
               ))}
             </div>
             <button
@@ -151,15 +145,19 @@ export default function ProductShowcaseSection({
             >
               ›
             </button>
+            <button type="button" onClick={() => setPaused((value) => !value)}
+              className="min-h-11 rounded-full px-3 text-xs font-semibold text-[#0F766E] underline underline-offset-2">
+              {paused ? controls.play : controls.pause}
+            </button>
           </div>
 
-          <div className="relative grid items-center gap-8 px-5 pb-8 pt-5 sm:px-9 sm:pb-10 lg:min-h-[760px] lg:grid-cols-[0.85fr_1.15fr] lg:gap-12 lg:px-14 lg:pb-12">
+          <div aria-live={rotating ? "off" : "polite"} className="relative grid items-center gap-8 px-5 pb-8 pt-5 sm:px-9 sm:pb-10 lg:min-h-[760px] lg:grid-cols-[0.85fr_1.15fr] lg:gap-12 lg:px-14 lg:pb-12">
             <div
               key={`copy-${screen.number}`}
               className="order-2 pb-2 text-center motion-safe:animate-[demo-in_280ms_ease-out] lg:order-1 lg:pb-0 lg:text-left"
             >
               <span className="inline-flex rounded-full border border-[#B9DDD5] bg-[#F4F7F5] px-3 py-1.5 text-[10px] font-bold uppercase tracking-[0.22em] text-[#0F766E]">
-                {screen.number} · {screen.label}
+                {screen.label}
               </span>
               <h3 className="mx-auto mt-5 max-w-md font-display text-3xl font-semibold leading-tight text-[#002838] sm:text-4xl lg:mx-0">
                 {screen.title}
@@ -206,27 +204,12 @@ export default function ProductShowcaseSection({
                   sizes="(min-width: 640px) 432px, calc(100vw - 72px)"
                   className="h-auto w-full select-none rounded-[3.75rem]"
                   draggable={false}
-                  unoptimized
-                  priority={active === 0}
                 />
               </div>
             </div>
           </div>
         </div>
 
-        <p className="mt-6 text-center">
-          <a
-            href="#preorder"
-            data-analytics-click="screens_preorder"
-            data-analytics-section="screens_cta"
-            className="text-sm font-semibold text-[#0F766E] underline underline-offset-4 hover:text-[#002838]"
-          >
-            {t.demo.postDemoLink.replace(
-              "{price}",
-              t.preorder.pricing[pricingRegion].value,
-            )}
-          </a>
-        </p>
       </div>
     </section>
   );

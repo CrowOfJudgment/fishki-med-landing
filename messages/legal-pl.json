@@ -3,378 +3,186 @@
     "back": "Wróć na stronę główną",
     "badge": "Warunki użytkowania",
     "title": "Warunki użytkowania Fishki",
-    "lastUpdated": "Ostatnia aktualizacja: 17.09.2026 r.",
-    "intro": "",
+    "lastUpdated": "Wersja z 6 grudnia 2026 r. • Obowiązuje od publikacji, z uwzględnieniem terminów powiadomienia i ochrony nabytych praw.",
+    "intro": "Zasady konta, nauki, Premium i praw konsumenta.",
     "sections": [
       {
-        "title": "1. Postanowienia ogólne",
+        "title": "1. Operator i zakres umowy",
         "blocks": [
           {
             "type": "paragraph",
-            "text": "Niniejsze Warunki użytkowania określają zasady korzystania ze strony internetowej Fishki dostępnej pod adresem:"
+            "text": "Mateusz Buczak, osoba fizyczna prowadząca działalność nierejestrowaną\nAdres: ul. Ks. Alojzego Koziełka 106, 44-190 Knurów, Polska\nE-mail: support@fishki-med.com\nTelefon: +48 739 068 550"
           },
           {
             "type": "paragraph",
-            "text": "https://www.fishki-med.com/"
-          },
-          {
-            "type": "paragraph",
-            "text": "oraz, po jej udostępnieniu, z aplikacji Fishki."
-          },
-          {
-            "type": "paragraph",
-            "text": "Właścicielem i operatorem strony jest:"
-          },
-          {
-            "type": "paragraph",
-            "text": "Mateusz Buczak, osoba fizyczna prowadząca działalność nierejestrowaną\nAdres: ul. Ks. Alojzego Koziełka 106, 44-190 Knurów\nE-mail: support@fishki-med.com"
-          },
-          {
-            "type": "paragraph",
-            "text": "Dalej: \"Operator\"."
+            "text": "Warunki dotyczą strony fishki-med.com i usługi Fishki. Przed utworzeniem konta lub zakupem zapoznaj się z dokumentami. Polityka prywatności /privacy wyjaśnia przetwarzanie danych. Akceptacja Warunków nie jest zgodą na marketing. Warunki dawnych zakupów i związane z nimi uprawnienia opisuje /preorder-terms."
           }
         ]
       },
       {
-        "title": "2. Charakter strony",
+        "title": "2. Usługa i wymagania",
         "blocks": [
           {
             "type": "paragraph",
-            "text": "Strona Fishki służy do:"
-          },
-          {
-            "type": "list",
-            "items": [
-              "prezentacji planowanej aplikacji edukacyjnej,",
-              "pokazania interaktywnego demo,",
-              "zbierania zapisów na waitlistę,",
-              "sprzedaży preorderu 12-miesięcznej subskrypcji Fishki Premium,",
-              "informowania o rozwoju produktu."
-            ]
+            "text": "Fishki jest publicznie dostępne w App Store na iOS (https://apps.apple.com/app/id6809584475). Android pozostaje w testach. Strona informuje o produkcie i udostępnia dokumenty oraz formularz zgłoszeń do testów Androida. Fishki służy do tworzenia i importowania fiszek, szybkiej nauki, inteligentnych powtórek FSRS, planowania i śledzenia postępów. Dostępność funkcji zależy od wersji i planu."
           },
           {
             "type": "paragraph",
-            "text": "Treści na stronie mają charakter informacyjny i marketingowy. Nie stanowią porady medycznej, prawnej, podatkowej ani edukacyjnej."
+            "text": "Potrzebujesz kompatybilnego urządzenia i wersji systemu wskazanych w aktualnej karcie App Store. Odwiedzenie strony wymaga aktualnej przeglądarki. Pobranie aplikacji, utworzenie konta, logowanie, synchronizacja, zakup i przywracanie uprawnień wymagają internetu. Zapisane na urządzeniu materiały i ich powtórki są dostępne offline w zakresie pobranych danych. Koszty połączenia wynikają z umowy z dostawcą internetu. Dostęp do plików i powiadomień zależy od uprawnień systemowych."
+          },
+          {
+            "type": "paragraph",
+            "text": "Synchronizacja łączy materiały, obrazy, ustawienia i postępy z kontem Fishki, aby korzystać z nich na urządzeniach zalogowanych na to konto. Zmiany zapisane offline są przesyłane po odzyskaniu połączenia; przy błędzie lub konflikcie synchronizacja może wymagać ponowienia lub rozwiązania problemu. Przed zmianą urządzenia sprawdź zakończenie synchronizacji i zachowaj potrzebny eksport. Nie oznacza to wyłączenia ustawowej odpowiedzialności Operatora."
           }
         ]
       },
       {
-        "title": "3. Demo aplikacji",
+        "title": "3. Konto i korzystanie",
         "blocks": [
           {
             "type": "paragraph",
-            "text": "Demo dostępne na stronie pokazuje kierunek rozwoju produktu i przykładowy sposób działania aplikacji."
+            "text": "Umowa o prowadzenie konta jest zawierana przy utworzeniu konta na czas nieoznaczony. Dane powinny być aktualne; zabezpieczaj dostęp i nie udostępniaj danych logowania. Użytkownicy niepełnoletni korzystają z udziałem lub zgodą opiekuna w zakresie wymaganym prawem; Fishki nie jest usługą kierowaną do dzieci."
           },
           {
             "type": "paragraph",
-            "text": "Demo:"
-          },
-          {
-            "type": "list",
-            "items": [
-              "nie jest finalną wersją aplikacji,",
-              "może działać wyłącznie lokalnie w przeglądarce,",
-              "może mieć ograniczone funkcje,",
-              "może różnić się od przyszłej wersji aplikacji,",
-              "może zawierać uproszczone dane przykładowe."
-            ]
+            "text": "Możesz zakończyć korzystanie z konta i zażądać jego usunięcia w aplikacji lub według instrukcji /delete-account. Obecna procedura w aplikacji planuje usunięcie po 7 dniach i wyświetla datę. Wylogowanie i odinstalowanie aplikacji nie rozwiązują subskrypcji w sklepie. Przed usunięciem pobierz potrzebny eksport. Dane i prawne wyjątki od usunięcia opisuje /privacy."
           },
           {
             "type": "paragraph",
-            "text": "Operator może w dowolnym czasie zmienić, ograniczyć lub usunąć demo."
+            "text": "Jeśli prawo wymaga udziału przedstawiciela ustawowego przy zawarciu umowy lub zakupie, należy go uzyskać przed daną czynnością. W Polsce co do zasady osoba poniżej 13 lat działa przez przedstawiciela, a od 13 do 18 lat potrzebuje zgody na zaciągnięcie zobowiązania, z wyjątkami przewidzianymi w Kodeksie cywilnym."
           }
         ]
       },
       {
-        "title": "4. Waitlista",
+        "title": "4. Fishki Free i Fishki Premium",
         "blocks": [
           {
             "type": "paragraph",
-            "text": "Użytkownik może zapisać się na waitlistę, podając wymagane dane, w szczególności adres e-mail."
+            "text": "Fishki Free obejmuje tworzenie fiszek, naukę i powtórki z limitami wybranych funkcji, m.in. planera, maskowania obrazów i importów. Premium rozszerza te funkcje. Szczegóły oferty, warunki aktywacji, płatności, odnawiania i zwrotów określa [Regulamin zakupów i subskrypcji Fishki Premium](/premium-terms)."
           },
           {
             "type": "paragraph",
-            "text": "Zapis na waitlistę jest bezpłatny i nie zobowiązuje użytkownika do zakupu aplikacji."
-          },
-          {
-            "type": "paragraph",
-            "text": "Osoby zapisane na waitlistę mogą otrzymywać wiadomości dotyczące:"
-          },
-          {
-            "type": "list",
-            "items": [
-              "rozwoju Fishki,",
-              "premiery aplikacji,",
-              "możliwości testowania,",
-              "ankiet i pytań produktowych,",
-              "ofert związanych z Fishki."
-            ]
-          },
-          {
-            "type": "paragraph",
-            "text": "Użytkownik może w każdej chwili zrezygnować z komunikacji, klikając link rezygnacji w wiadomości e-mail albo kontaktując się z Operatorem."
-          },
-          {
-            "type": "paragraph",
-            "text": "Wiadomości e-mail mogą być dostarczane za pośrednictwem zewnętrznego dostawcy komunikacji e-mail, obecnie Resend."
+            "text": "Wcześniejsi nabywcy preorderu zachowują prawa z daty zamówienia, w tym okres Premium i gwarancję zwrotu na warunkach właściwych dla zamówienia. Archiwalny regulamin pozostaje dostępny pod /preorder-terms."
           }
         ]
       },
       {
-        "title": "5. Preorder",
+        "title": "5. Materiały i licencja",
         "blocks": [
           {
             "type": "paragraph",
-            "text": "Zasady zakupu preorderu 12-miesięcznej subskrypcji Fishki Premium określa osobny dokument: Regulamin sprzedaży preorderu 12-miesięcznej subskrypcji Fishki Premium. Zaproszenie do zamkniętych testów beta może być dodatkową, bezpłatną możliwością, a nie przedmiotem zakupu."
+            "text": "Zachowujesz prawa do swoich materiałów. Dodawaj tylko treści, do których masz prawa lub inną podstawę korzystania. Nie wprowadzaj danych identyfikujących pacjentów ani dokumentacji medycznej; nie naruszaj praw autorskich, prywatności ani bezpieczeństwa innych osób."
           },
           {
             "type": "paragraph",
-            "text": "W przypadku rozbieżności między Warunkami użytkowania a Regulaminem preorderu, w zakresie zakupu preorderu pierwszeństwo ma Regulamin preorderu."
+            "text": "Udzielasz Operatorowi niewyłącznego, nieodpłatnego uprawnienia do technicznego zapisu, kopiowania, przetwarzania i wyświetlania materiałów wyłącznie w celu realizacji wybranych funkcji, synchronizacji, kopii zapasowych i obsługi Twoich żądań. Uprawnienie trwa przez okres świadczenia usługi i niezbędnego usunięcia kopii; nie obejmuje sprzedaży Twoich materiałów ani publicznego publikowania bez Twojej decyzji."
+          },
+          {
+            "type": "paragraph",
+            "text": "Nie obchodź zabezpieczeń, nie uzyskuj dostępu do cudzych kont, nie rozpowszechniaj złośliwego oprogramowania i nie zakłócaj usługi. Ograniczenia kopiowania i analizy oprogramowania nie naruszają uprawnień przyznanych bezwzględnie obowiązującym prawem. Prawa do aplikacji, marki i interfejsu należą do uprawnionych podmiotów; otrzymujesz prawo korzystania zgodnie z umową."
+          },
+          {
+            "type": "paragraph",
+            "text": "Zakazane jest dostarczanie bezprawnych treści, w tym przez import. Zgłoszenie naruszenia możesz skierować na support@fishki-med.com z informacjami potrzebnymi do jego rozpoznania."
           }
         ]
       },
       {
-        "title": "6. Konto użytkownika",
+        "title": "6. Narzędzie edukacyjne",
         "blocks": [
           {
             "type": "paragraph",
-            "text": "Po udostępnieniu aplikacji Fishki może wymagać utworzenia konta użytkownika."
-          },
-          {
-            "type": "paragraph",
-            "text": "Użytkownik zobowiązuje się do podawania prawdziwych danych oraz zabezpieczenia dostępu do swojego konta."
-          },
-          {
-            "type": "paragraph",
-            "text": "Użytkownik nie powinien udostępniać danych logowania osobom trzecim."
-          },
-          {
-            "type": "paragraph",
-            "text": "Operator może zablokować lub ograniczyć dostęp do konta, jeżeli użytkownik narusza niniejsze Warunki użytkowania, prawo lub prawa innych osób."
+            "text": "Fishki nie udziela porad medycznych, nie diagnozuje i nie podejmuje decyzji terapeutycznych. Materiały mogą zawierać błędy; weryfikuj je w aktualnych źródłach, szczególnie przed zastosowaniem wiedzy w praktyce klinicznej. Algorytm powtórek i statystyki wspierają naukę, ale nie gwarantują wyniku egzaminu ani określonego poziomu wiedzy."
           }
         ]
       },
       {
-        "title": "7. Materiały użytkownika",
+        "title": "7. Dostarczenie, zgodność i aktualizacje",
         "blocks": [
           {
             "type": "paragraph",
-            "text": "Po uruchomieniu aplikacji użytkownik może tworzyć, dodawać lub przechowywać własne materiały edukacyjne, takie jak fiszki, teksty, obrazy, notatki, talie lub inne treści."
+            "text": "Operator odpowiada za dostarczenie i zgodność treści lub usługi cyfrowej z umową zgodnie z ustawą o prawach konsumenta, w tym za wymagane aktualizacje zapewniające zgodność i bezpieczeństwo przez właściwy okres świadczenia. Informujemy o dostępnych wymaganych aktualizacjach i konsekwencjach ich niezainstalowania."
           },
           {
             "type": "paragraph",
-            "text": "Użytkownik odpowiada za materiały, które dodaje do aplikacji."
+            "text": "Jeśli usługa jest niezgodna z umową, konsument może żądać doprowadzenia jej do zgodności bez opłat, w rozsądnym czasie i bez nadmiernych niedogodności. W ustawowych przypadkach, w tym gdy naprawa jest niemożliwa, nieskuteczna, odmówiona albo niezgodność jest istotna, może żądać obniżenia ceny lub odstąpić od umowy. Prawa dotyczące niedostarczenia usługi pozostają zachowane. Odpowiednie uprawnienia przysługują także osobom fizycznym prowadzącym działalność, gdy ustawa przyznaje im ochronę konsumencką."
           },
           {
             "type": "paragraph",
-            "text": "Użytkownik oświadcza, że posiada prawa lub odpowiednie uprawnienia do korzystania z materiałów dodawanych do aplikacji."
-          },
-          {
-            "type": "paragraph",
-            "text": "Zabronione jest dodawanie materiałów, które:"
-          },
-          {
-            "type": "list",
-            "items": [
-              "naruszają prawo,",
-              "naruszają prawa autorskie lub inne prawa osób trzecich,",
-              "zawierają treści bezprawne, obraźliwe lub dyskryminujące,",
-              "zawierają dane osobowe osób trzecich bez podstawy prawnej,",
-              "służą do obchodzenia zabezpieczeń aplikacji,",
-              "zakłócają działanie aplikacji."
-            ]
+            "text": "Przy odpłatnej usłudze dostarczanej w sposób ciągły odpowiadamy za zgodność przez cały okres umowy. Jeżeli usługa nie zostanie dostarczona, konsument może wezwać do jej dostarczenia i odstąpić, jeśli nie nastąpi to niezwłocznie lub w dodatkowym uzgodnionym terminie. W przypadkach przewidzianych ustawą można odstąpić bez wezwania. Zwrot należny w związku z obniżeniem ceny lub odstąpieniem z powodu niezgodności następuje w terminie ustawowym do 14 dni."
           }
         ]
       },
       {
-        "title": "8. Prawa własności intelektualnej",
+        "title": "8. Odstąpienie od umowy zawartej na odległość",
         "blocks": [
           {
             "type": "paragraph",
-            "text": "Strona, nazwa Fishki, elementy interfejsu, teksty, grafiki, logo, układ strony, kod oraz inne elementy stworzone przez Operatora są chronione prawem."
+            "text": "Gdy przysługuje Ci ustawowe prawo odstąpienia od umowy zawartej na odległość z Fishki, możesz skorzystać z niego bez podawania przyczyny w ciągu 14 dni od zawarcia umowy. Wystarczy wysłać jednoznaczne oświadczenie przed upływem terminu na support@fishki-med.com lub na adres pocztowy Operatora. Jeżeli nie otrzymasz wymaganej informacji o prawie odstąpienia, termin wydłuża się zgodnie z ustawą."
           },
           {
             "type": "paragraph",
-            "text": "Użytkownik nie nabywa praw własności intelektualnej do Fishki poza prawem do korzystania ze strony lub aplikacji zgodnie z niniejszymi Warunkami."
-          },
-          {
-            "type": "paragraph",
-            "text": "Użytkownik zachowuje prawa do własnych materiałów dodanych do aplikacji."
-          },
-          {
-            "type": "paragraph",
-            "text": "Dodając materiały do aplikacji, użytkownik udziela Operatorowi niewyłącznej, nieodpłatnej licencji technicznej na ich przechowywanie, przetwarzanie i wyświetlanie wyłącznie w zakresie niezbędnym do działania aplikacji."
+            "text": "Zasady odstąpienia od zakupu w App Store, zwrotów oraz wzór formularza są w /premium-terms."
           }
         ]
       },
       {
-        "title": "9. Zakaz nadużyć",
+        "title": "9. Dostępność, zmiany i zakończenie",
         "blocks": [
           {
             "type": "paragraph",
-            "text": "Użytkownik nie może:"
+            "text": "Możliwe są przerwy z powodu konserwacji lub awarii. Podejmujemy działania w celu przywrócenia usługi i ograniczenia skutków. Nie wyłącza to odpowiedzialności za zgodność płatnej usługi z umową."
           },
           {
-            "type": "list",
-            "items": [
-              "korzystać ze strony lub aplikacji w sposób sprzeczny z prawem,",
-              "próbować uzyskać nieuprawnionego dostępu do systemów Operatora,",
-              "kopiować, reverse-engineerować lub dekompilować aplikacji, jeżeli naruszałoby to prawo,",
-              "automatycznie pobierać treści ze strony bez zgody Operatora,",
-              "zakłócać działania strony lub aplikacji,",
-              "wykorzystywać Fishki do rozpowszechniania złośliwego oprogramowania,",
-              "naruszać praw innych użytkowników."
-            ]
+            "type": "paragraph",
+            "text": "Zmiany wykraczające poza utrzymanie zgodności mogą wynikać z wymogów prawa, bezpieczeństwa, interoperacyjności lub rozwoju technicznego. Wprowadzamy je bez dodatkowego kosztu i informujemy jasno. Gdy zmiana istotnie i negatywnie wpływa na dostęp lub korzystanie, informujemy z odpowiednim wyprzedzeniem na trwałym nośniku o charakterze, terminie i prawie bezpłatnego rozwiązania umowy w ustawowym terminie 30 dni, chyba że zapewniamy zachowanie niezmienionej, zgodnej usługi bez dodatkowych kosztów."
+          },
+          {
+            "type": "paragraph",
+            "text": "Poważne naruszenie prawa lub Warunków, w tym zagrożenie dla bezpieczeństwa lub dostarczanie bezprawnych treści, może skutkować proporcjonalnym ograniczeniem dostępu, zawieszeniem, a przy trwałym lub powtarzającym się poważnym naruszeniu zakończeniem umowy. Co do zasady uprzedzamy, podajemy powód i umożliwiamy wyjaśnienie. W razie pilnego zagrożenia możemy działać od razu i przekazać uzasadnienie, gdy będzie to bezpieczne i zgodne z prawem. Decyzję można zakwestionować przez kontakt z Operatorem. Zakończenie płatnej usługi pozostawia należne zwroty, eksport i inne ustawowe roszczenia. Operator odpowiada na zasadach wynikających z umowy i prawa."
+          },
+          {
+            "type": "paragraph",
+            "text": "Jeżeli zakończymy świadczenie usługi, poinformujemy o terminie i sposobie odzyskania materiałów z odpowiednim wyprzedzeniem na trwałym nośniku, o ile jest to możliwe i zgodne z prawem. Po rozwiązaniu umowy konsument może otrzymać w rozsądnym terminie i w powszechnie używanym formacie treści inne niż dane osobowe, które dostarczył lub wytworzył, w zakresie przewidzianym ustawą."
           }
         ]
       },
       {
-        "title": "10. Dostępność i zmiany produktu",
+        "title": "10. Reklamacje i spory",
         "blocks": [
           {
             "type": "paragraph",
-            "text": "Operator będzie podejmował rozsądne działania, aby strona i aplikacja działały poprawnie."
+            "text": "Napisz na support@fishki-med.com lub na adres pocztowy Operatora. Opisz problem i oczekiwane rozwiązanie. Identyfikator zakupu lub adres konta pomaga rozpoznać sprawę. Nie przesyłaj hasła ani danych karty. Odpowiedź na reklamację konsumenta przekazujemy na papierze lub innym trwałym nośniku w 14 dni od otrzymania. Jeżeli przepisy nie stanowią inaczej, brak odpowiedzi w terminie oznacza uznanie reklamacji."
           },
           {
             "type": "paragraph",
-            "text": "Operator nie gwarantuje jednak nieprzerwanej dostępności strony, demo ani aplikacji."
+            "text": "Możesz skorzystać z pomocy miejskiego/powiatowego rzecznika konsumentów lub właściwego podmiotu pozasądowego rozwiązywania sporów, np. Inspekcji Handlowej (informacje: https://polubowne.uokik.gov.pl). Jeżeli sporu nie rozwiążemy, przekażemy wymagane prawem oświadczenie o udziale lub odmowie udziału w postępowaniu pozasądowym. Droga sądowa pozostaje dostępna."
           },
           {
             "type": "paragraph",
-            "text": "Strona lub aplikacja mogą być czasowo niedostępne z powodu:"
-          },
-          {
-            "type": "list",
-            "items": [
-              "prac technicznych,",
-              "awarii,",
-              "zmian infrastruktury,",
-              "działań podmiotów zewnętrznych,",
-              "przyczyn niezależnych od Operatora."
-            ]
+            "text": "Stosuje się prawo polskie z zachowaniem bezwzględnie obowiązujących przepisów chroniących konsumenta w państwie jego zwykłego pobytu. Nie narzucamy konsumentowi wyłącznej właściwości sądu w siedzibie Operatora."
           },
           {
             "type": "paragraph",
-            "text": "Operator może rozwijać, zmieniać, usuwać lub dodawać funkcje aplikacji."
+            "text": "W transgranicznym sporze konsumenckim w UE, Islandii lub Norwegii możesz zwrócić się o pomoc do Europejskiego Centrum Konsumenckiego (https://konsument.gov.pl)."
           }
         ]
       },
       {
-        "title": "11. Brak porady medycznej",
+        "title": "11. Sklepy i warunki licencji Apple",
         "blocks": [
           {
             "type": "paragraph",
-            "text": "Fishki jest narzędziem edukacyjnym."
-          },
-          {
-            "type": "paragraph",
-            "text": "Treści dostępne w aplikacji, demo lub materiałach użytkowników nie stanowią porady medycznej, diagnostycznej ani terapeutycznej."
-          },
-          {
-            "type": "paragraph",
-            "text": "Użytkownik powinien samodzielnie weryfikować poprawność materiałów edukacyjnych, szczególnie w przypadku nauki do egzaminów, praktyki klinicznej lub pracy z pacjentami."
+            "text": "Umowę o usługę Fishki zawierasz z Operatorem. Do licencji aplikacji z App Store stosuje się standardowa EULA Apple (https://www.apple.com/legal/internet-services/itunes/dev/stdeula/). Warunki Fishki regulują świadczenie usługi, a rolę Apple przy transakcjach opisuje /premium-terms."
           }
         ]
       },
       {
-        "title": "12. Odpowiedzialność",
+        "title": "12. Wersje i zmiany Warunków",
         "blocks": [
           {
             "type": "paragraph",
-            "text": "Operator odpowiada wobec konsumentów zgodnie z obowiązującymi przepisami prawa."
-          },
-          {
-            "type": "paragraph",
-            "text": "W zakresie dopuszczalnym przez prawo Operator nie odpowiada za:"
-          },
-          {
-            "type": "list",
-            "items": [
-              "błędy w materiałach dodanych przez użytkowników,",
-              "skutki nauki na podstawie niezweryfikowanych materiałów,",
-              "utratę danych wynikającą z działań użytkownika,",
-              "przerwy techniczne,",
-              "decyzje podjęte na podstawie treści dostępnych w aplikacji,",
-              "brak osiągnięcia określonego wyniku edukacyjnego."
-            ]
-          },
-          {
-            "type": "paragraph",
-            "text": "Żadne postanowienie niniejszych Warunków nie ogranicza praw konsumenta wynikających z bezwzględnie obowiązujących przepisów prawa."
-          }
-        ]
-      },
-      {
-        "title": "13. Reklamacje",
-        "blocks": [
-          {
-            "type": "paragraph",
-            "text": "Reklamacje dotyczące działania strony lub aplikacji można zgłaszać na adres:"
-          },
-          {
-            "type": "paragraph",
-            "text": "support@fishki-med.com"
-          },
-          {
-            "type": "paragraph",
-            "text": "Reklamacja powinna zawierać:"
-          },
-          {
-            "type": "list",
-            "items": [
-              "dane pozwalające zidentyfikować użytkownika,",
-              "opis problemu,",
-              "oczekiwane rozwiązanie."
-            ]
-          },
-          {
-            "type": "paragraph",
-            "text": "Operator odpowie na reklamację w terminie 14 dni od jej otrzymania."
-          }
-        ]
-      },
-      {
-        "title": "14. Dane osobowe",
-        "blocks": [
-          {
-            "type": "paragraph",
-            "text": "Zasady przetwarzania danych osobowych opisuje Polityka prywatności."
-          }
-        ]
-      },
-      {
-        "title": "15. Zmiany Warunków użytkowania",
-        "blocks": [
-          {
-            "type": "paragraph",
-            "text": "Operator może zmienić niniejsze Warunki użytkowania, w szczególności w przypadku:"
-          },
-          {
-            "type": "list",
-            "items": [
-              "zmiany funkcji strony lub aplikacji,",
-              "uruchomienia nowych usług,",
-              "zmiany przepisów prawa,",
-              "zmiany danych Operatora,",
-              "potrzeby doprecyzowania zasad korzystania z Fishki."
-            ]
-          },
-          {
-            "type": "paragraph",
-            "text": "Nowa wersja Warunków zostanie opublikowana na stronie."
-          }
-        ]
-      },
-      {
-        "title": "16. Kontakt",
-        "blocks": [
-          {
-            "type": "paragraph",
-            "text": "Kontakt z Operatorem:"
-          },
-          {
-            "type": "paragraph",
-            "text": "support@fishki-med.com"
+            "text": "Aktualna wersja jest dostępna pod /terms. Zmiany mogą wynikać z prawa, bezpieczeństwa lub opisanych zmian usługi. O istotnych zmianach poinformujemy z odpowiednim wyprzedzeniem, co do zasady co najmniej 14 dni, e-mailem lub innym trwałym nośnikiem, wskazując datę i możliwość zakończenia umowy; pilne zmiany wymagane prawem lub bezpieczeństwem mogą wymagać krótszego terminu. Nie zmieniamy wstecz warunków zakończonych transakcji ani nabytych praw. Gdy prawo wymaga zgody lub przyznaje korzystniejszy termin i uprawnienia, stosujemy te wymagania."
           }
         ]
       }
@@ -384,319 +192,371 @@
     "back": "Wróć na stronę główną",
     "badge": "Prywatność",
     "title": "Polityka prywatności Fishki",
-    "lastUpdated": "Ostatnia aktualizacja: 17.09.2026 r.",
-    "intro": "",
+    "lastUpdated": "Wersja z 6 grudnia 2026 r. • Obowiązuje od publikacji.",
+    "intro": "Jak przetwarzamy dane na stronie i w aplikacji oraz jak nimi zarządzać.",
     "sections": [
       {
-        "title": "1. Administrator danych",
+        "title": "1. Administrator i zakres polityki",
         "blocks": [
           {
             "type": "paragraph",
-            "text": "Administratorem Twoich danych osobowych jest:"
+            "text": "Mateusz Buczak, osoba fizyczna prowadząca działalność nierejestrowaną\nAdres: ul. Ks. Alojzego Koziełka 106, 44-190 Knurów, Polska\nE-mail: support@fishki-med.com\nTelefon: +48 739 068 550"
           },
           {
             "type": "paragraph",
-            "text": "Mateusz Buczak, osoba fizyczna prowadząca działalność nierejestrowaną\nAdres: ul. Ks. Alojzego Koziełka 106, 44-190 Knurów\nE-mail: support@fishki-med.com"
-          },
-          {
-            "type": "paragraph",
-            "text": "Dalej: \"Administrator\"."
-          },
-          {
-            "type": "paragraph",
-            "text": "Ta Polityka prywatności wyjaśnia, jakie dane przetwarzamy, w jakich celach, na jakiej podstawie i jakie prawa Ci przysługują. Polityka prywatności może być miejscem realizacji obowiązku informacyjnego wobec użytkownika, ponieważ przy zbieraniu danych trzeba jasno wskazać m.in. administratora, cele, podstawy, okres przetwarzania i prawa osoby, której dane dotyczą."
+            "text": "Polityka dotyczy fishki-med.com, aplikacji Fishki dostępnej w App Store na iOS, wersji testowych Fishki, kont, wsparcia, zgłoszeń do testów Androida i wcześniejszej listy aktualności oraz rozliczeń, w tym wcześniejszych preorderów. Pytania i żądania dotyczące danych kieruj na podany wyżej adres."
           }
         ]
       },
       {
-        "title": "2. Jakie dane możemy przetwarzać",
+        "title": "2. Dane, źródła i sposób zbierania",
         "blocks": [
-          {
-            "type": "paragraph",
-            "text": "W zależności od sposobu korzystania ze strony lub aplikacji możemy przetwarzać:"
-          },
           {
             "type": "list",
             "items": [
-              "adres e-mail,",
-              "imię i nazwisko, jeżeli zostaną podane,",
-              "preferowany system urządzenia do ewentualnych bezpłatnych testów beta (iOS, Android, oba lub brak decyzji),",
-              "odpowiedzi udzielone w formularzu waitlisty,",
-              "dane dotyczące zakupu preorderu, w tym identyfikator sesji płatniczej, kwotę, walutę i status transakcji,",
-              "dane płatnicze w zakresie przekazanym przez operatora płatności,",
-              "dane techniczne, takie jak adres IP, typ urządzenia, przeglądarka, system operacyjny, identyfikatory cookies,",
-              "dane dotyczące korzystania ze strony lub aplikacji,",
-              "treść zgłoszeń dotyczących wsparcia, błędów i propozycji funkcji oraz dane kontaktowe powiązane ze zgłoszeniem,",
-              "treści dodane przez użytkownika w aplikacji, po jej uruchomieniu."
+              "Konto: adres e-mail, identyfikator konta, dane uwierzytelnienia i sesji, nazwa profilu oraz ustawienia. Przy logowaniu przez Apple lub Google otrzymujemy identyfikator dostawcy oraz udostępniony przez niego e-mail i dane profilu. Apple może przekazać adres ukryty (Private Relay). Nie otrzymujemy hasła do konta Apple ani Google. Przy rejestracji e-mailem Supabase Auth obsługuje hasło, potwierdzenie adresu i reset hasła.",
+              "Materiały i nauka. Przetwarzamy talie, foldery, fiszki, tekst, zdjęcia, maski obrazu, dane uzyskane z importu, oznaczenia, odpowiedzi i oceny, historię i czas nauki, parametry i terminy powtórek FSRS, statystyki, wydarzenia i plan nauki. Aplikacja odczytuje wybrane pliki źródłowe w ramach importu. Synchronizacja obejmuje zapisane materiały, w tym obrazy wykorzystywane w fiszkach. Dane pochodzą od Ciebie lub powstają podczas korzystania z funkcji.",
+              "Urządzenie i działanie usługi: identyfikator instalacji, platforma, wersja aplikacji i systemu, język, strefa czasowa, adres IP przy połączeniu, informacje o synchronizacji, błędach i żądaniach sieciowych.",
+              "Zakupy. Do przypisania dostępu wykorzystujemy identyfikator Fishki oraz informacje o produkcie, identyfikatory transakcji, status, okres dostępu, odnowienie, wygaśnięcie i zwrot otrzymywane za pośrednictwem sklepu i RevenueCat. Apple obsługuje konto sklepowe, dane rozliczeniowe i metodę płatności. Fishki nie otrzymuje numeru karty, kodu CVC ani danych logowania do konta Apple. Przy obsłudze wcześniejszych zamówień lub reklamacji możemy przetwarzać także kwotę, walutę i potwierdzenie płatności.",
+              "Formularze i kontakt: treść zgłoszeń dotyczących wsparcia, e-mail, dobrowolnie podane imię, preferowana platforma, odpowiedzi waitlisty, treść wiadomości, zgłoszenia błędów i załączniki.",
+              "Testy Androida. Jeśli wyślesz zgłoszenie, zapisujemy adres e-mail podany do udziału w testach Google Play oraz datę zgłoszenia. Używamy ich do obsługi zgłoszenia, wysłania instrukcji i zarządzania dostępem do testów."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Dane offline są zapisywane na urządzeniu; funkcje konta i synchronizacji przesyłają dane do infrastruktury Fishki. Materiały nie są przechowywane wyłącznie lokalnie, jeżeli korzystasz z synchronizacji. Nie publikujemy automatycznie prywatnych talii ani fiszek."
+          },
+          {
+            "type": "paragraph",
+            "text": "Informacje z innych źródeł otrzymujemy od Apple lub Google przy logowaniu, od platformy zakupowej i RevenueCat przy obsłudze Premium oraz od operatorów wcześniejszych płatności przy rozliczeniach. Dane osoby trzeciej mogą też wpłynąć od użytkownika w jego materiałach lub zgłoszeniu. Gdy art. 14 RODO wymaga poinformowania tej osoby, robimy to w terminie przewidzianym w tym przepisie, z uwzględnieniem ustawowych wyjątków."
+          }
+        ]
+      },
+      {
+        "title": "3. Cele i podstawy prawne (RODO)",
+        "blocks": [
+          {
+            "type": "list",
+            "items": [
+              "Art. 6 ust. 1 lit. b: utworzenie i obsługa konta, logowanie, przechowywanie i synchronizacja materiałów, powtórki, planowanie i statystyki widoczne dla użytkownika, realizacja zakupu i uprawnień Premium, eksport oraz obsługa żądań związanych z umową. Obejmuje także działania na Twoje żądanie przed dopuszczeniem do testów Androida i obsługę udziału w testach.",
+              "Art. 6 ust. 1 lit. c: obowiązki podatkowe i rachunkowe, obsługa ustawowych praw konsumenta i żądań dotyczących danych oraz inne obowiązki wynikające z prawa.",
+              "Art. 6 ust. 1 lit. f: bezpieczeństwo, zapobieganie nadużyciom, diagnozowanie błędów, zapewnienie ciągłości i jakości usługi, obsługa korespondencji niezwiązanej z umową oraz ustalenie, dochodzenie i obrona roszczeń. Są to nasze prawnie uzasadnione interesy; możesz wnieść sprzeciw.",
+              "Art. 6 ust. 1 lit. a: dobrowolna analityka strony i aplikacji, w tym wykorzystanie historii zakupów Premium do pomiaru opisanego w sekcji 4, oraz wiadomości marketingowe w zakresie udzielonej zgody."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Wiadomości marketingowe wysyłamy po uzyskaniu uprzedniej zgody wymaganej przez Prawo komunikacji elektronicznej. Sam zakup, utworzenie konta lub zaakceptowanie regulaminu nie oznacza zgody marketingowej. Wiadomości niezbędne do bezpieczeństwa, realizacji zakupu lub obsługi konta nie są uzależnione od zgody marketingowej. Zgodę możesz wycofać przez link rezygnacji lub e-mail do nas, bez utraty podstawowych funkcji usługi. Zgłoszenie do testów Androida służy wyłącznie udziałowi w testach i kontaktowi w tej sprawie."
+          }
+        ]
+      },
+      {
+        "title": "4. Diagnostyka i pomiar korzystania",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Sentry służy do wykrywania awarii i błędów. Raporty mogą zawierać wersję aplikacji, system i model urządzenia, stos błędu oraz ograniczony kontekst techniczny działania. Konfiguracja aplikacji wyłącza domyślne przesyłanie danych identyfikujących, nagrywanie sesji (Session Replay) i próbkowanie śledzenia wydajności. Stosujemy filtrowanie danych; nie należy umieszczać haseł, danych pacjentów ani innych poufnych danych w zgłoszeniach."
+          },
+          {
+            "type": "paragraph",
+            "text": "Analityka korzystania z aplikacji jest dobrowolna. W wersjach, które ją obsługują, zbieranie zdarzeń wymaga wyboru „Zezwól”. W Profil → Prywatność → Analityka korzystania z aplikacji możesz zmienić decyzję i wycofać zgodę. Odmowa i wycofanie nie wpływają na naukę ani zakupione Premium. Pomiar obejmuje powiązane z kontem zdarzenia dotyczące wejść, logowania, korzystania z funkcji, tworzenia i importowania materiałów oraz aktywności w nauce. Jeśli zezwolisz na analitykę, możemy też wykorzystywać informacje z historii zakupów Fishki Premium, takie jak zakup, odnowienie, wygaśnięcie i zwrot subskrypcji, aby mierzyć, jak użytkownicy wybierają i odnawiają Premium. Pomiar nie obejmuje treści fiszek, nazw talii, nazw plików ani zawartości obrazów. Wycofanie zgody zatrzymuje dalszy pomiar i nie wpływa na zgodność wcześniejszego przetwarzania. Możesz osobno skorzystać z prawa do usunięcia danych. Historia nauki używana przez powtórki lub pokazywana w statystykach działa niezależnie od tej zgody."
+          },
+          {
+            "type": "paragraph",
+            "text": "Po wyrażeniu zgody w ustawieniu „Analityka strony” w stopce Vercel Web Analytics mierzy odwiedziny i wybrane kliknięcia oraz zdarzenia formularza testów, np. jego rozpoczęcie i wynik wysłania. Pomiar obejmuje informacje takie jak ścieżka strony, element, sekcja i przybliżony region. Zdarzenia formularza nie zawierają wpisanego adresu e-mail. Zgodę możesz wycofać w tym samym ustawieniu. Celem jest ocena działania i użyteczności strony."
+          },
+          {
+            "type": "paragraph",
+            "text": "Logi serwera i uwierzytelniania służą do obsługi połączeń, błędów i bezpieczeństwa, w tym wykrywania nadużyć. Mogą obejmować czas i wynik żądania, identyfikatory techniczne, dane połączenia i informacje o zdarzeniach logowania. Diagnostyka i bezpieczeństwo działają niezależnie od wyboru w sprawie analityki produktu."
+          }
+        ]
+      },
+      {
+        "title": "5. Odbiorcy i dostawcy",
+        "blocks": [
+          {
+            "type": "list",
+            "items": [
+              "Vercel: hosting strony oraz Web Analytics - dane połączeń i odwiedzin strony.",
+              "Apple: oznaczenie pobrania aplikacji ładuje się z serwerów Apple, które otrzymują dane połączenia, takie jak adres IP.",
+              "Railway: hosting API - dane przetwarzane przy obsłudze konta, synchronizacji, zakupów i wsparcia.",
+              "Supabase: uwierzytelnianie, baza danych i przechowywanie plików - dane konta i aplikacji oraz zgłoszenia do testów Androida.",
+              "Resend: dostarczanie wiadomości - adres odbiorcy, treść wiadomości i dane techniczne dostarczenia.",
+              "Tally - dane z wcześniejszego formularza aktualności, jeśli nadal są przechowywane.",
+              "Sentry: diagnostyka błędów - ograniczone dane techniczne opisane powyżej.",
+              "RevenueCat: obsługa zakupów i uprawnień Premium w aplikacji - identyfikator konta Fishki, identyfikatory zakupów, produkt, status i okres subskrypcji oraz dane techniczne SDK.",
+              "Apple - App Store, płatności, odnowienia i zwroty oraz logowanie Apple. Google - logowanie Google i, w testach zakupowych Androida, obsługa transakcji Google Play. Jeśli zostaniesz zakwalifikowany do testów Androida, Twój adres e-mail może zostać przekazany Google w celu nadania dostępu do testów w Google Play.",
+              "Stripe i PayByLink - obsługa wcześniejszych zamówień, rozliczeń i zwrotów w zakresie transakcji danego operatora."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Dostawcy hostingu, bazy, diagnostyki, dostarczania wiadomości i obsługi uprawnień przetwarzają dane w naszym imieniu w zakresie zleconych czynności. Apple, Google i operatorzy płatności mogą być niezależnymi administratorami w sprawach takich jak prowadzenie własnego konta, rozliczenia i zapobieganie oszustwom. Dane mogą trafić do uprawnionych organów na podstawie prawa lub do doradców zobowiązanych do poufności, jeśli wymaga tego wykonanie obowiązku albo obsługa roszczenia. Nie sprzedajemy danych osobowych ani nie udostępniamy ich sieciom reklamowym do śledzenia między aplikacjami."
+          }
+        ]
+      },
+      {
+        "title": "6. Przekazywanie poza EOG",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Infrastruktura, wsparcie lub podwykonawcy dostawców mogą wiązać się z przetwarzaniem poza Europejskim Obszarem Gospodarczym, w tym w USA. Transfer wymaga podstawy z rozdziału V RODO: decyzji stwierdzającej odpowiedni stopień ochrony (w przypadku USA wyłącznie dla odbiorców objętych właściwą certyfikacją EU-US Data Privacy Framework) lub standardowych klauzul umownych i, gdy są potrzebne, dodatkowych zabezpieczeń. Informacje o zabezpieczeniach konkretnego transferu i kopię odpowiednich klauzul możesz uzyskać, pisząc do nas."
+          }
+        ]
+      },
+      {
+        "title": "7. Przechowywanie i usuwanie",
+        "blocks": [
+          {
+            "type": "list",
+            "items": [
+              "Konto, materiały, ustawienia i historia nauki pozostają przez czas działania konta, z wyjątkami z sekcji 9. Fiszki, talie i foldery w koszu kwalifikują się do okresowego usuwania po 30 dniach. Dane zdjęć i zapisy synchronizacji mogą pozostać dłużej, jeśli są potrzebne do spójności urządzeń i rozliczenia operacji usunięcia. Po trwałym usunięciu fiszki część historii odpowiedzi może pozostać przypisana do konta bez wskazania konkretnej fiszki do czasu usunięcia konta.",
+              "Pomiar produktu, jeżeli jest włączony: szczegółowe zdarzenia kwalifikują się do usunięcia po 90 dniach od przyjęcia przez serwer, podsumowania dzienne po 365 dniach. Czyszczenie jest okresowe. Minimalne znaczniki pierwszego użycia, pokrycia pomiaru i deduplikacji niektórych działań pozostają do usunięcia konta; znaczniki wejść i logowań wygasają po 365 dniach. To nie skraca historii odpowiedzi potrzebnej do powtórek i statystyk użytkownika.",
+              "Zgłoszenia do testów Androida: przez czas potrzebny do obsługi zgłoszenia i udziału w testach. Jeśli rezygnujesz, napisz na support@fishki-med.com. Dalsze przechowywanie jest możliwe tylko w zakresie wymaganym przez prawo lub potrzebnym do obsługi konkretnego roszczenia.",
+              "Waitlista i marketing: do wycofania zgody lub zakończenia danego celu. Minimalny dowód zgody i rezygnacji może pozostać na czas potrzebny do wykazania zgodności i poszanowania rezygnacji.",
+              "Zakupy i rozliczenia: przez wykonanie umowy i okres wymagany dla rozliczeń; dokumenty podatkowe zasadniczo przez 5 lat od końca roku, w którym upłynął termin płatności podatku, chyba że prawo wymaga dłużej.",
+              "Wsparcie, logi bezpieczeństwa i diagnostyka: przez czas potrzebny do obsługi sprawy, ustalenia przyczyny błędu lub incydentu; dane potrzebne do konkretnego sporu przez właściwy okres przedawnienia i zakończenie postępowania. Nie uzasadnia to zachowania całej historii nauki po usunięciu konta.",
+              "Kopie zapasowe. Dane mogą pozostać w kopiach do zakończenia cyklu retencji danego systemu, na potrzeby odtworzenia awaryjnego. Kopie mają osobne okresy przechowywania. Informacje o cyklu retencji właściwym dla Twojego żądania możesz uzyskać przez kontakt z administratorem."
             ]
           }
         ]
       },
       {
-        "title": "3. Cele i podstawy przetwarzania danych",
+        "title": "8. Pamięć urządzenia, uprawnienia i analityka strony",
         "blocks": [
           {
             "type": "paragraph",
-            "text": "Przetwarzamy dane w następujących celach:"
+            "text": "Aplikacja używa lokalnej bazy i pamięci do nauki offline, ustawień, sesji i kolejki synchronizacji. Wybór zdjęcia lub pliku udostępnia Fishki wybraną zawartość. Uprawnienie do powiadomień służy przypomnieniom o nauce i wydarzeniach; możesz je wyłączyć w ustawieniach aplikacji lub systemu. Powiadomienia mogą być widoczne na zablokowanym ekranie - dostosuj ich podgląd w systemie. Przypomnienia są planowane lokalnie przez aplikację i wyświetlane przez system urządzenia."
           },
           {
             "type": "paragraph",
-            "text": "3.1. Obsługa waitlisty\nDane przetwarzamy, aby zapisać Cię na waitlistę, wysyłać informacje o rozwoju Fishki i poinformować Cię o starcie aplikacji.\n\nPodstawa prawna: zgoda użytkownika albo prawnie uzasadniony interes Administratora polegający na obsłudze osób zainteresowanych produktem."
-          },
-          {
-            "type": "paragraph",
-            "text": "3.2. Obsługa preorderu\nDane przetwarzamy, aby przyjąć i obsłużyć zakup preorderu 12-miesięcznej subskrypcji Fishki Premium od publicznej premiery, potwierdzić płatność, przypisać subskrypcję oraz obsłużyć zwroty i reklamacje. Możemy też wykorzystać podany adres e-mail i preferowaną platformę do wysłania opcjonalnego, bezpłatnego zaproszenia do zamkniętych testów beta.\n\nPodstawa prawna: wykonanie umowy lub podjęcie działań przed jej zawarciem; dla zaproszenia do testów - prawnie uzasadniony interes Administratora w rozwoju produktu."
-          },
-          {
-            "type": "paragraph",
-            "text": "3.3. Komunikacja produktowa\nDane przetwarzamy, aby wysyłać informacje o rozwoju aplikacji, testach, ankietach i aktualizacjach dotyczących Fishki.\n\nPodstawa prawna: zgoda użytkownika albo prawnie uzasadniony interes Administratora, jeżeli komunikacja dotyczy produktu, którym użytkownik wcześniej się zainteresował."
-          },
-          {
-            "type": "paragraph",
-            "text": "3.4. Marketing\nJeżeli wyrazisz zgodę, możemy wysyłać Ci informacje marketingowe dotyczące Fishki, promocji, ofert specjalnych i nowych funkcji.\n\nPodstawa prawna: zgoda użytkownika. Możesz wycofać zgodę w każdej chwili."
-          },
-          {
-            "type": "paragraph",
-            "text": "3.5. Analityka i poprawa strony\nMożemy analizować sposób korzystania ze strony, aby poprawiać jej działanie, mierzyć skuteczność treści i rozwijać produkt.\n\nPodstawa prawna: prawnie uzasadniony interes Administratora albo zgoda, jeżeli wymagają jej przepisy dotyczące cookies lub podobnych technologii."
-          },
-          {
-            "type": "paragraph",
-            "text": "3.6. Dochodzenie lub obrona roszczeń\nDane możemy przetwarzać w celu dochodzenia, ustalenia lub obrony przed roszczeniami.\n\nPodstawa prawna: prawnie uzasadniony interes Administratora."
-          },
-          {
-            "type": "paragraph",
-            "text": "3.7. Obowiązki księgowe i podatkowe\nW przypadku zakupu preorderu możemy przetwarzać dane wymagane do rozliczeń księgowych i podatkowych.\n\nPodstawa prawna: obowiązek prawny ciążący na Administratorze."
-          },
-          {
-            "type": "paragraph",
-            "text": "3.8. Obsługa wsparcia i zgłoszeń użytkowników\nDane przetwarzamy, aby przyjmować i przechowywać pytania, zgłoszenia błędów oraz propozycje funkcji, powiadamiać Administratora o nowych zgłoszeniach i udzielać odpowiedzi.\n\nPodstawa prawna: wykonanie umowy, podjęcie działań na żądanie użytkownika lub prawnie uzasadniony interes Administratora polegający na zapewnieniu wsparcia i rozwijaniu produktu."
+            "text": "Strona automatycznie dobiera język na podstawie ustawień przeglądarki. Wybór dotyczący analityki zapisujemy w lokalnej pamięci przeglądarki. Po włączeniu analityki Vercel używa krótkotrwałego identyfikatora odwiedzin bez analitycznych cookies. Pamięć potrzebna do sesji, ustawień i nauki offline służy funkcjom, o które prosisz. Ustawienia przeglądarki pozwalają usunąć lub zablokować dane witryny."
           }
         ]
       },
       {
-        "title": "4. Formularze i zewnętrzni dostawcy",
+        "title": "9. Usunięcie konta i danych",
         "blocks": [
           {
             "type": "paragraph",
-            "text": "Do obsługi strony, formularzy, płatności, hostingu, analityki i komunikacji e-mail możemy korzystać z zewnętrznych dostawców."
+            "text": "W aplikacji przejdź do Profil → ustawienia konta → Usuń konto i potwierdź żądanie. Obecna procedura planuje usunięcie po 7 dniach; aplikacja pokazuje datę wykonania i wylogowuje użytkownika. Samo wylogowanie lub odinstalowanie aplikacji nie usuwa konta."
           },
           {
             "type": "paragraph",
-            "text": "Mogą to być w szczególności:"
-          },
-          {
-            "type": "list",
-            "items": [
-              "dostawca hostingu strony,",
-              "dostawca formularzy,",
-              "operator płatności,",
-              "dostawca narzędzi mailingowych,",
-              "dostawca analityki,",
-              "dostawca infrastruktury aplikacji."
-            ]
+            "text": "Bez aplikacji otwórz https://www.fishki-med.com/delete-account lub napisz na support@fishki-med.com z tematem „Usunięcie konta Fishki”. Możesz także poprosić o usunięcie wybranych danych. Nie musisz ponownie instalować aplikacji ani podawać powodu. Weryfikujemy uprawnienie do konta w niezbędnym zakresie; nie wysyłaj hasła, kodu logowania ani pełnych danych karty."
           },
           {
             "type": "paragraph",
-            "text": "Obecnie korzystamy w szczególności z następujących dostawców:"
-          },
-          {
-            "type": "list",
-            "items": [
-              "Vercel - hosting strony,",
-              "Tally - formularze waitlisty,",
-              "Railway - hosting API aplikacji i obsługa formularza preorderu,",
-              "Supabase - baza danych, konta użytkowników i przechowywanie danych aplikacji,",
-              "Resend - wysyłka wiadomości e-mail oraz obsługa powiadomień dotyczących konta, zakupu, wsparcia i zgłoszeń użytkowników,",
-              "PayByLink - płatności dla polskiej wersji,",
-              "Stripe - płatności dla wersji międzynarodowej."
-            ]
+            "text": "Usunięcie obejmuje konto oraz powiązane materiały, obrazy, postępy, historię nauki, plany i dane pomiaru produktu, z wyjątkami opisanymi w sekcji 7. Odpowiemy na żądanie bez zbędnej zwłoki, co do zasady w ciągu miesiąca; o dopuszczalnym prawem przedłużeniu i jego przyczynie poinformujemy w tym terminie."
           },
           {
             "type": "paragraph",
-            "text": "Dostawcy przetwarzają dane wyłącznie w zakresie potrzebnym do świadczenia usług na rzecz Administratora."
+            "text": "Usunięcie konta nie wyłącza automatycznego odnowienia subskrypcji Apple. Zarządzaj subskrypcją oddzielnie przez https://apps.apple.com/account/subscriptions. Przy testowych zakupach Androida zarządzaj nimi przez Google Play. Przyjęcie żądania usunięcia konta nie zależy od anulowania subskrypcji. Pobrane eksporty i inne samodzielnie zapisane kopie pozostają pod Twoją kontrolą. Zasady rozliczeń Apple opisuje /premium-terms."
           }
         ]
       },
       {
-        "title": "5. Przekazywanie danych poza Europejski Obszar Gospodarczy",
+        "title": "10. Twoje prawa",
         "blocks": [
           {
             "type": "paragraph",
-            "text": "Niektórzy dostawcy usług mogą przetwarzać dane poza Europejskim Obszarem Gospodarczym."
+            "text": "W granicach określonych w RODO masz prawo do dostępu i kopii danych, sprostowania, usunięcia, ograniczenia przetwarzania i przenoszenia danych przetwarzanych automatycznie na podstawie zgody lub umowy. Możesz wycofać zgodę w dowolnym momencie bez wpływu na wcześniejsze zgodne z prawem przetwarzanie."
           },
           {
             "type": "paragraph",
-            "text": "Jeżeli dane są przekazywane poza EOG, Administrator stosuje odpowiednie mechanizmy prawne przewidziane przez przepisy o ochronie danych osobowych, w szczególności standardowe klauzule umowne, jeżeli są wymagane."
+            "text": "Możesz wnieść sprzeciw z przyczyn związanych z Twoją szczególną sytuacją wobec przetwarzania na podstawie prawnie uzasadnionego interesu; wobec marketingu bezpośredniego sprzeciw przysługuje w każdej chwili. Żądania kieruj na support@fishki-med.com. Możesz złożyć skargę do Prezesa UODO (https://uodo.gov.pl) lub właściwego organu nadzorczego, w szczególności w państwie zwykłego pobytu, pracy lub domniemanego naruszenia."
+          },
+          {
+            "type": "paragraph",
+            "text": "Dane wymagane do konta i zakupu są potrzebne do wykonania umowy; bez nich odpowiednia funkcja nie będzie dostępna. Pozostałe dane i zgody są dobrowolne. FSRS i plan nauki automatycznie dostosowują kolejność i terminy powtórek do Twoich odpowiedzi, postępów i ustawień. Jest to profilowanie postępów na potrzeby personalizacji nauki. Fishki nie podejmuje na tej podstawie wyłącznie automatycznych decyzji wywołujących skutki prawne lub podobnie istotne w rozumieniu art. 22 RODO."
           }
         ]
       },
       {
-        "title": "6. Okres przechowywania danych",
+        "title": "11. Odbiorcy, dane wrażliwe i bezpieczeństwo",
         "blocks": [
           {
             "type": "paragraph",
-            "text": "Dane przechowujemy przez następujące okresy:"
+            "text": "Fishki jest narzędziem edukacyjnym kierowanym przede wszystkim do dorosłych studentów. Osoby małoletnie potrzebują udziału lub zgody przedstawiciela ustawowego w zakresie wymaganym prawem. W Polsce przy usłudze społeczeństwa informacyjnego oferowanej bezpośrednio dziecku poniżej 16 lat, jeżeli podstawą przetwarzania jest zgoda, musi ją wyrazić lub zaaprobować osoba sprawująca władzę rodzicielską lub opiekę. Jeśli podejrzewasz podanie danych dziecka bez wymaganej zgody, skontaktuj się z nami."
           },
           {
-            "type": "list",
-            "items": [
-              "dane z waitlisty - do czasu rezygnacji użytkownika albo zakończenia celu, dla którego zostały zebrane,",
-              "dane marketingowe - do czasu wycofania zgody,",
-              "dane dotyczące preorderu - przez okres potrzebny do wykonania umowy, obsługi reklamacji, zwrotów i ewentualnych roszczeń,",
-              "dane księgowe i podatkowe - przez okres wymagany przepisami prawa,",
-              "dane techniczne i analityczne - przez okres wynikający z ustawień danego narzędzia analitycznego lub cookies,",
-              "dane zgłoszeń dotyczących wsparcia, błędów i propozycji funkcji - przez okres potrzebny do obsługi zgłoszenia, rozwoju produktu oraz ustalenia, dochodzenia lub obrony roszczeń,",
-              "dane konta użytkownika - przez okres posiadania konta, a potem przez okres wymagany do obsługi roszczeń lub obowiązków prawnych."
-            ]
+            "type": "paragraph",
+            "text": "Nie wprowadzaj identyfikowalnych danych pacjentów, dokumentacji medycznej ani danych o zdrowiu innych osób. Medyczny temat fiszek nie oznacza, że Fishki jest usługą opieki zdrowotnej. Stosujemy kontrolę dostępu i szyfrowanie transmisji; synchronizacja wymaga przetwarzania danych po stronie serwera i nie jest deklarowana jako szyfrowanie end-to-end."
+          },
+          {
+            "type": "paragraph",
+            "text": "Dane innych osób umieszczaj wyłącznie wtedy, gdy masz do tego podstawę i spełniasz właściwe obowiązki informacyjne. Gdy dane trafią do nas wbrew tym zasadom, zgłoś sprawę przez kontakt z administratorem. Warunki korzystania z materiałów opisuje /terms."
           }
         ]
       },
       {
-        "title": "7. Prawa użytkownika",
+        "title": "12. Zmiany polityki",
         "blocks": [
           {
             "type": "paragraph",
-            "text": "Masz prawo do:"
-          },
+            "text": "Publikujemy aktualną datę i wersję dokumentu. O istotnych zmianach dotyczących przetwarzania poinformujemy odpowiednim kanałem, np. w aplikacji lub e-mailem. Zmiana polityki nie zastępuje nowej zgody, jeżeli jest ona wymagana, i nie daje prawa do wykorzystania wcześniejszych danych w dowolnym nowym celu."
+          }
+        ]
+      }
+    ]
+  },
+  "premiumTerms": {
+    "back": "Wróć na stronę główną",
+    "badge": "Warunki użytkowania",
+    "title": "Regulamin zakupów i subskrypcji Fishki Premium",
+    "lastUpdated": "Wersja z 6 grudnia 2026 r. • Obowiązuje od publikacji, z uwzględnieniem terminów powiadomienia i ochrony nabytych praw.",
+    "sections": [
+      {
+        "title": "1. Dostawca Fishki i sprzedawca w App Store",
+        "blocks": [
           {
-            "type": "list",
-            "items": [
-              "dostępu do swoich danych,",
-              "sprostowania danych,",
-              "usunięcia danych,",
-              "ograniczenia przetwarzania,",
-              "przenoszenia danych,",
-              "sprzeciwu wobec przetwarzania,",
-              "wycofania zgody w dowolnym momencie,",
-              "złożenia skargi do Prezesa Urzędu Ochrony Danych Osobowych."
-            ]
+            "type": "paragraph",
+            "text": "Regulamin dotyczy subskrypcji kupowanych w aplikacji Fishki na iOS za pośrednictwem App Store. Dostawcą Fishki Premium jest Mateusz Buczak, osoba fizyczna prowadząca działalność nierejestrowaną, ul. Ks. Alojzego Koziełka 106, 44-190 Knurów, Polska, support@fishki-med.com, +48 739 068 550."
           },
           {
             "type": "paragraph",
-            "text": "Wycofanie zgody nie wpływa na zgodność z prawem przetwarzania dokonanego przed jej wycofaniem."
+            "text": "Sprzedawcę lub podmiot obsługujący transakcję ustala się według regionu konta Apple, informacji przy zakupie i potwierdzenia transakcji. W polskim App Store zarejestrowanym sprzedawcą jest Apple Distribution International Ltd., Hollyhill Industrial Estate, Hollyhill, Cork, Irlandia. Apple obsługuje płatność, potwierdzenie, rozliczenie odnowień i zwroty sklepowe. Fishki dostarcza usługę i obsługuje dostęp do Premium oraz roszczenia związane z działaniem usługi. RevenueCat przekazuje informacje potrzebne do weryfikacji zakupów i uprawnień."
           },
           {
             "type": "paragraph",
-            "text": "Aby skorzystać ze swoich praw, napisz na:"
-          },
-          {
-            "type": "paragraph",
-            "text": "support@fishki-med.com"
+            "text": "Obowiązują także Warunki użytkowania Fishki /terms i warunki Apple dla Twojego regionu. Polskie warunki Apple są dostępne pod https://www.apple.com/legal/internet-services/itunes/pl/terms.html. Przetwarzanie danych przez Fishki opisuje /privacy."
           }
         ]
       },
       {
-        "title": "8. Dobrowolność podania danych",
+        "title": "2. Warianty, funkcje i cena",
         "blocks": [
           {
             "type": "paragraph",
-            "text": "Podanie danych jest dobrowolne, ale może być konieczne do:"
-          },
-          {
-            "type": "list",
-            "items": [
-              "zapisania się na waitlistę,",
-              "zakupu preorderu,",
-              "otrzymania dostępu do aplikacji,",
-              "kontaktu z Administratorem,",
-              "obsługi reklamacji lub zwrotu."
-            ]
+            "text": "Jeśli wariant jest oferowany w Twoim App Store, możesz kupić automatycznie odnawialną subskrypcję miesięczną lub roczną (12 miesięcy). Oba warianty zapewniają ten sam zakres funkcji Premium w okresie dostępu."
           },
           {
             "type": "paragraph",
-            "text": "Brak podania wymaganych danych może uniemożliwić skorzystanie z danej funkcji."
+            "text": "Premium obejmuje dodatkowe plany i wydarzenia, znosi limity liczby fiszek z maskowaniem obrazu i liczby obsługiwanych importów, zwiększa limity rozmiaru plików oraz udostępnia zaawansowane statystyki, prognozę powtórek i gotowość do egzaminu. Obsługiwane formaty i techniczne limity plików nadal mają zastosowanie. Podstawowa nauka, powtórki, synchronizacja i praca offline są dostępne również w planie Free."
+          },
+          {
+            "type": "paragraph",
+            "text": "Przed potwierdzeniem App Store pokazuje całkowitą cenę za wybrany okres, walutę, obowiązujące podatki w cenie oraz warunki odnowienia według regionu konta. Obowiązuje kwota z ekranu potwierdzenia Apple. Fishki nie pobiera odrębnej opłaty za tę transakcję. Koszt internetu zależy od Twojego dostawcy."
           }
         ]
       },
       {
-        "title": "9. Cookies i podobne technologie",
+        "title": "3. Zakup i aktywacja",
         "blocks": [
           {
             "type": "paragraph",
-            "text": "Strona może korzystać z cookies oraz podobnych technologii."
+            "text": "Zaloguj się do konta Fishki, wybierz okres na ekranie Premium, sprawdź ofertę i potwierdź zamówienie w oknie Apple. Do zakupu potrzebujesz internetu oraz konta Apple uprawnionego do zakupów w App Store. Zatwierdzenie w App Store składa zamówienie z obowiązkiem zapłaty zgodnie z przedstawioną ofertą. Apple udostępnia potwierdzenie transakcji."
           },
           {
             "type": "paragraph",
-            "text": "Cookies mogą być używane w celu:"
-          },
-          {
-            "type": "list",
-            "items": [
-              "zapewnienia prawidłowego działania strony,",
-              "zapamiętania preferencji użytkownika,",
-              "prowadzenia statystyk,",
-              "mierzenia skuteczności działań marketingowych,",
-              "poprawy działania strony."
-            ]
-          },
-          {
-            "type": "paragraph",
-            "text": "Użytkownik może zarządzać cookies w ustawieniach swojej przeglądarki."
-          },
-          {
-            "type": "paragraph",
-            "text": "Jeżeli strona korzysta z narzędzi analitycznych lub marketingowych wymagających zgody, odpowiedni komunikat cookies powinien umożliwiać wyrażenie lub odmowę zgody."
+            "text": "Premium aktywuje się na koncie Fishki po potwierdzeniu zakupu przez Apple i weryfikacji uprawnienia. Transakcja oczekująca na płatność lub akceptację może jeszcze nie dawać dostępu. Przy potwierdzonym zakupie bez dostępu skorzystaj z przywrócenia zakupów lub zgłoś problem zgodnie z sekcją 7."
           }
         ]
       },
       {
-        "title": "10. Dane dzieci",
+        "title": "4. Odnowienie, anulowanie, ceny i oferty",
         "blocks": [
           {
             "type": "paragraph",
-            "text": "Fishki jest kierowane przede wszystkim do studentów medycyny i osób pełnoletnich."
+            "text": "Subskrypcja odnawia się automatycznie na kolejny okres, chyba że wyłączysz odnowienie. Apple pobiera należność za odnowienie zgodnie z warunkami sklepu i może obciążyć metodę płatności w ciągu 24 godzin przed końcem bieżącego okresu. Aby uniknąć kolejnej opłaty, wyłącz odnowienie najpóźniej 24 godziny przed końcem okresu i sprawdź termin wskazany przez Apple."
           },
           {
             "type": "paragraph",
-            "text": "Jeżeli z aplikacji chciałaby skorzystać osoba niepełnoletnia, powinna robić to za zgodą rodzica lub opiekuna prawnego, jeżeli taka zgoda jest wymagana przez prawo."
+            "text": "Na urządzeniu Apple otwórz Ustawienia → Twoje imię i nazwisko → Subskrypcje → Fishki → Anuluj subskrypcję lub użyj https://apps.apple.com/account/subscriptions. Wyłączenie odnowienia co do zasady pozostawia dostęp do końca opłaconego okresu. Zwrot i ustawowe odstąpienie mają odrębne skutki."
+          },
+          {
+            "type": "paragraph",
+            "text": "Zmiana ceny dotyczy przyszłych okresów. Apple uprzedza o podwyżkach i prosi o zgodę, gdy wymagają tego prawo lub zasady sklepu. Bez wymaganej zgody subskrypcja nie odnowi się po nowej cenie. Termin i dostępne działania sprawdzisz w powiadomieniu Apple i ustawieniach subskrypcji."
+          },
+          {
+            "type": "paragraph",
+            "text": "Okres próbny, rabat lub oferta promocyjna obowiązują tylko wtedy, gdy Apple pokaże je dla Twojego konta przed zakupem. Ekran Apple określa kwalifikację, długość i cenę oferty oraz cenę i datę pierwszej opłaty po jej zakończeniu. Jeżeli oferta przechodzi w płatną subskrypcję, możesz wyłączyć odnowienie przed terminem wskazanym przez Apple, co najmniej 24 godziny przed końcem okresu próbnego."
           }
         ]
       },
       {
-        "title": "11. Bezpieczeństwo danych",
+        "title": "5. Konta, urządzenia i przywracanie",
         "blocks": [
           {
             "type": "paragraph",
-            "text": "Administrator stosuje odpowiednie środki organizacyjne i techniczne, aby chronić dane osobowe przed nieuprawnionym dostępem, utratą, zmianą lub ujawnieniem."
+            "text": "Za rozliczenia odpowiada konto Apple użyte do zakupu. Fishki przypisuje zweryfikowane uprawnienie do konta Fishki zalogowanego przy zakupie. Adresy e-mail tych kont nie muszą się zgadzać."
           },
           {
             "type": "paragraph",
-            "text": "Należy jednak pamiętać, że żadna metoda transmisji danych przez Internet ani przechowywania danych nie daje pełnej gwarancji bezpieczeństwa."
+            "text": "Na innym kompatybilnym urządzeniu zaloguj się na to samo konto Fishki. Jeśli trzeba odtworzyć zakup App Store, użyj pierwotnego konta Apple i wybierz „Przywróć zakupy” na ekranie planu. Przywracanie odświeża uprawnienie wynikające z kwalifikującej się transakcji. Gdy zakup jest powiązany z innym kontem Fishki lub przywrócenie nie działa, skontaktuj się z nami przed kolejnym zakupem. Przeniesienie uprawnienia na inne konto zależy od możliwości weryfikacji i zasad platformy."
           }
         ]
       },
       {
-        "title": "12. Zmiany Polityki prywatności",
+        "title": "6. Wygaśnięcie, zwrot i usunięcie konta",
         "blocks": [
           {
             "type": "paragraph",
-            "text": "Administrator może zmienić niniejszą Politykę prywatności, w szczególności w przypadku:"
-          },
-          {
-            "type": "list",
-            "items": [
-              "zmiany funkcji strony lub aplikacji,",
-              "zmiany dostawców usług,",
-              "zmiany przepisów prawa,",
-              "zmiany sposobu przetwarzania danych."
-            ]
+            "text": "Po wygaśnięciu lub skutecznym cofnięciu zakupu w wyniku zwrotu dostęp wraca do Free, chyba że zachowujesz inne ważne uprawnienie. Wygaśnięcie samo w sobie nie usuwa zapisanych fiszek, talii ani historii. Podstawowe funkcje pozostają dostępne. Zaawansowane statystyki, korzystanie z części wydarzeń oraz tworzenie lub edycja elementów objętych limitami mogą być ograniczone w planie Free, także w odniesieniu do materiałów utworzonych w Premium."
           },
           {
             "type": "paragraph",
-            "text": "Nowa wersja Polityki prywatności zostanie opublikowana na stronie."
+            "text": "Odinstalowanie aplikacji, wylogowanie i usunięcie konta Fishki nie anulują odnowienia Apple. Po usunięciu konta tracisz dostęp do tego konta i jego danych w zakresie opisanym w /privacy. Zarządzaj aktywną subskrypcją osobno w Apple. Usunięcie konta nie daje automatycznie zwrotu ani automatycznego przeniesienia zakupu. Instrukcja usunięcia jest pod /delete-account."
           }
         ]
       },
       {
-        "title": "13. Kontakt",
+        "title": "7. Problemy, reklamacje i zwroty",
         "blocks": [
           {
             "type": "paragraph",
-            "text": "W sprawach dotyczących prywatności i danych osobowych napisz na:"
+            "text": "Problemy z obciążeniem, metodą płatności, odnowieniem lub potwierdzeniem zakupu zgłoś do Apple. Wniosek o zwrot zakupów App Store możesz złożyć przez https://reportaproblem.apple.com. Apple rozpatruje wnioski sklepowe według swoich zasad i obowiązującego prawa. W razie problemu z płatnością sprawdź status w ustawieniach Apple. Dalszy dostęp w okresie ponawiania płatności zależy od potwierdzonego uprawnienia."
           },
           {
             "type": "paragraph",
-            "text": "support@fishki-med.com"
+            "text": "Problemy z aktywacją, przywróceniem lub zgodnością Premium zgłoś na support@fishki-med.com albo na adres z sekcji 1. Podaj adres konta Fishki, opis sprawy i, jeśli go masz, identyfikator zamówienia Apple. Nie wysyłaj hasła ani danych karty. Reklamację możesz zgłosić bez wcześniejszego wniosku do Apple. Na reklamację konsumenta odpowiadamy w ciągu 14 dni na trwałym nośniku, z ustawowym skutkiem braku odpowiedzi opisanym w /terms."
+          },
+          {
+            "type": "paragraph",
+            "text": "Jeśli Premium nie zostało dostarczone lub jest niezgodne z umową, zastosowanie mają uprawnienia ustawowe opisane w /terms, w tym dostarczenie lub doprowadzenie do zgodności, a w ustawowych przypadkach obniżenie ceny albo odstąpienie i należny zwrot. Procedura Apple pozostawia te prawa i obowiązki Fishki w mocy."
+          }
+        ]
+      },
+      {
+        "title": "8. Ustawowe odstąpienie od umowy",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Konsument w Polsce może co do zasady odstąpić od umowy zawartej na odległość bez podania przyczyny w ciągu 14 dni od jej zawarcia. Polskie warunki Apple przewidują 14 dni od otrzymania potwierdzenia pierwszej subskrypcji. Jeżeli nie przekazano wymaganej informacji o prawie odstąpienia, termin ustawowy może wydłużyć się o 12 miesięcy. Jeżeli informację uzupełniono w tym okresie, termin upływa 14 dni od jej otrzymania. Do zachowania terminu wystarczy wysłać oświadczenie przed jego upływem. Obowiązują również korzystniejsze bezwzględnie wiążące przepisy właściwe dla konsumenta."
+          },
+          {
+            "type": "paragraph",
+            "text": "Aby odstąpić od transakcji z Apple, skorzystaj z funkcji odstąpienia w historii zakupów, jeżeli Apple udostępnia ją dla transakcji, albo wyślij jednoznaczne oświadczenie na rightofwithdrawal@apple.com lub do sprzedawcy wskazanego na potwierdzeniu. Jeżeli odstępujesz od umowy zawartej z Fishki, napisz na support@fishki-med.com lub na adres z sekcji 1. Formularz poniżej jest dobrowolny. Należny zwrot następuje bez zbędnej zwłoki, nie później niż 14 dni od otrzymania oświadczenia, tą samą metodą płatności, chyba że zgodzisz się na inną bezkosztową metodę."
+          },
+          {
+            "type": "paragraph",
+            "text": "Przy odpłatnej usłudze rozpoczętej przed upływem terminu odstąpienia proporcjonalna opłata jest możliwa tylko wtedy, gdy wyraźnie zażądano wcześniejszego rozpoczęcia i przekazano wymagane informacje. Samo odblokowanie dostępu do trwającej subskrypcji nie oznacza pełnego wykonania usługi. Prawo odstąpienia od odpłatnej usługi można utracić po pełnym wykonaniu, jeśli konsument uprzednio wyraził wyraźną zgodę, został poinformowany o jej skutku i przyjął go do wiadomości. Ustawowy wyjątek dla odpłatnych treści cyfrowych dostarczanych bez nośnika fizycznego stosuje się tylko do takiego świadczenia i po spełnieniu wszystkich właściwych przesłanek, w tym uprzedniej wyraźnej zgody, potwierdzenia przyjęcia do wiadomości utraty prawa oraz wymaganego potwierdzenia umowy na trwałym nośniku."
+          }
+        ]
+      },
+      {
+        "title": "9. Wzór formularza odstąpienia",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Do sprzedawcy wskazanego na potwierdzeniu. Dla polskich transakcji Apple możesz wskazać Apple Distribution International Ltd., Apple Support, Hollyhill Industrial Estate, Hollyhill, Cork, Irlandia, rightofwithdrawal@apple.com. Dla umowy zawartej z Fishki użyj danych z sekcji 1."
+          },
+          {
+            "type": "quote",
+            "text": "Niniejszym informuję o odstąpieniu od umowy o świadczenie usługi Fishki Premium.\nData zawarcia umowy / otrzymania usługi: …\nIdentyfikator zamówienia (jeśli dostępny): …\nImię i nazwisko konsumenta: …\nAdres konsumenta: …\nData: …\nPodpis (tylko na papierze): …"
+          }
+        ]
+      },
+      {
+        "title": "10. Preorder, zmiany i zakończenie oferty",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Zakupy dokonane w ramach preorderu zachowują prawa i gwarancje z warunków obowiązujących w dniu zamówienia. Warunki dotyczące okresu Premium, początku dostępu i zwrotu znajdziesz w /preorder-terms. Ten regulamin nie przekształca preorderu w odnawialną subskrypcję."
+          },
+          {
+            "type": "paragraph",
+            "text": "Zasady zmian umowy i zakończenia usługi opisuje /terms. Zmiany mogą wynikać z prawa, bezpieczeństwa lub zmian technicznych koniecznych do obsługi sklepu. O zmianach istotnych dla trwającej umowy informujemy z odpowiednim wyprzedzeniem na trwałym nośniku i wskazujemy prawa użytkownika. Jeśli przestaniemy oferować subskrypcję, poinformujemy o skutkach dla istniejących okresów i kolejnych odnowień. Nabyte prawa, należne zwroty i ustawowe środki ochrony pozostają w mocy."
           }
         ]
       }

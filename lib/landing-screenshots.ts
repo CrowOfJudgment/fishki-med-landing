@@ -11,8 +11,14 @@ export const LANDING_SCREENSHOTS = {
   ],
   editor: [
     {
-      src: "/images/app-screenshots/landing/flashcard-editor.png",
+      src: "/images/app-screenshots/landing/editor-current.webp",
       view: "editor",
+    },
+  ],
+  imageOcclusion: [
+    {
+      src: "/images/app-screenshots/landing/image-occlusion-editor.webp",
+      view: "imageOcclusion",
     },
   ],
   cloze: [
@@ -34,7 +40,7 @@ export const LANDING_SCREENSHOTS = {
   ],
   smartReview: [
     {
-      src: "/images/app-screenshots/landing/smart-review-question.png",
+      src: "/images/app-screenshots/landing/smart-review-current.webp",
       view: "question",
     },
     {
@@ -50,7 +56,7 @@ export const LANDING_SCREENSHOTS = {
       view: "hard",
     },
     {
-      src: "/images/app-screenshots/landing/smart-review-good.png",
+      src: "/images/app-screenshots/landing/smart-review-swipe.webp",
       view: "good",
     },
     {
@@ -60,4 +66,13 @@ export const LANDING_SCREENSHOTS = {
   ],
 } as const;
 
-export const EXAM_PLANNING_SCREENSHOT = LANDING_SCREENSHOTS.examPlanner[1].src;
+const detailsPath = "/images/app-screenshots/details";
+
+export const LANDING_DETAILS = {
+  decks: { src: `${detailsPath}/study-decks.webp`, width: 1260, height: 718 },
+  studyMode: { src: `${detailsPath}/study-mode.webp`, width: 1260, height: 1555 },
+  todayPlan: { src: `${detailsPath}/today-plan.webp`, width: 1260, height: 1561 },
+  effectiveness: { src: `${detailsPath}/study-effectiveness.webp`, width: 1260, height: 1406 },
+  memory: { src: `${detailsPath}/memory-status.webp`, width: 1260, height: 849 },
+  consistency: { src: `${detailsPath}/study-consistency.webp`, width: 1260, height: 869 },
+} as const;

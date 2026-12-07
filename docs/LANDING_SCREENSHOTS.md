@@ -1,23 +1,22 @@
 # Screenshoty aplikacji na landing
 
-Landing pokazuje wyłącznie zrzuty z działającej aplikacji Fishki. Wszystkie 12 plików dostarczył użytkownik 16 października 2026. Oryginalne PNG 1260 × 2736 zachowano bez retuszu i kadrowania.
+Karuzela pokazuje wyłącznie zrzuty pełnego ekranu z działającej aplikacji Fishki. Angielskie ekrany są wspólne dla polskiej i angielskiej wersji landingu. Podpisy i opisy są lokalizowane. Mapowanie obrazów znajduje się w `lib/landing-screenshots.ts`.
 
-Angielskie ekrany aplikacji są wspólne dla polskiej i angielskiej wersji landingu. Podpisy i opisy pozostają lokalizowane. Mapowanie: `lib/landing-screenshots.ts`. Pliki: `public/images/app-screenshots/landing/`.
+## Karuzela
 
-## Karuzela — pięć tematów
+1. Codzienna nauka — `daily-study.png`.
+2. Edytor fiszek — `editor-current.webp` (IMG_0832).
+3. Fiszki z lukami — `cloze-question.png`, `cloze-answer.png`.
+4. Planer egzaminów — `exam-calendar.png`, `exam-details.png`.
+5. Inteligentne powtórki — `smart-review-current.webp` (IMG_0827), `smart-review-answer.png`, `smart-review-again.png`, `smart-review-hard.png`, `smart-review-swipe.webp` (IMG_0829), `smart-review-easy.png`.
+6. Maskowanie obrazu — `image-occlusion-editor.webp` (IMG_0872).
 
-1. Daily Study: `daily-study.png` (załącznik 8).
-2. Flashcard Editor: `flashcard-editor.png` (załącznik 11, edytor z cloze i klawiaturą).
-3. Cloze Deletion: `cloze-question.png` oraz `cloze-answer.png` (załączniki 6 i 7).
-4. Exam Planner: `exam-calendar.png` oraz `exam-details.png` (załączniki 10 i 9).
-5. Smart Reviews: `smart-review-question.png` (12, obraz histologiczny), `smart-review-answer.png` (1), `smart-review-again.png` (5), `smart-review-hard.png` (4), `smart-review-good.png` (2), `smart-review-easy.png` (3).
+Przyciski „Widoki ekranu” przełączają zapisane zrzuty. Każdy temat zaczyna się od pierwszego widoku.
 
-Przy tematach z kilkoma obrazami przyciski „Widoki ekranu” pozwalają wybrać zapisany screenshot. Nie odtwarzają działania nauki ani oceniania w aplikacji. Każdy temat zaczyna się od pierwszego widoku.
+## Wycinki interfejsu
 
-## Sekcja planowania egzaminów
+- Wybór materiału i trybu nauki — `study-decks.webp` (IMG_0822) i `study-mode.webp` (IMG_0826).
+- Planer egzaminów — `today-plan.webp` (IMG_0854).
+- Statystyki — `study-effectiveness.webp` (IMG_0873), `memory-status.webp` (IMG_0874) i `study-consistency.webp` (IMG_0820). Dane są przykładowe.
 
-`exam-details.png` pokazuje plan nauki na dziś, projected recall i postęp materiału. Zastępuje wcześniejsze puste miejsce na screenshot.
-
-## Formularz aktualności
-
-Obie wersje językowe korzystają z nowego formularza Tally `OQ1dDM`, dostarczonego przez użytkownika. Początkowa wysokość ramki to 174 px; skrypt Tally dopasowuje ją dynamicznie. W przypadku błędu ładowania skryptu ramka korzysta z fallbacku dostarczonego w kodzie Tally.
+Nowe obrazy z folderu `nowescreeny` przekonwertowano na WebP z zachowaniem wymiarów i kadru. Wycinki są prezentowane bez ramki urządzenia. Plansze zawierające hasła i kompozycje ze zrzutami pozostały w `public/images/app-screenshots/showcase` jako materiały App Store.

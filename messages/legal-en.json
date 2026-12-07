@@ -3,370 +3,186 @@
     "back": "Back to homepage",
     "badge": "Terms of use",
     "title": "Fishki Terms of Use",
-    "lastUpdated": "Last updated: September 17, 2026",
-    "intro": "",
+    "lastUpdated": "Version dated 6 December 2026 • Effective on publication, subject to notice periods and protection of accrued rights.",
+    "intro": "Account, study, Premium and consumer rights.",
     "sections": [
       {
-        "title": "1. General provisions",
+        "title": "1. Operator and agreement",
         "blocks": [
           {
             "type": "paragraph",
-            "text": "These Terms of Use govern the use of the Fishki website available at:"
+            "text": "Mateusz Buczak, operating as an unregistered business activity under Polish law\nAddress: ul. Ks. Alojzego Koziełka 106, 44-190 Knurów, Poland\nEmail: support@fishki-med.com\nPhone: +48 739 068 550"
           },
           {
             "type": "paragraph",
-            "text": "https://www.fishki-med.com/"
-          },
-          {
-            "type": "paragraph",
-            "text": "and, once it becomes available, the Fishki application."
-          },
-          {
-            "type": "paragraph",
-            "text": "The owner and operator of the website is:"
-          },
-          {
-            "type": "paragraph",
-            "text": "Mateusz Buczak, operating as an unregistered business activity under Polish law\nAddress: ul. Ks. Alojzego Koziełka 106, 44-190 Knurów, Poland\nEmail: support@fishki-med.com"
-          },
-          {
-            "type": "paragraph",
-            "text": "Hereinafter: the \"Operator\"."
+            "text": "These Terms cover fishki-med.com and the Fishki service. Review the documents before creating an account or purchasing. The Privacy Policy /privacy describes data processing. Accepting these Terms does not grant marketing consent. See /preorder-terms for past orders and the associated rights."
           }
         ]
       },
       {
-        "title": "2. Nature of the website",
+        "title": "2. Service and requirements",
         "blocks": [
           {
             "type": "paragraph",
-            "text": "The Fishki website is used to:"
-          },
-          {
-            "type": "list",
-            "items": [
-              "present the planned educational application,",
-              "show an interactive demo,",
-              "collect waitlist registrations,",
-              "sell the preorder for a 12-month Fishki Premium subscription,",
-              "provide information about product development."
-            ]
+            "text": "Fishki is publicly available on iOS through the App Store (https://apps.apple.com/app/id6809584475). Android is in testing. The website provides product information, legal documents and an Android testing signup form. Fishki supports flashcard creation and import, quick study, FSRS review, planning and progress tracking. Features vary by version and plan."
           },
           {
             "type": "paragraph",
-            "text": "The content on the website is informational and marketing material. It does not constitute medical, legal, tax or educational advice."
+            "text": "You need a compatible device and OS version as listed in the current App Store listing. Viewing the website requires a current browser. Downloading the app, creating an account, signing in, syncing, purchasing and restoring access require internet. Materials saved to the device and their reviews are available offline to the extent downloaded. Your internet provider’s terms apply to connection costs. File access and notifications depend on system permissions."
+          },
+          {
+            "type": "paragraph",
+            "text": "Sync links content, images, settings and progress to your Fishki account for use on devices signed into that account. Offline changes are transmitted when connectivity returns; errors or conflicts may require retries or resolution. Before switching devices, check sync has completed and keep any needed export. This does not exclude the Operator’s statutory liability."
           }
         ]
       },
       {
-        "title": "3. Application demo",
+        "title": "3. Accounts and use",
         "blocks": [
           {
             "type": "paragraph",
-            "text": "The demo available on the website shows the direction of product development and an example of how the application may work."
+            "text": "The account service contract starts when an account is created and continues indefinitely. Keep details current, protect access and do not share sign-in credentials. Minors need a guardian’s involvement or permission where required by law; Fishki is not directed at children."
           },
           {
             "type": "paragraph",
-            "text": "The demo:"
-          },
-          {
-            "type": "list",
-            "items": [
-              "is not the final version of the application,",
-              "may run only locally in the browser,",
-              "may have limited features,",
-              "may differ from the future version of the application,",
-              "may contain simplified sample data."
-            ]
+            "text": "You may stop using the account and request deletion in the app or through /delete-account. The current in-app process schedules deletion after 7 days and displays the date. Signing out and uninstalling do not cancel store subscriptions. Download any needed export before deletion. Data handling and legal deletion exceptions are described at /privacy."
           },
           {
             "type": "paragraph",
-            "text": "The Operator may change, limit or remove the demo at any time."
+            "text": "Where the law requires a legal representative for an agreement or purchase, obtain their involvement before proceeding. In Poland, a representative generally acts for children under 13, and users aged 13 to 17 generally require consent to incur an obligation, subject to Civil Code exceptions."
           }
         ]
       },
       {
-        "title": "4. Waitlist",
+        "title": "4. Fishki Free and Fishki Premium",
         "blocks": [
           {
             "type": "paragraph",
-            "text": "A user may join the waitlist by providing the required information, in particular an email address."
+            "text": "Fishki Free includes flashcard creation, study and review with limits on selected features, including planning, image occlusion and imports. Premium expands these features. The [Fishki Premium Purchase and Subscription Terms](/premium-terms) describe the offer, activation, payments, renewals and refunds."
           },
           {
             "type": "paragraph",
-            "text": "Joining the waitlist is free and does not oblige the user to purchase the application."
-          },
-          {
-            "type": "paragraph",
-            "text": "People on the waitlist may receive messages about:"
-          },
-          {
-            "type": "list",
-            "items": [
-              "Fishki development,",
-              "the application launch,",
-              "testing opportunities,",
-              "surveys and product questions,",
-              "Fishki-related offers."
-            ]
-          },
-          {
-            "type": "paragraph",
-            "text": "The user may unsubscribe at any time by clicking the unsubscribe link in an email or contacting the Operator."
-          },
-          {
-            "type": "paragraph",
-            "text": "Email messages may be delivered through an external email service provider, currently Resend."
+            "text": "Preorder customers retain the rights applicable on their order date, including the Premium period and refund guarantee under their order terms. The archived terms remain available at /preorder-terms."
           }
         ]
       },
       {
-        "title": "5. Preorder",
+        "title": "5. Content and licence",
         "blocks": [
           {
             "type": "paragraph",
-            "text": "The purchase of a preorder for a 12-month Fishki Premium subscription is governed by a separate document: the Fishki Premium 12-Month Subscription Preorder and Sales Terms. An invitation to private beta testing may be an additional free opportunity and is not the subject of the purchase."
+            "text": "You keep rights to your content. Upload only material you have rights or another lawful basis to use. Do not upload identifiable patient data or medical records; do not infringe copyright, privacy or others’ security."
           },
           {
             "type": "paragraph",
-            "text": "If these Terms of Use conflict with the Preorder Terms, the Preorder Terms take precedence for matters concerning the preorder purchase."
+            "text": "You grant the Operator a non-exclusive, royalty-free right to technically store, copy, process and display content solely to provide your selected features, sync, backups and request handling. It lasts for service provision and necessary copy deletion; it does not cover selling your content or publishing it without your decision."
+          },
+          {
+            "type": "paragraph",
+            "text": "Do not bypass security, access other accounts, spread malware or disrupt the service. Restrictions on copying and analysing software do not limit rights granted by mandatory law. Rights to the app, brand and interface belong to their respective holders; you receive a right to use them under the agreement."
+          },
+          {
+            "type": "paragraph",
+            "text": "Providing unlawful content, including by import, is prohibited. You can report an infringement to support@fishki-med.com with the information needed to identify it."
           }
         ]
       },
       {
-        "title": "6. User account",
+        "title": "6. Educational tool",
         "blocks": [
           {
             "type": "paragraph",
-            "text": "Once released, Fishki may require the user to create an account."
-          },
-          {
-            "type": "paragraph",
-            "text": "The user agrees to provide accurate information and secure access to their account."
-          },
-          {
-            "type": "paragraph",
-            "text": "The user should not share login details with third parties."
-          },
-          {
-            "type": "paragraph",
-            "text": "The Operator may block or restrict account access if the user violates these Terms, the law or the rights of others."
+            "text": "Fishki does not provide medical advice, diagnoses or treatment decisions. Materials may contain errors; verify them against current sources, particularly before applying knowledge in clinical practice. Review algorithms and statistics support learning but do not guarantee an exam result or knowledge level."
           }
         ]
       },
       {
-        "title": "7. User materials",
+        "title": "7. Supply, conformity and updates",
         "blocks": [
           {
             "type": "paragraph",
-            "text": "After the application launches, users may create, add or store their own educational materials, including flashcards, text, images, notes, decks or other content."
+            "text": "The Operator is responsible for supply and conformity of digital content or services under applicable consumer law, including required conformity and security updates for the relevant supply period. We inform you about required updates and consequences of not installing them."
           },
           {
             "type": "paragraph",
-            "text": "The user is responsible for materials added to the application and represents that they hold the rights or permissions required to use them."
+            "text": "If the service does not conform to the contract, consumers may request conformity free of charge, within a reasonable time and without significant inconvenience. In statutory circumstances, including impossible, unsuccessful or refused remedies or serious non-conformity, they may request a price reduction or terminate the contract. Rights for failure to supply remain intact. Equivalent rights also apply to sole traders where Polish law grants consumer protection."
           },
           {
             "type": "paragraph",
-            "text": "Users may not add materials that:"
-          },
-          {
-            "type": "list",
-            "items": [
-              "violate the law,",
-              "infringe copyright or other third-party rights,",
-              "contain unlawful, offensive or discriminatory content,",
-              "contain third-party personal data without a legal basis,",
-              "circumvent application security,",
-              "disrupt the application."
-            ]
+            "text": "For a paid digital service supplied continuously, we are responsible for conformity throughout the contract. If it is not supplied, consumers may request supply and withdraw if it does not follow without undue delay or within an agreed additional period. Statutory exceptions allow withdrawal without first requesting supply. Refunds due following a price reduction or termination for lack of conformity are made within the statutory 14-day period."
           }
         ]
       },
       {
-        "title": "8. Intellectual property rights",
+        "title": "8. Withdrawal from distance contracts",
         "blocks": [
           {
             "type": "paragraph",
-            "text": "The website, Fishki name, interface elements, text, graphics, logo, website layout, code and other elements created by the Operator are protected by law."
+            "text": "Where you have a statutory right to withdraw from a distance contract with Fishki, you may do so without giving a reason within 14 days of contracting. Send an unambiguous notice before the deadline to support@fishki-med.com or the Operator’s postal address. If you did not receive required information about withdrawal, the period is extended in accordance with applicable law."
           },
           {
             "type": "paragraph",
-            "text": "The user does not acquire intellectual property rights to Fishki beyond the right to use the website or application in accordance with these Terms."
-          },
-          {
-            "type": "paragraph",
-            "text": "The user retains the rights to their own materials added to the application."
-          },
-          {
-            "type": "paragraph",
-            "text": "By adding materials, the user grants the Operator a non-exclusive, royalty-free technical licence to store, process and display them only to the extent required for the application to operate."
+            "text": "See /premium-terms for App Store withdrawal and refunds and a model withdrawal form."
           }
         ]
       },
       {
-        "title": "9. Prohibited conduct",
+        "title": "9. Availability, changes and termination",
         "blocks": [
           {
             "type": "paragraph",
-            "text": "The user may not:"
+            "text": "Maintenance or failures may interrupt service. We work to restore it and limit impact. This does not exclude liability for conformity of the paid service."
           },
           {
-            "type": "list",
-            "items": [
-              "use the website or application unlawfully,",
-              "attempt unauthorised access to the Operator's systems,",
-              "copy, reverse engineer or decompile the application where doing so would violate the law,",
-              "automatically download website content without the Operator's consent,",
-              "disrupt the website or application,",
-              "use Fishki to distribute malware,",
-              "violate the rights of other users."
-            ]
+            "type": "paragraph",
+            "text": "Changes beyond maintaining conformity may be justified by law, security, interoperability or technical development. They carry no additional cost and are explained clearly. If a change negatively affects access or use more than minimally, we provide advance notice on a durable medium of its nature, timing and the statutory 30-day right to terminate free of charge, unless an unchanged, conforming service remains available without extra cost."
+          },
+          {
+            "type": "paragraph",
+            "text": "A serious breach of law or these Terms, including a security threat or unlawful content, may result in proportionate restrictions or suspension, or termination for a lasting or repeated serious breach. We generally give advance notice, explain the reason and allow you to respond. If there is an urgent threat, we may act immediately and explain the reasons when safe and lawful. You may challenge the decision by contacting the Operator. Ending a paid service preserves refunds, export and other statutory remedies. The Operator is liable in accordance with the contract and applicable law."
+          },
+          {
+            "type": "paragraph",
+            "text": "If we discontinue the service, we will give advance notice on a durable medium about the end date and how to retrieve materials, where possible and lawful. Following termination, consumers may retrieve non-personal content they supplied or created within a reasonable time and in a commonly used format, to the extent required by law."
           }
         ]
       },
       {
-        "title": "10. Availability and product changes",
+        "title": "10. Complaints and disputes",
         "blocks": [
           {
             "type": "paragraph",
-            "text": "The Operator will take reasonable steps to keep the website and application working properly but does not guarantee uninterrupted availability of the website, demo or application."
+            "text": "Contact support@fishki-med.com or the Operator’s postal address. Describe the issue and the outcome you want. An order identifier or account email helps identify the case. Do not send passwords or card details. We answer consumer complaints within 14 days on paper or another durable medium. Unless the law provides otherwise, missing that deadline means the complaint is accepted."
           },
           {
             "type": "paragraph",
-            "text": "They may be temporarily unavailable because of:"
-          },
-          {
-            "type": "list",
-            "items": [
-              "technical work,",
-              "failures,",
-              "infrastructure changes,",
-              "actions of third parties,",
-              "circumstances beyond the Operator's control."
-            ]
+            "text": "You may seek help from a consumer ombudsman or competent alternative dispute resolution body, such as the Polish Trade Inspection (information: https://polubowne.uokik.gov.pl). If a dispute remains unresolved, we provide the legally required statement about participation or refusal to participate in ADR. Court proceedings remain available."
           },
           {
             "type": "paragraph",
-            "text": "The Operator may develop, change, remove or add application features."
+            "text": "Polish law applies without depriving consumers of mandatory protections in their habitual country of residence. We do not impose exclusive jurisdiction of courts at the Operator’s address on consumers."
+          },
+          {
+            "type": "paragraph",
+            "text": "For a cross-border consumer dispute in the EU, Iceland or Norway, the European Consumer Centre can assist (https://konsument.gov.pl)."
           }
         ]
       },
       {
-        "title": "11. No medical advice",
+        "title": "11. Stores and Apple licence terms",
         "blocks": [
           {
             "type": "paragraph",
-            "text": "Fishki is an educational tool."
-          },
-          {
-            "type": "paragraph",
-            "text": "Content in the application, demo or user materials does not constitute medical, diagnostic or therapeutic advice."
-          },
-          {
-            "type": "paragraph",
-            "text": "Users should independently verify educational materials, especially when studying for exams, participating in clinical practice or working with patients."
+            "text": "Your Fishki service agreement is with the Operator. Apple’s Standard EULA applies to the licence for the app downloaded from the App Store (https://www.apple.com/legal/internet-services/itunes/dev/stdeula/). These Terms govern the service. See /premium-terms for Apple’s role in transactions."
           }
         ]
       },
       {
-        "title": "12. Liability",
+        "title": "12. Versions and changes to terms",
         "blocks": [
           {
             "type": "paragraph",
-            "text": "The Operator is liable to consumers in accordance with applicable law."
-          },
-          {
-            "type": "paragraph",
-            "text": "To the extent permitted by law, the Operator is not liable for:"
-          },
-          {
-            "type": "list",
-            "items": [
-              "errors in user-added materials,",
-              "consequences of studying from unverified materials,",
-              "data loss caused by the user's actions,",
-              "technical interruptions,",
-              "decisions based on content available in the application,",
-              "failure to achieve a particular educational result."
-            ]
-          },
-          {
-            "type": "paragraph",
-            "text": "Nothing in these Terms limits consumer rights arising from mandatory provisions of law."
-          }
-        ]
-      },
-      {
-        "title": "13. Complaints",
-        "blocks": [
-          {
-            "type": "paragraph",
-            "text": "Complaints concerning the website or application may be sent to:"
-          },
-          {
-            "type": "paragraph",
-            "text": "support@fishki-med.com"
-          },
-          {
-            "type": "paragraph",
-            "text": "A complaint should include:"
-          },
-          {
-            "type": "list",
-            "items": [
-              "information identifying the user,",
-              "a description of the issue,",
-              "the expected solution."
-            ]
-          },
-          {
-            "type": "paragraph",
-            "text": "The Operator will respond within 14 days of receiving the complaint."
-          }
-        ]
-      },
-      {
-        "title": "14. Personal data",
-        "blocks": [
-          {
-            "type": "paragraph",
-            "text": "The rules for processing personal data are described in the Privacy Policy."
-          }
-        ]
-      },
-      {
-        "title": "15. Changes to the Terms of Use",
-        "blocks": [
-          {
-            "type": "paragraph",
-            "text": "The Operator may change these Terms, in particular because of:"
-          },
-          {
-            "type": "list",
-            "items": [
-              "changes to website or application features,",
-              "the launch of new services,",
-              "changes in law,",
-              "changes to the Operator's details,",
-              "the need to clarify the rules for using Fishki."
-            ]
-          },
-          {
-            "type": "paragraph",
-            "text": "The new version of the Terms will be published on the website."
-          }
-        ]
-      },
-      {
-        "title": "16. Contact",
-        "blocks": [
-          {
-            "type": "paragraph",
-            "text": "Contact the Operator at:"
-          },
-          {
-            "type": "paragraph",
-            "text": "support@fishki-med.com"
+            "text": "The current version is available at /terms. Changes may follow law, security needs or the service changes described above. We notify you of material changes sufficiently in advance, generally at least 14 days, by email or another durable medium, stating the effective date and option to end the agreement; urgent legal or security changes may require a shorter period. We do not retroactively change completed transactions or acquired rights. Where law requires consent or grants more favourable deadlines and rights, those rules apply."
           }
         ]
       }
@@ -376,315 +192,371 @@
     "back": "Back to homepage",
     "badge": "Privacy",
     "title": "Fishki Privacy Policy",
-    "lastUpdated": "Last updated: September 17, 2026",
-    "intro": "",
+    "lastUpdated": "Version dated 6 December 2026 • Effective on publication.",
+    "intro": "How we process website and app data, and how you can control it.",
     "sections": [
       {
-        "title": "1. Data controller",
+        "title": "1. Controller and scope",
         "blocks": [
           {
             "type": "paragraph",
-            "text": "The controller of your personal data is:"
+            "text": "Mateusz Buczak, operating as an unregistered business activity under Polish law\nAddress: ul. Ks. Alojzego Koziełka 106, 44-190 Knurów, Poland\nEmail: support@fishki-med.com\nPhone: +48 739 068 550"
           },
           {
             "type": "paragraph",
-            "text": "Mateusz Buczak, operating as an unregistered business activity under Polish law\nAddress: ul. Ks. Alojzego Koziełka 106, 44-190 Knurów, Poland\nEmail: support@fishki-med.com"
-          },
-          {
-            "type": "paragraph",
-            "text": "Hereinafter: the \"Controller\"."
-          },
-          {
-            "type": "paragraph",
-            "text": "This Privacy Policy explains what data we process, for what purposes, on what legal basis and what rights you have. It may serve to provide the information required when data is collected, including the controller's identity, purposes, legal bases, retention period and data subject rights."
+            "text": "This policy covers fishki-med.com, Fishki on iOS through the App Store, Fishki test builds, accounts, support, Android testing signups and the former product updates list and billing, including past preorders. Send privacy questions and requests to the contact above."
           }
         ]
       },
       {
-        "title": "2. Data we may process",
+        "title": "2. Data, sources and collection",
         "blocks": [
-          {
-            "type": "paragraph",
-            "text": "Depending on how you use the website or application, we may process:"
-          },
           {
             "type": "list",
             "items": [
-              "email address,",
-              "full name where provided,",
-              "preferred device platform for possible free beta testing (iOS, Android, both or undecided),",
-              "answers submitted through the waitlist form,",
-              "preorder purchase information, including the checkout identifier, amount, currency and transaction status,",
-              "payment data provided by the payment provider,",
-              "technical data such as IP address, device type, browser, operating system and cookie identifiers,",
-              "website or application usage data,",
-              "the content of support requests, bug reports and feature suggestions, together with contact details associated with a submission,",
-              "content added by the user after the application launches."
+              "Account: email address, account ID, authentication and session data, profile name and settings. When you sign in with Apple or Google, we receive the provider identifier and the email and profile information it shares. Apple may provide a Private Relay email address. We do not receive your Apple or Google password. For email registration, Supabase Auth handles passwords, address verification and password resets.",
+              "Content and study. We process decks, folders, flashcards, text, photos, image masks, imported data, labels, answers and ratings, study history and time, FSRS parameters and review dates, statistics, events and study plans. The app reads selected source files for import. Sync covers saved materials, including images used in cards. You supply this information or generate it by using Fishki.",
+              "Device and service operation: installation ID, platform, app and OS version, language, time zone, IP address when connecting, and information about sync, errors and network requests.",
+              "Purchases. To assign access, we use the Fishki identifier and product information, transaction identifiers, status, access period, renewal, expiry and refund information received through the store and RevenueCat. Apple handles the store account, billing details and payment method. Fishki receives no card number, security code or Apple Account credentials. When handling past orders or complaints we may also process the amount, currency and payment confirmation.",
+              "Forms and contact: support requests, bug reports, email, optional name, preferred platform, waitlist answers, messages, bug reports and attachments.",
+              "Android testing. If you apply, we store the email address you provide for Google Play testing and the date of your application. We use them to process your application, send instructions and manage access to testing."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Offline data are stored on your device; account and sync features transmit data to Fishki infrastructure. Content is not stored exclusively locally when you use sync. We do not automatically publish private decks or cards."
+          },
+          {
+            "type": "paragraph",
+            "text": "We receive information from other sources, including Apple or Google for sign-in, the purchase platform and RevenueCat for Premium, and former payment providers for settlement. A user may also include another person’s data in their materials or a support request. Where Article 14 GDPR requires us to notify that person, we do so within its time limits, subject to statutory exceptions."
+          }
+        ]
+      },
+      {
+        "title": "3. Purposes and legal bases (GDPR)",
+        "blocks": [
+          {
+            "type": "list",
+            "items": [
+              "Article 6(1)(b): creating and operating accounts, sign-in, storing and syncing content, reviews, planning and user-facing statistics, fulfilling purchases and Premium entitlements, exports and handling contract-related requests. This also covers steps taken at your request before admission to Android testing and administration of your participation.",
+              "Article 6(1)(c): tax and accounting duties, statutory consumer and data protection requests, and other legal obligations.",
+              "Article 6(1)(f): security, preventing abuse, diagnosing errors, service continuity and quality, correspondence unrelated to a contract, and establishing, pursuing or defending claims. These are our legitimate interests; you may object.",
+              "Article 6(1)(a): optional website and app analytics, including the use of Premium purchase history for the measurement described in section 4, and marketing messages within the consent given."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Marketing messages require prior consent under applicable electronic communications law. A purchase, account creation or acceptance of terms is not marketing consent. Essential security, purchase and account messages do not depend on marketing consent. Withdraw consent through the unsubscribe link or by emailing us, without losing basic service functionality. An Android testing signup is used only to administer the test and contact you about it."
+          }
+        ]
+      },
+      {
+        "title": "4. Diagnostics and usage measurement",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Sentry helps detect crashes and errors. Reports may contain app version, OS and device model, error stack and limited technical activity context. App configuration disables default personal information collection, Session Replay and performance tracing sampling. We filter data; do not include passwords, patient information or other confidential data in reports."
+          },
+          {
+            "type": "paragraph",
+            "text": "App usage analytics is optional. In versions that support it, event collection requires you to choose “Allow”. You can change your choice and withdraw consent under Profile → Privacy → App usage analytics. Declining or withdrawing leaves study features and purchased Premium available. Analytics covers account-linked events about openings, sign-ins, feature use, content creation and imports, and study activity. If you allow analytics, we may also use Fishki Premium purchase history, such as subscription purchases, renewals, expirations and refunds, to measure how users choose and renew Premium. It excludes card text, deck names, file names and image contents. Withdrawal stops further analytics and leaves earlier lawful processing unaffected. You may separately exercise your right to erasure. Study history used for scheduling and your statistics operates independently of this consent."
+          },
+          {
+            "type": "paragraph",
+            "text": "If you enable “Website analytics” in the footer, Vercel Web Analytics measures visits, selected clicks and testing form events such as opening the form and the submission result. It covers information such as the page path, element, section and approximate region. Form events exclude the email address entered. Use the same setting to withdraw consent. We use the data to assess the site’s performance and usefulness."
+          },
+          {
+            "type": "paragraph",
+            "text": "Server and authentication logs support connections, error handling and security, including abuse detection. They can include request time and outcome, technical identifiers, connection information and sign-in events. Diagnostics and security operate independently of your product analytics choice."
+          }
+        ]
+      },
+      {
+        "title": "5. Recipients and providers",
+        "blocks": [
+          {
+            "type": "list",
+            "items": [
+              "Vercel: website hosting and Web Analytics - connection and website visit data.",
+              "Apple: the download badge is loaded from Apple’s servers, which receive connection details such as your IP address.",
+              "Railway: API hosting - data used to operate accounts, sync, purchases and support.",
+              "Supabase: authentication, database and file storage - account and app data and Android testing signups.",
+              "Resend: email delivery - recipient address, message content and technical delivery data.",
+              "Tally - data from the former product updates form, where still retained.",
+              "Sentry: error diagnostics - limited technical data described above.",
+              "RevenueCat: in-app purchases and Premium entitlements - Fishki account ID, purchase identifiers, product, subscription status and period, and SDK technical data.",
+              "Apple - App Store, payments, renewals and refunds, and Apple sign-in. Google - Google sign-in and, for Android purchase testing, Google Play transactions. If you are admitted to Android testing, we may share your email address with Google to grant access to testing in Google Play.",
+              "Stripe and PayByLink - handling past orders, settlements and refunds for transactions processed by each provider."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Hosting, database, diagnostics, email delivery and entitlement providers process data on our behalf for their assigned services. Apple, Google and payment providers may act as independent controllers for matters such as their own accounts, billing and fraud prevention. We may disclose data to competent authorities as required by law or to advisers bound by confidentiality where needed to meet an obligation or handle a claim. We do not sell personal data or share it with advertising networks for tracking across apps."
+          }
+        ]
+      },
+      {
+        "title": "6. Transfers outside the EEA",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Provider infrastructure, support or subprocessors may involve processing outside the European Economic Area, including in the USA. Transfers require a basis under GDPR Chapter V: an adequacy decision (for the USA, only recipients covered by the relevant EU-US Data Privacy Framework certification) or standard contractual clauses and additional safeguards where necessary. Contact us for information about safeguards for a specific transfer and a copy of relevant clauses."
+          }
+        ]
+      },
+      {
+        "title": "7. Retention and deletion",
+        "blocks": [
+          {
+            "type": "list",
+            "items": [
+              "Accounts, materials, settings and study history remain while the account is active, subject to section 9. Cards, decks and folders in trash become eligible for scheduled deletion after 30 days. Image and sync records can remain longer where needed for device consistency and deletion processing. When a card is permanently deleted, some review history can remain linked to the account without identifying that card, until account deletion.",
+              "Product measurement, if enabled: detailed events become eligible for deletion 90 days after server receipt, and daily summaries after 365 days. Cleanup is periodic. Minimal first-use, measurement coverage and certain deduplication markers remain until account deletion; entry and sign-in markers expire after 365 days. This does not shorten answer history needed for reviews and user statistics.",
+              "Android testing signups: for as long as needed to process your application and administer your participation. To withdraw, email support@fishki-med.com. We retain records longer only where required by law or needed for a specific claim.",
+              "Waitlist and marketing: until consent is withdrawn or the relevant purpose ends. Minimal consent and opt-out evidence may remain for the time needed to demonstrate compliance and honour opt-outs.",
+              "Purchases and accounting: during contract performance and legally required settlement periods; tax records generally for 5 years from the end of the year in which the tax payment deadline fell, unless longer retention is required by law.",
+              "Support, security logs and diagnostics: as needed to handle the matter or investigate an error or incident; records needed for a specific dispute for the applicable limitation period and proceedings. This does not justify keeping all study history after account deletion.",
+              "Backups. Data may remain in backups for the applicable system’s retention cycle for disaster recovery. Backups have separate retention periods. Contact the controller for information about the retention cycle relevant to your request."
             ]
           }
         ]
       },
       {
-        "title": "3. Purposes and legal bases for processing",
+        "title": "8. Device storage, permissions and website analytics",
         "blocks": [
           {
             "type": "paragraph",
-            "text": "We process data for the following purposes:"
+            "text": "The app uses a local database and storage for offline study, settings, sessions and sync queues. Selecting an image or file shares that selected content with Fishki. Notification permission supports study and event reminders; disable it in app or system settings. Notifications may appear on the lock screen - adjust system previews accordingly. The app schedules reminders locally and the device operating system displays them."
           },
           {
             "type": "paragraph",
-            "text": "3.1. Waitlist management\nWe process data to add you to the waitlist, send Fishki development updates and notify you about the application launch.\n\nLegal basis: consent or the Controller's legitimate interest in serving people interested in the product."
-          },
-          {
-            "type": "paragraph",
-            "text": "3.2. Preorder management\nWe process data to accept and fulfil the preorder for a 12-month Fishki Premium subscription from public launch, confirm payment, link the subscription, and handle refunds and complaints. We may also use the email address and preferred platform to send an optional, free private beta invitation.\n\nLegal basis: performance of a contract or steps taken before entering into a contract; for a testing invitation, the Controller’s legitimate interest in product development."
-          },
-          {
-            "type": "paragraph",
-            "text": "3.3. Product communication\nWe process data to send information about development, tests, surveys and Fishki updates.\n\nLegal basis: consent or the Controller's legitimate interest where communication concerns a product in which the user has previously shown interest."
-          },
-          {
-            "type": "paragraph",
-            "text": "3.4. Marketing\nWith your consent, we may send marketing information about Fishki, promotions, special offers and new features.\n\nLegal basis: consent. You may withdraw consent at any time."
-          },
-          {
-            "type": "paragraph",
-            "text": "3.5. Analytics and website improvement\nWe may analyse website use to improve its operation, measure content effectiveness and develop the product.\n\nLegal basis: the Controller's legitimate interest or consent where required for cookies or similar technologies."
-          },
-          {
-            "type": "paragraph",
-            "text": "3.6. Establishing, pursuing or defending claims\nWe may process data to establish, pursue or defend claims.\n\nLegal basis: the Controller's legitimate interest."
-          },
-          {
-            "type": "paragraph",
-            "text": "3.7. Accounting and tax obligations\nFor preorder purchases, we may process data required for accounting and tax settlements.\n\nLegal basis: a legal obligation incumbent on the Controller."
-          },
-          {
-            "type": "paragraph",
-            "text": "3.8. Support and user submissions\nWe process data to receive and store questions, bug reports and feature suggestions, notify the Controller about new submissions and respond to users.\n\nLegal basis: performance of a contract, steps taken at the user's request or the Controller's legitimate interest in providing support and developing the product."
+            "text": "The site automatically selects a language based on your browser settings. We store your analytics choice in your browser’s local storage. Once enabled, Vercel Web Analytics uses a short-lived visit identifier without analytics cookies. Storage for sessions, settings and offline study supports features you request. Your browser settings let you remove or block site data."
           }
         ]
       },
       {
-        "title": "4. Forms and external providers",
+        "title": "9. Deleting accounts and data",
         "blocks": [
           {
             "type": "paragraph",
-            "text": "We may use external providers for the website, forms, payments, hosting, analytics and email communication."
+            "text": "In the app, go to Profile → account settings → Delete account and confirm. The current procedure schedules deletion after 7 days; the app displays the execution date and signs you out. Signing out or uninstalling does not delete your account."
           },
           {
             "type": "paragraph",
-            "text": "These may include:"
-          },
-          {
-            "type": "list",
-            "items": [
-              "website hosting providers,",
-              "form providers,",
-              "payment operators,",
-              "email tool providers,",
-              "analytics providers,",
-              "application infrastructure providers."
-            ]
+            "text": "Without the app, visit https://www.fishki-med.com/delete-account or email support@fishki-med.com with the subject “Delete Fishki account”. You may also request deletion of selected data. You do not need to reinstall the app or provide a reason. We verify account ownership only as necessary; never send passwords, sign-in codes or full card details."
           },
           {
             "type": "paragraph",
-            "text": "We currently use the following providers in particular:"
-          },
-          {
-            "type": "list",
-            "items": [
-              "Vercel - website hosting,",
-              "Tally - waitlist forms,",
-              "Railway - application API hosting and preorder form processing,",
-              "Supabase - database, user accounts and application data storage,",
-              "Resend - email delivery and notifications concerning accounts, purchases, support and user submissions,",
-              "PayByLink - payments for the Polish version,",
-              "Stripe - payments for the international version."
-            ]
+            "text": "Deletion covers the account and associated content, images, progress, study history, plans and product measurement data, subject to section 7 exceptions. We respond without undue delay, generally within one month; we notify you within that time of any legally permitted extension and its reason."
           },
           {
             "type": "paragraph",
-            "text": "Providers process data only to the extent necessary to provide services to the Controller."
+            "text": "Deleting your account does not turn off automatic renewal in Apple. Manage your subscription separately at https://apps.apple.com/account/subscriptions. Manage Android test purchases through Google Play. Account deletion requests are handled regardless of cancellation. Downloaded exports and other copies you saved remain under your control. See /premium-terms for Apple purchase rules."
           }
         ]
       },
       {
-        "title": "5. Transfers outside the European Economic Area",
+        "title": "10. Your rights",
         "blocks": [
           {
             "type": "paragraph",
-            "text": "Some service providers may process data outside the European Economic Area."
+            "text": "Subject to GDPR conditions, you may access and obtain a copy of your data, correct, erase or restrict processing, and port data processed automatically on consent or contract grounds. You may withdraw consent at any time without affecting prior lawful processing."
           },
           {
             "type": "paragraph",
-            "text": "Where data is transferred outside the EEA, the Controller uses appropriate legal safeguards under data protection law, including standard contractual clauses where required."
+            "text": "You may object on grounds relating to your particular situation to processing based on legitimate interests; you can object to direct marketing at any time. Send requests to support@fishki-med.com. You may complain to the President of the Polish Personal Data Protection Office (https://uodo.gov.pl) or a competent supervisory authority, particularly in your habitual residence, workplace or the place of the alleged infringement."
+          },
+          {
+            "type": "paragraph",
+            "text": "Account and purchase data is required to provide the corresponding service. Other data and consents are voluntary. FSRS and the study plan automatically personalise review order and timing using your answers, progress and settings. This profiles learning progress to personalise study. Fishki does not use this to make solely automated decisions with legal or similarly significant effects under Article 22 GDPR."
           }
         ]
       },
       {
-        "title": "6. Data retention",
+        "title": "11. Audience, sensitive data and security",
         "blocks": [
           {
             "type": "paragraph",
-            "text": "We retain data for the following periods:"
+            "text": "Fishki is an educational tool aimed primarily at adult students. Minors need a legal representative’s involvement or consent where required by law. In Poland, where an information society service is offered directly to a child under 16 and processing relies on consent, the person with parental responsibility must give or authorise it. If you think a child supplied data without a required consent, contact us."
           },
           {
-            "type": "list",
-            "items": [
-              "waitlist data - until the user unsubscribes or the purpose of collection ends,",
-              "marketing data - until consent is withdrawn,",
-              "preorder data - for the period required to perform the contract and handle complaints, refunds and potential claims,",
-              "accounting and tax data - for the period required by law,",
-              "technical and analytics data - for the period set in the relevant analytics tool or cookie settings,",
-              "support requests, bug reports and feature suggestions - for the period required to handle the submission, develop the product and establish, pursue or defend claims,",
-              "user account data - while the account exists and afterwards for the period required for claims or legal obligations."
-            ]
+            "type": "paragraph",
+            "text": "Do not upload identifiable patient information, medical records or other people’s health data. Medical flashcard subject matter does not make Fishki a healthcare service. We use access controls and encryption in transit; sync involves server-side processing and is not represented as end-to-end encryption."
+          },
+          {
+            "type": "paragraph",
+            "text": "Only include another person’s data if you have a lawful basis and meet the applicable notice obligations. If such data reaches us contrary to these rules, contact the controller. See /terms for rules on user content."
           }
         ]
       },
       {
-        "title": "7. User rights",
+        "title": "12. Policy changes",
         "blocks": [
           {
             "type": "paragraph",
-            "text": "You have the right to:"
-          },
+            "text": "We publish the current date and document version. Material processing changes will be communicated through an appropriate channel, such as in-app notice or email. A policy update does not replace fresh consent where required or authorise arbitrary new uses of previously collected data."
+          }
+        ]
+      }
+    ]
+  },
+  "premiumTerms": {
+    "back": "Back to homepage",
+    "badge": "Terms of use",
+    "title": "Fishki Premium Purchase and Subscription Terms",
+    "lastUpdated": "Version dated 6 December 2026 • Effective on publication, subject to notice periods and protection of accrued rights.",
+    "sections": [
+      {
+        "title": "1. Fishki provider and App Store seller",
+        "blocks": [
           {
-            "type": "list",
-            "items": [
-              "access your data,",
-              "rectify your data,",
-              "erase your data,",
-              "restrict processing,",
-              "data portability,",
-              "object to processing,",
-              "withdraw consent at any time,",
-              "lodge a complaint with the President of the Polish Personal Data Protection Office."
-            ]
+            "type": "paragraph",
+            "text": "These terms apply to subscriptions purchased in the Fishki iOS app through the App Store. Fishki Premium is provided by Mateusz Buczak, an individual conducting unregistered business activity, ul. Ks. Alojzego Koziełka 106, 44-190 Knurów, Poland, support@fishki-med.com, +48 739 068 550."
           },
           {
             "type": "paragraph",
-            "text": "Withdrawal of consent does not affect the lawfulness of processing carried out before it was withdrawn."
+            "text": "The seller or entity processing the transaction depends on the Apple Account region, checkout disclosures and transaction receipt. In the Polish App Store, the merchant of record is Apple Distribution International Ltd., Hollyhill Industrial Estate, Hollyhill, Cork, Ireland. Apple handles payment, receipts, renewal billing and store refunds. Fishki supplies the service and handles Premium access and service claims. RevenueCat supplies information needed to verify purchases and entitlements."
           },
           {
             "type": "paragraph",
-            "text": "To exercise your rights, contact:"
-          },
-          {
-            "type": "paragraph",
-            "text": "support@fishki-med.com"
+            "text": "The Fishki Terms of Use /terms and Apple’s terms for your region also apply. See https://www.apple.com/legal/internet-services/itunes/ for regional Apple terms. See /privacy for how Fishki processes data."
           }
         ]
       },
       {
-        "title": "8. Voluntary provision of data",
+        "title": "2. Plans, features and price",
         "blocks": [
           {
             "type": "paragraph",
-            "text": "Providing data is voluntary but may be necessary to:"
-          },
-          {
-            "type": "list",
-            "items": [
-              "join the waitlist,",
-              "purchase the preorder,",
-              "receive application access,",
-              "contact the Controller,",
-              "handle a complaint or refund."
-            ]
+            "text": "If offered in your App Store, you can purchase an auto-renewing monthly or annual (12-month) subscription. Both periods provide the same Premium features while access is active."
           },
           {
             "type": "paragraph",
-            "text": "Failure to provide required data may prevent use of a given feature."
+            "text": "Premium adds plans and events, removes the number limits on image occlusion cards and supported imports, raises file size limits, and provides advanced statistics, review forecasts and exam readiness. Supported formats and technical file limits still apply. Core study, review, sync and offline features are also available on Free."
+          },
+          {
+            "type": "paragraph",
+            "text": "Before you confirm, the App Store shows the total price for the selected period, the currency, applicable taxes included in the price and renewal terms for your account region. The amount on Apple’s confirmation screen applies. Fishki charges no separate fee for that transaction. Internet costs depend on your provider."
           }
         ]
       },
       {
-        "title": "9. Cookies and similar technologies",
+        "title": "3. Purchase and activation",
         "blocks": [
           {
             "type": "paragraph",
-            "text": "The website may use cookies and similar technologies to:"
-          },
-          {
-            "type": "list",
-            "items": [
-              "ensure proper website operation,",
-              "remember user preferences,",
-              "compile statistics,",
-              "measure marketing effectiveness,",
-              "improve the website."
-            ]
+            "text": "Sign in to Fishki, choose a billing period on the Premium screen, review the offer and confirm in Apple’s purchase sheet. You need internet access and an Apple Account eligible for App Store purchases. Confirming in the App Store places an order with an obligation to pay according to the displayed offer. Apple provides the receipt."
           },
           {
             "type": "paragraph",
-            "text": "Users can manage cookies in their browser settings."
-          },
-          {
-            "type": "paragraph",
-            "text": "If analytics or marketing tools require consent, the cookie notice should allow users to give or refuse it."
+            "text": "Premium activates on your Fishki account once Apple confirms the purchase and the entitlement is verified. A transaction awaiting payment or approval may not grant access yet. If a confirmed purchase does not provide access, restore it or contact us as described in section 7."
           }
         ]
       },
       {
-        "title": "10. Children's data",
+        "title": "4. Renewal, cancellation, prices and offers",
         "blocks": [
           {
             "type": "paragraph",
-            "text": "Fishki is intended primarily for medical students and adults."
+            "text": "The subscription renews automatically for another period unless you turn renewal off. Apple charges under its store terms and can charge your payment method within 24 hours before the current period ends. To avoid the next charge, turn off renewal at least 24 hours before the period ends and check the date shown by Apple."
           },
           {
             "type": "paragraph",
-            "text": "A minor wishing to use the application should do so with the consent of a parent or legal guardian where required by law."
+            "text": "On your Apple device, open Settings → your name → Subscriptions → Fishki → Cancel Subscription, or visit https://apps.apple.com/account/subscriptions. Turning off renewal generally leaves access available until the end of the paid period. Refunds and statutory withdrawal have separate effects."
+          },
+          {
+            "type": "paragraph",
+            "text": "Price changes apply to future periods. Apple gives notice of increases and requests consent when required by law or its store rules. Without the required consent, the subscription does not renew at the new price. Check Apple’s notice and subscription settings for dates and options."
+          },
+          {
+            "type": "paragraph",
+            "text": "A trial, discount or promotional offer applies only if Apple shows it for your account before purchase. The Apple sheet specifies eligibility, duration and price, and the date and price of the first charge after the offer. If the offer converts to a paid subscription, turn off renewal by Apple’s deadline and at least 24 hours before the trial ends."
           }
         ]
       },
       {
-        "title": "11. Data security",
+        "title": "5. Accounts, devices and restoring purchases",
         "blocks": [
           {
             "type": "paragraph",
-            "text": "The Controller uses appropriate organisational and technical measures to protect personal data against unauthorised access, loss, alteration or disclosure."
+            "text": "Billing is tied to the Apple Account used for the purchase. Fishki associates the verified entitlement with the Fishki account signed in at purchase. The two email addresses do not need to match."
           },
           {
             "type": "paragraph",
-            "text": "No method of Internet transmission or data storage can provide a complete guarantee of security."
+            "text": "On another compatible device, sign in with the same Fishki account. If you need to restore an App Store purchase, use the original Apple Account and select “Restore Purchases” on the plan screen. Restoring refreshes the entitlement from an eligible transaction. If a purchase is associated with another Fishki account or restore fails, contact us before buying again. Moving the entitlement to another account depends on verification and platform rules."
           }
         ]
       },
       {
-        "title": "12. Changes to the Privacy Policy",
+        "title": "6. Expiry, refunds and account deletion",
         "blocks": [
           {
             "type": "paragraph",
-            "text": "The Controller may change this Privacy Policy, in particular because of:"
-          },
-          {
-            "type": "list",
-            "items": [
-              "changes to website or application features,",
-              "changes of service providers,",
-              "changes in law,",
-              "changes in how data is processed."
-            ]
+            "text": "When access expires or a refund revokes the purchase, the account returns to Free unless another valid entitlement applies. Expiry itself does not delete saved cards, decks or history. Core features remain available. Advanced statistics, use of some events, and creation or editing subject to limits can be restricted on Free, including for materials created with Premium."
           },
           {
             "type": "paragraph",
-            "text": "The new version of the Privacy Policy will be published on the website."
+            "text": "Uninstalling, signing out and deleting your Fishki account do not cancel Apple renewal. Deleting your account ends access to it and its data as described in /privacy. Manage an active subscription separately with Apple. Account deletion does not automatically refund or transfer a purchase. See /delete-account for deletion instructions."
           }
         ]
       },
       {
-        "title": "13. Contact",
+        "title": "7. Issues, complaints and refunds",
         "blocks": [
           {
             "type": "paragraph",
-            "text": "For privacy and personal data matters, contact:"
+            "text": "Contact Apple for charges, payment methods, renewal or purchase receipt issues. You can request an App Store refund at https://reportaproblem.apple.com. Apple handles store refund requests under its terms and applicable law. If payment fails, check your status in Apple settings. Continued access during billing retries depends on verified entitlement."
           },
           {
             "type": "paragraph",
-            "text": "support@fishki-med.com"
+            "text": "For activation, restore or Premium conformity problems, contact support@fishki-med.com or the address in section 1. Include your Fishki email address, a description and your Apple order identifier if available. Do not send passwords or card details. You can complain without first submitting a request to Apple. We respond to consumer complaints within 14 days on a durable medium, with the statutory effect of a missed deadline described in /terms."
+          },
+          {
+            "type": "paragraph",
+            "text": "If Premium is not supplied or does not conform to the contract, the statutory remedies in /terms apply, including supply or bringing the service into conformity, and, where the statutory conditions are met, a price reduction or termination and any refund due. Apple’s process leaves those rights and Fishki’s duties in place."
+          }
+        ]
+      },
+      {
+        "title": "8. Statutory withdrawal",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "In Poland, consumers generally have 14 days from conclusion to withdraw from a distance contract without giving a reason. Apple’s Polish terms provide 14 days from receipt of the initial subscription receipt. If required information about withdrawal was missing, the statutory period may be extended by 12 months. If the information is supplied during that period, the deadline is 14 days from receiving it. Sending the notice before the deadline is sufficient. Any more favourable mandatory consumer rules also apply."
+          },
+          {
+            "type": "paragraph",
+            "text": "To withdraw from an Apple transaction, use the withdrawal option in Apple purchase history if available for that transaction, or send an unambiguous notice to rightofwithdrawal@apple.com or to the seller named on the receipt. To withdraw from a contract with Fishki, contact support@fishki-med.com or the address in section 1. The form below is optional. Any refund due is made without undue delay and within 14 days of receipt of the notice, by the original payment method unless you agree to another method at no cost."
+          },
+          {
+            "type": "paragraph",
+            "text": "For a paid service begun during the withdrawal period, a proportionate charge can apply only where early performance was expressly requested and the required information was supplied. Unlocking an ongoing subscription does not fully perform the service. Withdrawal from a paid service can be lost after full performance where the consumer gave express prior consent, was informed of the consequence and acknowledged it. The exception for paid digital content supplied without a tangible medium applies only to that type of supply and when all statutory requirements are met, including express prior consent, acknowledgement of loss of the right and the required contract confirmation on a durable medium."
+          }
+        ]
+      },
+      {
+        "title": "9. Model withdrawal form",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Send to the seller named on the receipt. For Polish Apple transactions, you can address it to Apple Distribution International Ltd., Apple Support, Hollyhill Industrial Estate, Hollyhill, Cork, Ireland, rightofwithdrawal@apple.com. For a contract with Fishki, use the contact details in section 1."
+          },
+          {
+            "type": "quote",
+            "text": "I hereby give notice that I withdraw from my contract for the supply of Fishki Premium.\nDate of contract / receipt of service: …\nOrder identifier (if available): …\nConsumer name: …\nConsumer address: …\nDate: …\nSignature (paper form only): …"
+          }
+        ]
+      },
+      {
+        "title": "10. Preorders, changes and ending the offer",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Preorder purchases retain the rights and guarantees under the terms applicable on the order date. See /preorder-terms for the Premium period, start of access and refund terms. These terms do not convert a preorder into an auto-renewing subscription."
+          },
+          {
+            "type": "paragraph",
+            "text": "See /terms for changes to the agreement and termination of the service. Changes may be required by law, security needs or technical changes needed to integrate with the store. We give advance notice on a durable medium of material changes to an ongoing agreement and explain the user’s rights. If we stop offering the subscription, we explain what happens to existing periods and future renewals. Accrued rights, refunds due and statutory remedies remain available."
           }
         ]
       }

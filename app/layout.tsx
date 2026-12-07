@@ -1,25 +1,44 @@
 import "./css/style.css";
-import { headers } from "next/headers";
-import { Analytics } from "@vercel/analytics/next";
-import ClickAnalytics from "@/components/click-analytics";
+import SiteAnalytics from "@/components/click-analytics";
 import { I18nProvider } from "@/lib/i18n-context";
-import { getMessages, type Locale } from "@/lib/i18n";
-import type { Viewport } from "next";
+import { getMessages } from "@/lib/i18n";
+import { APP_STORE_ID, indexedPaths, languageAlternates, localizedPath, PLANS_PATH, SITE_URL } from "@/lib/site";
+import { siteRequest } from "@/lib/site-request";
+import type { Metadata, Viewport } from "next";
 
-async function getLocale(): Promise<Locale> {
-  const headerStore = await headers();
-  const acceptLanguage =
-    headerStore.get("accept-language")?.toLowerCase() ?? "";
-  return acceptLanguage.startsWith("pl") ? "pl" : "en";
-}
-
-export async function generateMetadata() {
-  const locale = await getLocale();
-  const messages = getMessages(locale);
+export async function generateMetadata(): Promise<Metadata> {
+  const { locale, path } = await siteRequest();
+  const t = getMessages(locale);
+  const documentTitles: Record<string, string> = {
+    "/privacy": t.privacy.title,
+    "/terms": t.terms.title,
+    [PLANS_PATH]: `${t.premium.comparePlans} | Fishki`,
+    "/premium-terms": t.premiumTerms.title,
+    "/preorder-terms": t.preorderTerms.title,
+    "/delete-account": t.deleteAccount.title,
+    "/preorder/thank-you": t.preorderThankYou.title,
+    "/auth/confirmed": t.seo.accountTitle,
+  };
+  const title = documentTitles[path] ?? t.seo.title;
+  const description = path === "/" ? t.seo.description
+    : path === PLANS_PATH ? t.premium.description
+    : `${title} | Fishki`;
+  const canonical = localizedPath(path, locale);
+  const index = indexedPaths.some((entry) => entry === path);
+  const image = { url: "/images/fishki-preview-social.jpg", width: 1200, height: 630, alt: "Fishki" };
 
   return {
-    title: messages.seo.title,
-    description: messages.seo.description,
+    metadataBase: new URL(SITE_URL),
+    title,
+    description,
+    alternates: { canonical, languages: languageAlternates(path) },
+    robots: { index, follow: true },
+    other: path === "/" ? { "apple-itunes-app": `app-id=${APP_STORE_ID}` } : undefined,
+    openGraph: {
+      type: "website", siteName: "Fishki", title, description, url: canonical,
+      locale: locale === "pl" ? "pl_PL" : "en_US", images: [image],
+    },
+    twitter: { card: "summary_large_image", title, description, images: [image] },
     icons: {
       icon: [
         {
@@ -42,8 +61,6 @@ export async function generateMetadata() {
 export const viewport: Viewport = {
   width: "device-width",
   initialScale: 1,
-  maximumScale: 1,
-  userScalable: false,
   viewportFit: "cover",
 };
 
@@ -52,7 +69,7 @@ export default async function RootLayout({
 }: {
   children: React.ReactNode;
 }) {
-  const locale = await getLocale();
+  const { locale } = await siteRequest();
 
   return (
     <html lang={locale} className="scroll-smooth">
@@ -81,10 +98,9 @@ export default async function RootLayout({
         <I18nProvider locale={locale}>
           <div className="flex min-h-screen flex-col overflow-x-clip">
             {children}
+            <SiteAnalytics />
           </div>
         </I18nProvider>
-        <Analytics />
-        <ClickAnalytics />
       </body>
     </html>
   );

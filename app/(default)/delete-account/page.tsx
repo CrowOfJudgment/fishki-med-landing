@@ -1,21 +1,11 @@
-import type { Metadata } from "next";
-import { headers } from "next/headers";
 import Link from "next/link";
 import { getMessages } from "@/lib/i18n";
-
-export const metadata: Metadata = {
-  title: "Delete your Fishki account | Fishki",
-  description:
-    "Request deletion of your Fishki account and associated data by contacting support@fishki-med.com.",
-  alternates: {
-    canonical: "https://fishki-med.com/delete-account",
-  },
-};
+import { localizedPath } from "@/lib/site";
+import { siteRequest } from "@/lib/site-request";
 
 export default async function DeleteAccountPage() {
-  const headerStore = await headers();
-  const acceptLanguage = headerStore.get("accept-language")?.toLowerCase() ?? "";
-  const t = getMessages(acceptLanguage.startsWith("pl") ? "pl" : "en");
+  const { locale } = await siteRequest();
+  const t = getMessages(locale);
   const copy = t.deleteAccount;
   const supportEmail = "support@fishki-med.com";
   const emailHref = `mailto:${supportEmail}?subject=${encodeURIComponent(copy.emailSubject)}`;
@@ -31,6 +21,8 @@ export default async function DeleteAccountPage() {
             {copy.title}
           </h1>
           <div className="mt-8 space-y-5 text-base leading-8 text-[#274D53]">
+            <p>{copy.inApp}</p>
+            <p>{copy.timing}</p>
             <p>
               {copy.request}{" "}
               <a
@@ -43,10 +35,15 @@ export default async function DeleteAccountPage() {
             </p>
             <p>{copy.emailHint}</p>
             <p>{copy.deletion}</p>
+            <p>{copy.subscriptions}</p>
+            <ul className="list-disc space-y-2 pl-5">
+              <li><a href="https://apps.apple.com/account/subscriptions" className="font-semibold text-[#0F766E] underline underline-offset-4">{copy.appleSubscriptions}</a></li>
+              <li><a href="https://play.google.com/store/account/subscriptions" className="font-semibold text-[#0F766E] underline underline-offset-4">{copy.googleSubscriptions}</a></li>
+            </ul>
             <p className="text-sm leading-7">{copy.retention}</p>
             <p>
               <Link
-                href="/privacy"
+                href={localizedPath("/privacy", locale)}
                 className="font-semibold text-[#0F766E] underline underline-offset-4 hover:text-[#002838]"
               >
                 {copy.privacyLink}

@@ -1,46 +1,23 @@
 {
   "seo": {
-    "title": "Fishki Premium - preorder 12 months",
-    "description": "Fishki medical flashcards, smart reviews and study planning. Preorder 12 months of Fishki Premium starting on the public launch date."
+    "title": "Fishki for iPhone – flashcards and smart reviews",
+    "description": "Create flashcards with text, images and cloze deletion, schedule smart reviews and plan your study. Get Fishki from the App Store or apply for Android testing.",
+    "accountTitle": "Confirm your Fishki account"
   },
   "header": {
-    "problem": "Why Fishki",
-    "studentVoices": "Student voices",
-    "forMedicine": "For medicine",
-    "features": "Features",
     "how": "How it works",
-    "demo": "Demo",
-    "waitlist": "Updates",
-    "cta": "Updates",
-    "ctaAria": "Sign up for Fishki updates",
-    "preorderCta": "Preorder Premium",
-    "preorderCtaAria": "Go to the Fishki Premium annual preorder",
-    "openApp": "Open app",
-    "openAppAria": "Open the Fishki web app",
-    "pricing": "Pricing",
-    "examPlanning": "Exam planning",
-    "faq": "FAQ"
+    "faq": "FAQ",
+    "navigation": "Main navigation",
+    "premium": "Premium",
+    "android": "Android testing"
   },
   "hero": {
-    "badge": "FISHKI · MEDICAL FLASHCARDS",
-    "title": "Less time making flashcards. More time remembering.",
-    "subtitle": "Create flashcards with text, images and cloze deletion. Let smart reviews and exam planning keep your studying on track.",
-    "primaryCta": "Preorder Premium",
-    "secondaryCta": "See Fishki in action",
-    "validation": "Premium starts at public launch.",
-    "mockup": {
-      "deck": "Pharmacology",
-      "count": "124 flashcards",
-      "newCard": "New flashcard",
-      "frontLabel": "Front",
-      "front": "Mechanism of action of beta blockers",
-      "backLabel": "Back",
-      "back": "Blockade of β-adrenergic receptors",
-      "image": "Add image",
-      "gap": "Create blank",
-      "save": "Save card"
-    },
-    "priceBadge": "12 months Premium"
+    "appStore": "Download on the App Store",
+    "android": "Join Android testing",
+    "title": "Study with flashcards. Review when it counts.",
+    "subtitle": "Make your own flashcards, import your materials and study at your own pace. Fishki helps you decide what to review and how to spread out your study before an exam.",
+    "iosAvailability": "iPhone · available on the App Store",
+    "androidAvailability": "Android · closed testing"
   },
   "problem": {
     "badge": "Why Fishki",
@@ -62,99 +39,16 @@
     ]
   },
   "features": {
-    "badge": "4 pillars",
-    "heading": "Everything you need, without the clutter.",
-    "intro": "Fishki shortens the path from lecture material to active recall.",
-    "planned": "Planned",
     "offlineHighlight": {
       "badge": "Offline-first",
       "heading": "Study anywhere. Even without Wi-Fi.",
-      "text": "Your flashcards and study sessions stay available offline, so you can keep learning between classes, on the train or wherever you are."
-    },
-    "items": [
-      {
-        "icon": "edit",
-        "heading": "Create flashcards faster",
-        "text": "Add text, images and cloze deletions without digging through layers of settings."
-      },
-      {
-        "icon": "image",
-        "heading": "Study images, not just text",
-        "text": "Use images and image occlusion for anatomy, histology, diagrams and lecture materials."
-      },
-      {
-        "icon": "reviews",
-        "heading": "Review with a plan",
-        "text": "Fishki tells you what to review today, so important material is still there when the exam arrives."
-      },
-      {
-        "icon": "offline",
-        "heading": "Keep materials offline",
-        "text": "Keep your study material on your device and continue even without internet."
-      }
-    ]
+      "text": "Study from flashcards saved on your device, even without a connection. When you’re back online, Fishki syncs changes across devices signed in to the same account."
+    }
   },
   "demo": {
-    "badge": "App preview",
-    "heading": "Create your first medical flashcard in seconds.",
-    "intro": "Explore the demo and see how Fishki turns medical notes into clear, review-ready flashcards.",
-    "screenLabel": "Interactive preview",
     "showcaseBadge": "How Fishki works",
     "showcaseHeading": "See what real studying looks like in Fishki",
     "showcaseIntro": "Explore the real Fishki app — from creating flashcards to daily reviews and exam planning.",
-    "playBadge": "First flashcard in 10 seconds",
-    "playHeading": "Try the demo and create your first flashcard",
-    "playIntro": "",
-    "stories": {
-      "choose": "Choose a story",
-      "guide": "Demo guide",
-      "completed": "Done. You reached the final study summary screen.",
-      "items": [
-        {
-          "key": "basic",
-          "title": "Create medical flashcards",
-          "description": "Create a deck, add two basic cards and study them through to the summary.",
-          "steps": [
-            "Tap “Add deck” and create a new set.",
-            "Add the first basic card and tap “Next”.",
-            "Add the second card and tap “Save” to return to the deck.",
-            "Tap “Study” in the top-right corner of the deck.",
-            "Choose quick study and tap “Start”.",
-            "Go through the cards until the summary screen."
-          ]
-        },
-        {
-          "key": "cloze",
-          "title": "Turn pharmacology notes into cloze cards",
-          "description": "Create a deck, add one cloze card and finish a short study session.",
-          "steps": [
-            "Tap “Add deck” and create a new set.",
-            "Tap “Add flashcard”.",
-            "Select part of the text, use cloze and tap “Save”.",
-            "Tap “Study” in the top-right corner of the deck.",
-            "Choose quick study and tap “Start”.",
-            "Go through study until the summary screen."
-          ]
-        },
-        {
-          "key": "study",
-          "title": "Review before a colloquium",
-          "description": "Start studying from an example deck and reach the repeat-or-exit choice.",
-          "steps": [
-            "Tap “Study” on one of the example decks.",
-            "Choose quick study and tap “Start”.",
-            "Rate each card as “I know” or “I don't know”.",
-            "On the final screen, choose repeat or return to the deck."
-          ]
-        }
-      ]
-    },
-    "resetInteractive": "Reset interactive demo",
-    "carouselControls": {
-      "previous": "Previous screen",
-      "next": "Next screen",
-      "goTo": "Go to screen"
-    },
     "fixedScreens": [
       {
         "key": "dailyStudy",
@@ -190,239 +84,22 @@
         "label": "Smart Reviews",
         "title": "Review what matters, when it matters",
         "description": "Use smart FSRS scheduling to focus on the cards that need reviewing."
+      },
+      {
+        "label": "Image Occlusion",
+        "title": "Remember what you see",
+        "description": "Hide labels on maps, diagrams and other images, then reveal them as you study.",
+        "key": "imageOcclusion",
+        "number": "06"
       }
     ],
-    "tapHint": "Two product flows",
-    "createFlow": "Create and manage",
-    "studyFlow": "Study a deck",
-    "back": "Back",
-    "next": "Next",
-    "startOver": "Start over",
-    "stepOf": "Step {current} of {total}",
-    "steps": [
-      {
-        "key": "decks",
-        "flow": "create",
-        "nav": "Your decks",
-        "title": "Choose editing or start studying",
-        "description": "Every deck has a separate action for managing cards and starting a study session quickly."
-      },
-      {
-        "key": "type",
-        "flow": "create",
-        "nav": "Inside deck",
-        "title": "See its cards and add another",
-        "description": "Opening a deck shows its flashcards. The floating button opens the new-card editor directly."
-      },
-      {
-        "key": "editor",
-        "flow": "create",
-        "nav": "Create card",
-        "title": "Enter the question and answer",
-        "description": "The editor stays simple while supporting formatting, images and serious medical content."
-      },
-      {
-        "key": "preview",
-        "flow": "study",
-        "nav": "Choose mode",
-        "title": "Choose how you want to study",
-        "description": "Choose free-form quick study or smart reviews scheduled by FSRS. Both modes share the same progress."
-      },
-      {
-        "key": "review",
-        "flow": "study",
-        "nav": "Quick study",
-        "title": "Move through material without extra ratings",
-        "description": "Flip the card and choose only “I know” or “I don't know”."
-      },
-      {
-        "key": "result",
-        "flow": "study",
-        "nav": "Summary",
-        "title": "See your session result",
-        "description": "Check mastery and repeat only the cards you missed when needed."
-      }
-    ],
-    "ui": {
-      "decksTitle": "Your decks",
-      "decksTab": "Flashcards",
-      "plannerTab": "Study",
-      "downloadsTab": "Discover",
-      "profileTab": "Profile",
-      "addDeck": "Add deck",
-      "searchDecks": "Search decks",
-      "newDeckTitle": "New deck",
-      "deckNameLabel": "Deck name",
-      "deckNamePlaceholder": "e.g. Immunology",
-      "cancel": "Cancel",
-      "createDeck": "Create deck",
-      "backNavigation": "Back",
-      "deckAnatomy": "Anatomy - Thorax",
-      "deckPharmacology": "Pharmacology - Antibiotics",
-      "deckPathology": "Pathology - Inflammation and necrosis",
-      "demoTagThorax": "thorax",
-      "demoTagExam": "exam",
-      "demoTagAntibiotics": "antibiotics",
-      "demoTagMechanism": "mechanism",
-      "demoTagInflammation": "inflammation",
-      "demoTagHistology": "histology",
-      "demoCardAnatomyOne": "Which structures form the triangle of auscultation?",
-      "demoCardAnatomyTwo": "The phrenic nerve arises from C3-C5.",
-      "demoCardAnatomyThree": "Trace the cardiac conduction system.",
-      "demoCardAnatomyFour": "Identify the hidden parts of the cardiac conduction system.",
-      "demoCardAnatomyFive": "What is the order of structures in the costal groove?",
-      "demoImageQuestion": "At which step do beta-lactams inhibit bacterial cell wall synthesis?",
-      "demoOcclusionQuestion": "Identify the hidden parts of the cardiac conduction system.",
-      "demoOcclusionHint": "Flip the card to reveal the answer",
-      "due": "due today",
-      "cards": "cards",
-      "addFlashcard": "Add flashcard",
-      "editDeck": "Edit",
-      "studyDeck": "Study",
-      "addCardsBeforeStudy": "Add at least one flashcard to start studying",
-      "deleteCard": "Delete",
-      "editCardTitle": "Edit flashcard",
-      "deckCardsTitle": "Flashcards in this deck",
-      "emptyDeck": "This deck has no flashcards yet.",
-      "sampleCardOne": "Which structures form the triangle of auscultation?",
-      "sampleCardTwo": "Which spinal segments give rise to the phrenic nerve?",
-      "sampleCardThree": "What is the normal sequence of cardiac conduction?",
-      "sampleCardFour": "Identify the hidden parts of the cardiac conduction system.",
-      "sampleCardFive": "What is the order of structures in the costal groove?",
-      "sampleCardAnswerOne": "Trapezius, latissimus dorsi and the medial border of the scapula.",
-      "sampleCardAnswerTwo": "C3-C5, predominantly C4.",
-      "sampleCardAnswerThree": "SA node, AV node, bundle of His, bundle branches and Purkinje fibers.",
-      "sampleCardAnswerFour": "The SA node and the His-Purkinje system.",
-      "sampleCardAnswerFive": "From superior to inferior: intercostal vein, artery and nerve.",
-      "sampleCardSix": "Anatomical spaces of the axilla",
-      "sampleCardSeven": "Innervation of the arm muscles",
-      "sampleCardAnswer": "Example medical answer",
-      "cardTypeButton": "Choose flashcard type",
-      "typeTitle": "Flashcard type",
-      "typeSubtitle": "How do you want to save this information?",
-      "basicType": "Basic Q&A",
-      "basicTypeDesc": "A classic front and back flashcard",
-      "clozeType": "Cloze deletion",
-      "clozeTypeDesc": "Hide key fragments inside a note",
-      "imageType": "Image card",
-      "imageTypeDesc": "Use an image on either side",
-      "occlusionType": "Image occlusion",
-      "occlusionTypeDesc": "Cover labels and parts of an image",
-      "selectedType": "Selected format",
-      "useType": "Use this type",
-      "editorTitle": "New flashcard",
-      "front": "Front",
-      "back": "Back",
-      "frontText": "What nerve innervates the diaphragm?",
-      "backText": "Phrenic nerve - C3, C4, C5.",
-      "note": "Note",
-      "clozeBefore": "The diaphragm is innervated by the",
-      "clozeTermOne": "phrenic nerve",
-      "clozeMiddle": "arising from",
-      "clozeTermTwo": "C3-C5",
-      "clozeQuestion": "The diaphragm is innervated by the […] arising from […].",
-      "clozeAnswer": "phrenic nerve · C3-C5",
-      "imageArea": "Medical image area",
-      "addImage": "Add image",
-      "removeImage": "Remove image",
-      "formatText": "Format text",
-      "addCloze": "Add cloze deletion",
-      "addOcclusion": "Add image occlusion",
-      "clozeActive": "Cloze",
-      "clozeActivePlural": "Clozes",
-      "medicalImage": "Medical image",
-      "uploadedImage": "Uploaded image",
-      "drawOcclusionHint": "Drag to cover an area",
-      "clearOcclusions": "Clear",
-      "formatHint": "Bold, lists and highlights",
-      "save": "Save and preview",
-      "previewAction": "Preview",
-      "saveAndNext": "Save and next",
-      "nextCard": "Next",
-      "saveChanges": "Save",
-      "editCard": "Edit",
-      "closeEditor": "Close editor",
-      "closePreview": "Close preview",
-      "closeStudy": "End study session",
-      "quickEditCard": "Quick edit flashcard",
-      "flipCard": "Flip flashcard",
-      "tapForBack": "Tap the card to see the back",
-      "tapForFront": "Tap the card to return to the front",
-      "untitledCard": "Untitled flashcard",
-      "previewTitle": "Flashcard preview",
-      "chooseStudyMode": "Choose study mode",
-      "availableNow": "Available",
-      "quickStudyTitle": "Quick study",
-      "quickStudyDescription": "A fast session with a simple “I know / I don't know” choice. Ideal before an exam or after a lecture.",
-      "quickStudyInfo": "Quick study information",
-      "cardDirection": "Card direction",
-      "frontToBack": "Front → back",
-      "backToFront": "Back → front",
-      "mixedDirection": "Mixed",
-      "startQuickStudy": "Start quick study",
-      "start": "Start",
-      "smartStudyTitle": "Smart reviews",
-      "smartStudyDescription": "A smart review schedule for retaining large amounts of material long term.",
-      "smartStudyInfo": "Smart review information",
-      "sessionSummary": "Session summary",
-      "sessionDone": "Session complete",
-      "reviewedCards": "Flashcards",
-      "toRepeat": "I don't know",
-      "repeatUnknown": "Repeat cards to reinforce",
-      "repeatAll": "Repeat all",
-      "backToDecks": "Back",
-      "frontSide": "Card front",
-      "backSide": "Answer",
-      "question": "What nerve innervates the diaphragm?",
-      "answer": "Phrenic nerve - C3, C4, C5.",
-      "showAnswer": "Show answer",
-      "continueReview": "Continue to rating",
-      "reviewTitle": "First review",
-      "reviewProgress": "New card",
-      "smartMode": "Spaced repetition",
-      "quickMode": "Quick review",
-      "again": "Again",
-      "hard": "Hard",
-      "good": "Good",
-      "easy": "Easy",
-      "dontKnow": "I don't know",
-      "know": "I know",
-      "chooseRating": "How well did you remember the answer?",
-      "resultsTitle": "Flashcard saved",
-      "savedTo": "Card saved to",
-      "nextReview": "Next review: tomorrow",
-      "difficult": "Marked as difficult",
-      "scheduled": "Review has been scheduled",
-      "done": "Done",
-      "startOver": "Create another flashcard",
-      "planExamTitle": "Plan your study",
-      "examLabel": "Exam",
-      "examName": "Anatomy exam",
-      "examDate": "Exam date",
-      "examDateValue": "June 24",
-      "studyDays": "Time to study",
-      "studyDaysValue": "12 days",
-      "decksToMaster": "Decks to master",
-      "createStudyPlan": "Create study plan",
-      "plannerTitle": "Planner",
-      "examCountdown": "12 days",
-      "today": "Today",
-      "todayTotal": "75 flashcards to review",
-      "todayAnatomy": "New anatomy flashcards",
-      "todayPhysiology": "Physiology reviews",
-      "todayPharmacology": "Difficult pharmacology cards",
-      "plannedForToday": "Planned for today",
-      "startTodayPlan": "Start today's plan",
-      "plannerChooseExam": "Choose an exam",
-      "plannerChooseDate": "Set the exam date",
-      "plannerChooseDecks": "Select decks to master",
-      "plannerChooseDays": "Choose how many days you have",
-      "plannerTodayExample": "Example plan for today:",
-      "plannerExampleAnatomy": "40 new anatomy flashcards",
-      "plannerExamplePhysiology": "25 physiology reviews",
-      "plannerExamplePharmacology": "10 difficult pharmacology cards"
+    "carouselControls": {
+      "previous": "Previous screen",
+      "next": "Next screen",
+      "goTo": "Go to screen",
+      "pause": "Pause slideshow",
+      "play": "Resume slideshow"
     },
-    "postDemoLink": "Ready to study smarter? Preorder Premium for {price} →",
     "screenshotViews": "Screen views",
     "screenshotViewLabels": {
       "dailyStudy": "Daily Study",
@@ -434,207 +111,78 @@
       "again": "Again",
       "hard": "Hard",
       "good": "Good",
-      "easy": "Easy"
+      "easy": "Easy",
+      "imageOcclusion": "Image Occlusion"
     }
   },
   "useCases": {
-    "badge": "Built for medicine",
-    "heading": "Medical knowledge rarely fits on a basic text card.",
-    "intro": "Fishki gives images, diagrams, classifications and structured answers the space they need without making card creation complicated.",
+    "badge": "Use cases",
+    "heading": "Turn any subject into something you can review",
+    "intro": "Combine text, gaps and images to make flashcards that fit what you’re learning.",
     "items": [
       {
-        "label": "Anatomy",
-        "title": "Learn visually",
-        "text": "Study anatomical structures with images, diagrams and image occlusion."
+        "label": "Languages",
+        "title": "Remember vocabulary in context",
+        "text": "Hide a word in an example sentence and try to recall it before revealing the answer."
       },
       {
-        "label": "Pharmacology",
-        "title": "Master the details",
-        "text": "Break down mechanisms, indications and adverse effects into focused questions."
+        "label": "Anatomy",
+        "title": "Identify structures in illustrations",
+        "text": "Cover labels on a diagram and recall each name before revealing it."
       },
       {
         "label": "Exams",
-        "title": "Bring everything together",
-        "text": "Organize material from multiple subjects and stay on track for your next exam."
+        "title": "Spread the work across days",
+        "text": "Assign decks to a deadline and check what’s on your study plan today."
       }
     ]
-  },
-  "howItWorks": {
-    "badge": "How it works",
-    "heading": "A clear study routine without building a system from scratch.",
-    "steps": [
-      {
-        "number": "01",
-        "title": "Create your own cards in seconds.",
-        "text": "Enter a question and answer, add an image or select a fragment as a cloze deletion."
-      },
-      {
-        "number": "02",
-        "title": "Choose quick review or spaced repetition.",
-        "text": "Run a quick session before class or let FSRS schedule long-term reviews for you."
-      },
-      {
-        "number": "03",
-        "title": "Track weak cards and prepare for exams.",
-        "text": "Revisit difficult cards, set an exam date and keep each session manageable."
-      }
-    ]
-  },
-  "cta": {
-    "badge": "Product updates",
-    "title": "Not ready to preorder?",
-    "subtitle": "Stay updated on Fishki’s launch, new features and availability. No commitment.",
-    "benefits": [
-      "Updates about new beta releases",
-      "Useful product and platform updates",
-      "No spam and no commitment"
-    ],
-    "cta": "Fishki updates",
-    "formNote": "Sign up for updates if you only want to follow Fishki development. You can preorder the annual Premium subscription below.",
-    "preorderLink": "Preorder Premium",
-    "preorderAria": "Go to the Fishki Premium annual preorder",
-    "emailLabel": "Your email address",
-    "submitLabel": "Keep me updated",
-    "privacyNote": "No spam. Unsubscribe anytime."
   },
   "proof": {
     "badge": "BUILT WITH MEDICAL STUDENTS",
     "heading": "Shaped by feedback from medical students.",
     "description": "We spoke with medical students about what slows down their studying. Their feedback helped shape Fishki’s approach to flashcard creation, smart reviews and offline learning.",
-    "facts": ["Medical student feedback", "Private testing underway"]
-  },
-  "preorder": {
-    "badge": "Annual subscription preorder",
-    "title": "12 months of Fishki Premium for $18.99",
-    "pricing": {
-      "pl": {
-        "title": "Get a full year of Fishki Premium for PLN 69.",
-        "value": "PLN 69",
-        "note": "One-time payment for 12 months of Premium from public launch. The planned price after launch is PLN 149 per year. Our launch refund guarantee applies.",
-        "comparison": "PLN 69 for a year of Premium in preorder instead of the planned PLN 149 annual price",
-        "plannedAnnual": "Planned annual price after launch: PLN 149",
-        "savings": "54% below planned annual price"
-      },
-      "eu": {
-        "title": "Get a full year of Fishki Premium for €16.99.",
-        "value": "€16.99",
-        "note": "One-time payment for 12 months of Premium from public launch. The planned price after launch is €49.99 per year. Our launch refund guarantee applies.",
-        "comparison": "€16.99 for a year of Premium in preorder instead of the planned €49.99 annual price",
-        "plannedAnnual": "Planned annual price after launch: €49.99",
-        "savings": "66% below planned annual price"
-      },
-      "us": {
-        "title": "Get a full year of Fishki Premium for $18.99.",
-        "value": "$18.99",
-        "note": "One-time payment for 12 months of Premium from public launch. The planned price after launch is $59.99 per year. Our launch refund guarantee applies.",
-        "comparison": "$18.99 for a year of Premium in preorder instead of the planned $59.99 annual price",
-        "plannedAnnual": "Planned annual price after launch: $59.99",
-        "savings": "68% below planned annual price"
-      }
-    },
-    "subtitle": "Preorder 12 months of Premium today. Your subscription starts at public launch — with no automatic renewal.",
-    "deliveryGuaranteeLabel": "Launch guarantee",
-    "deliveryGuarantee": "If Fishki has not launched publicly by March 31, 2027, you may request a full refund within the following two months.",
-    "includes": [
-      "12 months of Fishki Premium",
-      "Starts at public launch",
-      "One-time payment, no auto-renewal",
-      "Launch refund guarantee"
-    ],
-    "placeholderLabel": "Preorder 12 months of Premium",
-    "fullNameLabel": "Full name",
-    "emailLabel": "Email",
-    "accountEmailHint": "Use the same email address when creating your Fishki account. Your Premium purchase will be linked to it.",
-    "formSaveError": "We could not save your details. Please try again - we will not redirect you to payment until your registration is safely stored.",
-    "purchaseConsentBefore": "I accept the ",
-    "termsLink": "Fishki Premium Preorder and Sales Terms",
-    "purchaseConsentAfter": ".",
-    "documentsConsentBefore": "I have read the ",
-    "termsOfUseLink": "Terms of use",
-    "documentsConsentAfter": ".",
-    "privacyConsentBefore": "I have read the ",
-    "privacyLink": "Privacy Policy",
-    "privacyConsentAfter": ".",
-    "buyCta": "Preorder Premium",
-    "buyWithBlik": "Preorder with BLIK or bank transfer",
-    "buyWithCard": "Preorder Premium",
-    "alreadyPurchasedError": "This email already has a Fishki Premium preorder.",
-    "paymentProcessingError": "We have already received a payment for this email and are processing it now.",
-    "buyCtaDisabled": "Enter your full name and a valid email, then accept the required terms.",
-    "redirecting": "Opening secure checkout…",
-    "readTerms": "View purchase terms",
-    "faq": [
-      {
-        "question": "What exactly am I buying?",
-        "answer": "A preorder for a 12-month Fishki Premium subscription. The Premium period starts on the public launch date."
-      },
-      {
-        "question": "Am I paying for beta access?",
-        "answer": "No. Private beta testing is free and optional. Fishki may invite preorder customers before launch, but a purchase does not guarantee an invitation."
-      },
-      {
-        "question": "Will the subscription renew automatically?",
-        "answer": "No. This is a one-time payment for 12 months of Premium from public launch; the preorder does not renew automatically."
-      },
-      {
-        "question": "What if launch is delayed?",
-        "answer": "If Fishki has not launched publicly by March 31, 2027, you may request a full refund within the following two months. Consumers also have 14 days to withdraw without giving a reason."
-      },
-      {
-        "question": "When will Fishki launch?",
-        "answer": "We’re aiming for a public launch by the end of 2026. This is an estimate and may change."
-      },
-      {
-        "question": "Can I get a refund?",
-        "answer": "Consumers have statutory rights, including applicable withdrawal rights. Please see the Preorder and Sales Terms for the full conditions and refund procedure."
-      }
-    ],
-    "faqTitle": "Frequently asked questions",
-    "expectedLaunch": "Expected launch: by the end of 2026",
-    "formSummary": "Pay once today. Your 12 months of Premium begin when Fishki launches publicly.",
-    "paymentNote": "One-time payment"
+    "facts": [
+      "Medical student feedback"
+    ]
   },
   "footer": {
-    "tagline": "Fast flashcard creation and smarter review planning for medical students.",
+    "tagline": "Flashcards, smart review and a study planner in one app.",
     "product": "Product",
-    "features": "Features",
     "how": "How it works",
-    "demo": "Demo",
-    "waitlist": "Product updates",
-    "copyright": "Built with medical students in mind.",
     "terms": "Terms of use",
     "privacy": "Privacy Policy",
-    "preorderTerms": "Preorder terms",
-    "deleteAccount": "Delete account"
+    "preorderTerms": "Archived preorder terms",
+    "deleteAccount": "Delete account",
+    "premiumTerms": "Fishki Premium Purchase and Subscription Terms",
+    "android": "Android testing",
+    "analytics": "Website analytics",
+    "analyticsOn": "Analytics on",
+    "analyticsOff": "Analytics off"
   },
   "deleteAccount": {
     "badge": "Account and data",
     "title": "Delete your Fishki account",
     "request": "You can request deletion of your Fishki account and associated data by contacting us at",
-    "emailHint": "Please send the request from the email address associated with your Fishki account.",
-    "deletion": "When your account is deleted, your account and associated Fishki data, including your decks, flashcards and study history, will be permanently deleted. This action cannot be undone.",
-    "retention": "Certain records may be retained where required by law or necessary to establish, pursue or defend claims, as described in our Privacy Policy.",
+    "emailHint": "Send the request from your account email. If you cannot access it or use Apple Private Relay, explain this so we can arrange safe account verification. Never send passwords, sign-in codes or card details.",
+    "deletion": "Deletion covers your account, decks, cards, images, folders, study history and progress, events, settings and linked product measurement data. It is irreversible; download any needed export first.",
+    "retention": "We retain only records needed for accounting, legal obligations or specific claims for the applicable legal periods (tax records generally 5 years from the end of the year in which the tax payment deadline fell). Backups expire within each system’s retention cycle and have restricted access. The Privacy Policy explains the remaining retention criteria.",
     "privacyLink": "Privacy Policy",
-    "emailSubject": "Fishki account deletion request"
+    "emailSubject": "Fishki account deletion request",
+    "inApp": "In the app: Profile → account settings → Delete account. Enter the requested confirmation. The current process schedules deletion after 7 days, displays the date and signs you out. Uninstalling alone does not delete the account.",
+    "timing": "Use the email below without installing the app or giving a reason. You can also request deletion of selected data. We respond without undue delay, generally within one month; we will explain necessary verification or a legally permitted extension. We will confirm completion.",
+    "subscriptions": "Deleting an account does not automatically cancel subscriptions. To avoid further charges, cancel renewal separately in your store. Cancellation is not a condition for accepting a deletion request.",
+    "appleSubscriptions": "Manage Apple subscription",
+    "googleSubscriptions": "Manage Google Play subscription"
   },
   "preorderThankYou": {
-    "badge": "Preorder submitted",
-    "title": "Thank you for preordering Fishki Premium!",
-    "body": "The payment provider is confirming your transaction now. Once confirmed, we will link 12 months of Fishki Premium to the email you used at checkout, starting on the public launch date.",
-    "accountHint": "Create your Fishki account using the email address entered at checkout. Before launch, we may also invite you to free private beta testing; the invitation is optional and does not affect your Premium purchase.",
-    "receiptHint": "Stripe will send your payment confirmation or receipt separately. This is not a beta invitation.",
-    "back": "Back to homepage"
-  },
-  "terms": {
-    "back": "Back to homepage",
-    "badge": "Document",
-    "title": "Terms of use",
-    "intro": "This static page is prepared for the Fishki terms of use. Paste the final terms here when they are ready.",
-    "placeholderTitle": "Terms content placeholder",
-    "placeholderText": "You can paste the full terms of use, preorder rules, refund information and remaining provisions here. This text is a placeholder and is not legal advice."
+    "badge": "Archive",
+    "title": "Preorder support",
+    "body": "If you already paid for a preorder, the archived terms describe your purchase and entitlements.",
+    "accountHint": "Use your checkout email address to link your order to your Fishki account.",
+    "receiptHint": "For help with an existing order, email support@fishki-med.com."
   },
   "preorderTerms": {
-    "back": "Back to preorder",
+    "back": "Back to homepage",
     "badge": "Preorder terms",
     "title": "Fishki Premium 12-Month Subscription Preorder and Sales Terms",
     "lastUpdated": "Last updated: September 28, 2026",
@@ -981,7 +529,8 @@
           }
         ]
       }
-    ]
+    ],
+    "archiveNotice": "Archived document. Preorder sales have ended. The text below preserves the previous terms and is not a current offer. Ending sales does not change the rights of existing purchasers."
   },
   "examPlanning": {
     "badge": "SMART EXAM PLANNING",
@@ -1001,6 +550,170 @@
         "text": "See what to learn and review each day."
       }
     ],
-    "screenshotAlt": "Anatomy exam details in Fishki: today’s study plan, projected recall and material progress."
+    "screenshotAlt": "Today’s plan is complete. Fishki shows daily progress and the events included in the plan."
+  },
+  "faq": {
+    "title": "Frequently asked questions",
+    "items": [
+      {
+        "question": "Can I get Fishki on iPhone?",
+        "answer": "Yes. Download Fishki from the App Store on an iPhone running iOS 16.4 or later.",
+        "link": "store",
+        "label": "Download on the App Store"
+      },
+      {
+        "question": "Is Fishki available on Android?",
+        "answer": "The Android app is available through closed testing on Google Play. A public download is not available yet.",
+        "link": "android",
+        "label": "Apply for Android testing"
+      },
+      {
+        "question": "How do I join Android testing?",
+        "answer": "Enter the email address of the Google Account you use with Google Play. If you’re given access, we’ll email you installation instructions.",
+        "link": "android",
+        "label": "Go to the signup form"
+      },
+      {
+        "question": "Can I use Fishki for free?",
+        "answer": "Yes. The Free plan includes flashcard creation, Quick Study, Smart Review, offline study and sync.",
+        "link": "",
+        "label": ""
+      },
+      {
+        "question": "What’s the difference between Free and Premium?",
+        "answer": "Premium removes the quotas for planner events, image occlusion cards and the imports listed in the plan comparison. It also unlocks advanced statistics and larger file imports.",
+        "link": "premium",
+        "label": "Compare plans"
+      },
+      {
+        "question": "How do I subscribe, cancel or restore Premium?",
+        "answer": "In Fishki, open Profile → Fishki Premium and choose a monthly or yearly subscription. Turn off renewal in Apple’s subscription settings. To restore access, choose “Restore purchases” while using the Fishki account and Apple Account associated with the original purchase.",
+        "link": "terms",
+        "label": "Purchase and subscription terms"
+      },
+      {
+        "question": "Do my flashcards sync across devices?",
+        "answer": "Yes. Sign in to the same Fishki account on both devices. Syncing cards and progress requires an internet connection.",
+        "link": "",
+        "label": ""
+      },
+      {
+        "question": "Can I study offline?",
+        "answer": "Yes. You can review flashcards saved on your device. Signing in, syncing and purchases require an internet connection.",
+        "link": "",
+        "label": ""
+      },
+      {
+        "question": "Can I import my existing flashcards?",
+        "answer": "Yes. Fishki supports imports from Anki and Quizlet and from CSV and TSV files. You can also create flashcards from supported PDF, Word and Excel files.",
+        "link": "",
+        "label": ""
+      },
+      {
+        "question": "How do I delete my account and data?",
+        "answer": "Open your account settings in Profile and choose “Delete account”. You can also request deletion by email. Deleting your account does not turn off renewal in the App Store.",
+        "link": "deletion",
+        "label": "Account deletion instructions"
+      },
+      {
+        "question": "How do I report a bug or contact support?",
+        "answer": "Email Fishki support. If you’re reporting a bug, include your device model, app version and the steps that trigger the problem.",
+        "link": "support",
+        "label": "support@fishki-med.com"
+      }
+    ]
+  },
+  "premium": {
+    "title": "Find your plan",
+    "description": "Complete study in Free. More freedom in ✦ Premium.",
+    "comparePlans": "Compare plans",
+    "back": "Back",
+    "summary": {
+      "free": "Create unlimited flashcards and decks, study offline, and use FSRS reviews and basic statistics.",
+      "paid": "Plan multiple exams, use unlimited Image Occlusion and imports, and track your progress with advanced statistics."
+    },
+    "feature": "Feature",
+    "fullAccess": "Full access",
+    "unavailable": "No access",
+    "sections": [
+      {
+        "title": "Everyday learning",
+        "rows": [
+          ["Decks", "Unlimited", "Unlimited"],
+          ["Flashcards", "Unlimited", "Unlimited"],
+          ["Cloze deletion", "Unlimited", "Unlimited"],
+          ["Card images", "Full access", "Full access"],
+          ["FSRS /\nspaced repetition", "Full access", "Full access"],
+          ["Today’s study", "Full access", "Full access"],
+          ["Quick Mode and Intelligent Mode", "Full access", "Full access"],
+          ["Offline", "Full access", "Full access"],
+          ["CSV / TXT imports", "Unlimited", "Unlimited"],
+          ["Basic statistics", "Full access", "Full access"]
+        ]
+      },
+      {
+        "title": "Planning",
+        "rows": [
+          ["Events with or without study", "1 free event", "Unlimited"],
+          ["Multiple exam plans at once", "—", "Full access"]
+        ]
+      },
+      {
+        "title": "Faster creation",
+        "rows": [
+          ["Image Occlusion", "20 free cards", "Unlimited"],
+          ["Anki / Quizlet imports", "2 free imports", "Unlimited"],
+          ["PDF / DOCX / XLSX imports", "3 free imports", "Unlimited"],
+          ["Anki files", "Up to 25 MB", "Up to 100 MB"],
+          ["PDF / DOCX", "Up to 10 MB", "Up to 25 MB"],
+          ["XLSX", "Up to 10 MB", "Up to 15 MB"]
+        ]
+      },
+      {
+        "title": "✦ Premium analytics",
+        "rows": [
+          ["Advanced statistics", "—", "Full access"],
+          ["Exam readiness", "—", "Full access"],
+          ["Review forecast", "—", "Full access"]
+        ]
+      }
+    ],
+    "pricing": {
+      "monthly": "Monthly",
+      "yearly": "Yearly"
+    }
+  },
+  "androidTesting": {
+    "title": "Join Fishki testing on Android",
+    "description": "Fishki for Android is available through closed testing on Google Play. We’re looking for people to try the app and share their feedback.",
+    "benefits": [
+      "Get early access to the Android app.",
+      "Report bugs and help shape what we improve in future versions."
+    ],
+    "emailLabel": "Email address",
+    "emailHint": "Use the email address of the Google Account you use in Google Play on your test device.",
+    "privacyNote": "We’ll use your email address to process your application and contact you about the test.",
+    "privacyLink": "Privacy Policy",
+    "submit": "Apply for testing",
+    "sending": "Submitting…",
+    "received": "Application received",
+    "nextSteps": "If you’re granted access, we’ll email you instructions.",
+    "invalid": "Enter a valid email address.",
+    "error": "We couldn’t save your application. Try again or email",
+    "noScript": "To apply without JavaScript, email"
+  },
+  "screenshotDetails": {
+    "setup": {
+      "title": "Choose what and how to study",
+      "decks": "Decks ready to study",
+      "studyMode": "Study mode and flashcard order settings"
+    },
+    "statistics": {
+      "title": "See how your studying is going",
+      "caption": "Example data from the app.",
+      "effectiveness": "Study effectiveness in both modes",
+      "memory": "Flashcard memory status",
+      "consistency": "Study consistency calendar"
+    }
   }
 }

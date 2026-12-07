@@ -2,18 +2,23 @@
 
 import Link from "next/link";
 import Logo from "./logo";
-import { useT } from "@/lib/i18n-context";
+import { useLocale, useT } from "@/lib/i18n-context";
+
+import { AnalyticsPreference } from "../click-analytics";
+import { ANDROID_SECTION, APP_STORE_URL, localizedPath, SUPPORT_EMAIL } from "@/lib/site";
 
 export default function Footer({ border = false }: { border?: boolean }) {
   const t = useT();
+  const locale = useLocale();
   const year = new Date().getFullYear();
 
-  const productLinks = [
+  const links = [
     { href: "/#how-it-works", label: t.footer.how },
-    { href: "/#why-fishki", label: t.header.problem },
-    { href: "/#for-medicine", label: t.header.forMedicine },
-    { href: "/#waitlist-form", label: t.footer.waitlist },
+    { href: "/#premium", label: t.header.premium, event: "premium_navigation" },
+    { href: `/${ANDROID_SECTION}`, label: t.footer.android, event: "android_test" },
+    { href: "/#faq", label: t.header.faq },
     { href: "/terms", label: t.footer.terms },
+    { href: "/premium-terms", label: t.footer.premiumTerms },
     { href: "/privacy", label: t.footer.privacy },
     { href: "/delete-account", label: t.footer.deleteAccount },
     { href: "/preorder-terms", label: t.footer.preorderTerms },
@@ -49,11 +54,17 @@ export default function Footer({ border = false }: { border?: boolean }) {
                 {t.footer.product}
               </p>
               <ul className="mt-5 space-y-3">
-                {productLinks.map((link) => (
+                <li>
+                  <a href={APP_STORE_URL} data-analytics-click="app_store" data-analytics-section="footer"
+                    className="text-sm font-semibold text-[#0F766E] underline underline-offset-2">{t.hero.appStore}</a>
+                </li>
+                {links.map((link) => (
                   <li key={link.href}>
                     <Link
-                      href={link.href}
-                      data-analytics-click={`footer_${link.href.replaceAll("/", "").replace("#", "") || "home"}`}
+                      href={link.href.startsWith("/#")
+                        ? `${localizedPath("/", locale)}${link.href.slice(1)}`
+                        : localizedPath(link.href, locale)}
+                      data-analytics-click={link.event}
                       data-analytics-section="footer"
                       className="group inline-flex items-center gap-2 text-sm font-medium text-[#274D53] transition hover:text-[#002838]"
                     >
@@ -68,13 +79,14 @@ export default function Footer({ border = false }: { border?: boolean }) {
             <div>
               <div className="rounded-2xl border border-[#B9DDD5] bg-[#F4F7F5] p-5">
                 <a
-                  href="mailto:support@fishki-med.com"
+                  href={`mailto:${SUPPORT_EMAIL}`}
                   className="text-sm font-semibold text-[#0F766E] transition hover:text-[#002838]"
                 >
-                  support@fishki-med.com
+                  {SUPPORT_EMAIL}
                 </a>
+                <div><AnalyticsPreference /></div>
                 <p className="mt-4 text-sm leading-6 text-[#274D53]">
-                  © {year} Fishki. {t.footer.copyright}
+                  © {year} Fishki
                 </p>
               </div>
             </div>

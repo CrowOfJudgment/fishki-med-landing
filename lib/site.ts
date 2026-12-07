@@ -1,0 +1,39 @@
+export const SITE_URL = "https://fishki-med.com";
+export const APP_STORE_ID = "6809584475";
+export const APP_STORE_URL = `https://apps.apple.com/app/id${APP_STORE_ID}`;
+export const SUPPORT_EMAIL = "support@fishki-med.com";
+export const ANDROID_SECTION = "#android-testing";
+export const PLANS_PATH = "/plans";
+
+export const indexedPaths = ["/", PLANS_PATH, "/privacy", "/terms", "/premium-terms", "/delete-account"] as const;
+export type SiteLocale = "en" | "pl";
+
+export function localizedPath(path: string, locale: SiteLocale) {
+  return `/${locale}${path === "/" ? "" : path}`;
+}
+
+export function localeFromPath(path: string): SiteLocale | undefined {
+  return /^\/(en|pl)(?:\/|$)/.exec(path)?.[1] as SiteLocale | undefined;
+}
+
+export function unlocalizedPath(path: string) {
+  return localeFromPath(path) ? path.slice(3) || "/" : path;
+}
+
+export function languageAlternates(path: string) {
+  return {
+    en: localizedPath(path, "en"),
+    pl: localizedPath(path, "pl"),
+    "x-default": path,
+  };
+}
+
+export function preferredLocale(header: string | null): SiteLocale {
+  const preferred = (header ?? "").split(",").map((part) => {
+    const [range, weight] = part.trim().toLowerCase().split(";").map((value) => value.trim());
+    return { language: range.split("-")[0], quality: weight ? Number(weight.replace(/^q=/, "")) : 1 };
+  }).sort((a, b) => b.quality - a.quality).find(({ language, quality }) =>
+    quality > 0 && (language === "en" || language === "pl"),
+  );
+  return preferred?.language === "pl" ? "pl" : "en";
+}

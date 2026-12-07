@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
-import { headers } from "next/headers";
+import { localizedPath } from "@/lib/site";
+import { siteRequest } from "@/lib/site-request";
 
 import logoImage from "../../../../logo.png";
 
@@ -46,13 +47,7 @@ export default async function EmailConfirmedPage({
 }: {
   searchParams: SearchParams;
 }) {
-  const headerStore = await headers();
-  const locale = headerStore
-    .get("accept-language")
-    ?.toLowerCase()
-    .startsWith("pl")
-    ? "pl"
-    : "en";
+  const { locale } = await siteRequest();
   const t = copy[locale];
   const params = await searchParams;
   const hasError = Boolean(
@@ -102,7 +97,7 @@ export default async function EmailConfirmedPage({
           {!hasError && t.footnote}
         </p>
         <Link
-          href="/"
+          href={localizedPath("/", locale)}
           className="mt-7 inline-flex text-sm font-semibold text-[#0F766E] underline decoration-[#78C2B7] underline-offset-4 transition hover:text-[#002838]"
         >
           {t.backHome}
