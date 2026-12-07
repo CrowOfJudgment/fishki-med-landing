@@ -50,7 +50,6 @@ export function StudyStatistics({ copy }: { copy: Messages["screenshotDetails"][
               className={imageClass} />
           </div>
         </div>
-        <figcaption className="mt-4 text-center text-sm text-[#274D53]">{copy.caption}</figcaption>
       </figure>
     </section>
   );

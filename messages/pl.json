@@ -712,7 +712,6 @@
     "statistics": {
       "title": "Zobacz, jak idzie Ci nauka",
       "description": "Śledź postępy i regularność nauki. Porównaj wyniki w obu trybach i zobacz, które fiszki wymagają uwagi.",
-      "caption": "Przykładowe dane z aplikacji.",
       "effectiveness": "Skuteczność nauki w obu trybach",
       "memory": "Stan zapamiętania fiszek",
       "consistency": "Kalendarz regularności nauki"

@@ -712,7 +712,6 @@
     "statistics": {
       "title": "See how your studying is going",
       "description": "Track your learning progress and study habits. Compare your results in both study modes and see which cards need attention.",
-      "caption": "Example data from the app.",
       "effectiveness": "Study effectiveness in both modes",
       "memory": "Flashcard memory status",
       "consistency": "Study consistency calendar"
