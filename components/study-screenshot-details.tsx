@@ -10,9 +10,10 @@ export function StudySetup({ copy }: { copy: Messages["screenshotDetails"]["setu
       <div className="mx-auto max-w-6xl px-4 sm:px-6">
         <div className="grid items-center gap-6 rounded-[2rem] border border-[#B9DDD5] bg-[#E7F1EE] p-5 sm:p-8 lg:grid-cols-[1.4fr_1fr] lg:gap-10">
           <div className="mx-auto w-full max-w-[36rem]">
-            <h2 id="study-setup-title" className="mb-5 text-balance font-display text-3xl font-semibold leading-tight text-[#002838] sm:text-4xl">
+            <h2 id="study-setup-title" className="text-balance font-display text-3xl font-semibold leading-tight text-[#002838] sm:text-4xl">
               {copy.title}
             </h2>
+            <p className="mb-5 mt-3 max-w-prose leading-7 text-[#274D53]">{copy.description}</p>
             <Image {...LANDING_DETAILS.decks} alt={copy.decks}
               sizes="(min-width: 1024px) 540px, (min-width: 640px) 576px, calc(100vw - 72px)"
               className={imageClass} />
@@ -35,6 +36,7 @@ export function StudyStatistics({ copy }: { copy: Messages["screenshotDetails"][
         <h2 id="study-statistics-title" className="text-center font-display text-3xl font-semibold text-[#002838] sm:text-4xl">
           {copy.title}
         </h2>
+        <p className="mx-auto mt-3 max-w-prose text-center leading-7 text-[#274D53]">{copy.description}</p>
         <div className="mt-6 grid items-center gap-3 md:grid-cols-[1.2fr_1fr] md:gap-5">
           <Image {...LANDING_DETAILS.effectiveness} alt={copy.effectiveness}
             sizes="(min-width: 1024px) 520px, (min-width: 768px) 53vw, calc(100vw - 32px)"

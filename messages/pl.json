@@ -705,11 +705,13 @@
   "screenshotDetails": {
     "setup": {
       "title": "Wybierz materiał i tryb nauki",
+      "description": "Wybierz talię i zacznij szybką naukę albo zdaj się na harmonogram inteligentnych powtórek. Ucz się wszystkich fiszek lub skup się na trudnych albo oznaczonych gwiazdką.",
       "decks": "Zestawy gotowe do nauki",
       "studyMode": "Wybór trybu nauki i kolejności fiszek"
     },
     "statistics": {
       "title": "Zobacz, jak idzie Ci nauka",
+      "description": "Śledź postępy i regularność nauki. Porównaj wyniki w obu trybach i zobacz, które fiszki wymagają uwagi.",
       "caption": "Przykładowe dane z aplikacji.",
       "effectiveness": "Skuteczność nauki w obu trybach",
       "memory": "Stan zapamiętania fiszek",

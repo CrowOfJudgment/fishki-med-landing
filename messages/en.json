@@ -705,11 +705,13 @@
   "screenshotDetails": {
     "setup": {
       "title": "Choose what and how to study",
+      "description": "Pick a deck and start with Quick Study or let Smart Review schedule your reviews. Study all cards or focus on starred or difficult ones.",
       "decks": "Decks ready to study",
       "studyMode": "Study mode and flashcard order settings"
     },
     "statistics": {
       "title": "See how your studying is going",
+      "description": "Track your learning progress and study habits. Compare your results in both study modes and see which cards need attention.",
       "caption": "Example data from the app.",
       "effectiveness": "Study effectiveness in both modes",
       "memory": "Flashcard memory status",

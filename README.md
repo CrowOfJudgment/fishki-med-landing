@@ -8,6 +8,14 @@
 - Serwer landingu odczytuje `ANDROID_TESTERS_SUPABASE_URL` i `ANDROID_TESTERS_SUPABASE_SECRET`. Obie zmienne należy skonfigurować dla właściwego środowiska. Wzór znajduje się w `.env.example`.
 - Po zapisie formularz potwierdza przyjęcie zgłoszenia. Osoba obsługująca testy odczytuje zgłoszenia z tabeli, dodaje zaakceptowane adresy w Google Play Console i wysyła instrukcję instalacji. W razie rezygnacji usuwa zgłoszenie zgodnie z polityką prywatności.
 
+W SQL Editor projektu wskazanego przez `ANDROID_TESTERS_SUPABASE_URL` uruchom poniższe zapytanie, aby zobaczyć listę zgłoszeń od najnowszego.
+
+```sql
+select email, submitted_at
+from public.android_test_signups
+order by submitted_at desc, email;
+```
+
 ## Weryfikacja
 
 ```sh
