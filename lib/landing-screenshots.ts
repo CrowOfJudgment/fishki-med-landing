@@ -40,7 +40,7 @@ export const LANDING_SCREENSHOTS = {
   ],
   smartReview: [
     {
-      src: "/images/app-screenshots/landing/smart-review-current.webp",
+      src: "/images/app-screenshots/landing/smart-review-question.png",
       view: "question",
     },
     {
@@ -56,7 +56,7 @@ export const LANDING_SCREENSHOTS = {
       view: "hard",
     },
     {
-      src: "/images/app-screenshots/landing/smart-review-swipe.webp",
+      src: "/images/app-screenshots/landing/smart-review-good.png",
       view: "good",
     },
     {
