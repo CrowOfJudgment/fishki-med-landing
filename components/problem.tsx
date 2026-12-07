@@ -90,11 +90,11 @@ export default function Problem() {
               )}
             </ol>
           </div>
-          <div className="mx-auto w-full max-w-[25rem] overflow-hidden rounded-[1.75rem] border border-[#B9DDD5] bg-white shadow-sm">
+          <div className="mx-auto w-full max-w-[25rem] overflow-hidden rounded-[1.75rem] border border-[#B9DDD5] bg-white shadow-sm xl:max-w-[28rem]">
             <Image
               {...LANDING_DETAILS.todayPlan}
               alt={t.examPlanning.screenshotAlt}
-              sizes="(min-width: 640px) 400px, calc(100vw - 32px)"
+              sizes="(min-width: 1280px) 448px, (min-width: 640px) 400px, calc(100vw - 32px)"
               className="h-auto w-full"
             />
           </div>
