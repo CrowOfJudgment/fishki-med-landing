@@ -241,7 +241,7 @@
               "Art. 6 ust. 1 lit. b: utworzenie i obsługa konta, logowanie, przechowywanie i synchronizacja materiałów, powtórki, planowanie i statystyki widoczne dla użytkownika, realizacja zakupu i uprawnień Premium, eksport oraz obsługa żądań związanych z umową. Obejmuje także działania na Twoje żądanie przed dopuszczeniem do testów Androida i obsługę udziału w testach.",
               "Art. 6 ust. 1 lit. c: obowiązki podatkowe i rachunkowe, obsługa ustawowych praw konsumenta i żądań dotyczących danych oraz inne obowiązki wynikające z prawa.",
               "Art. 6 ust. 1 lit. f: bezpieczeństwo, zapobieganie nadużyciom, diagnozowanie błędów, zapewnienie ciągłości i jakości usługi, obsługa korespondencji niezwiązanej z umową oraz ustalenie, dochodzenie i obrona roszczeń. Są to nasze prawnie uzasadnione interesy; możesz wnieść sprzeciw.",
-              "Art. 6 ust. 1 lit. a: dobrowolna analityka strony i aplikacji, w tym wykorzystanie historii zakupów Premium do pomiaru opisanego w sekcji 4, oraz wiadomości marketingowe w zakresie udzielonej zgody."
+              "Art. 6 ust. 1 lit. a: dobrowolna analityka interakcji na stronie i korzystania z aplikacji, w tym wykorzystanie historii zakupów Premium do pomiaru opisanego w sekcji 4, oraz wiadomości marketingowe w zakresie udzielonej zgody."
             ]
           },
           {
@@ -263,7 +263,7 @@
           },
           {
             "type": "paragraph",
-            "text": "Po wyrażeniu zgody w ustawieniu „Analityka strony” w stopce Vercel Web Analytics mierzy odwiedziny i wybrane kliknięcia oraz zdarzenia formularza testów, np. jego rozpoczęcie i wynik wysłania. Pomiar obejmuje informacje takie jak ścieżka strony, element, sekcja i przybliżony region. Zdarzenia formularza nie zawierają wpisanego adresu e-mail. Zgodę możesz wycofać w tym samym ustawieniu. Celem jest ocena działania i użyteczności strony."
+            "text": "Do oceny działania i użyteczności strony korzystamy z Vercel Web Analytics. Domyślnie mierzymy odsłony publicznych stron Fishki, w tym ścieżkę strony i przybliżony region. Po włączeniu „Analityki interakcji” w stopce mierzymy także wybrane kliknięcia i zdarzenia formularza testów, np. jego rozpoczęcie i wynik wysłania. Pomiar tych zdarzeń obejmuje rodzaj interakcji i sekcję strony. Zdarzenia formularza nie zawierają wpisanego adresu e-mail. Zgodę na pomiar interakcji możesz wycofać w stopce."
           },
           {
             "type": "paragraph",
@@ -330,7 +330,7 @@
           },
           {
             "type": "paragraph",
-            "text": "Strona automatycznie dobiera język na podstawie ustawień przeglądarki. Wybór dotyczący analityki zapisujemy w lokalnej pamięci przeglądarki. Po włączeniu analityki Vercel używa krótkotrwałego identyfikatora odwiedzin bez analitycznych cookies. Pamięć potrzebna do sesji, ustawień i nauki offline służy funkcjom, o które prosisz. Ustawienia przeglądarki pozwalają usunąć lub zablokować dane witryny."
+            "text": "Strona automatycznie dobiera język na podstawie ustawień przeglądarki. Wybór dotyczący analityki interakcji zapisujemy w lokalnej pamięci przeglądarki. Vercel Web Analytics używa krótkotrwałego identyfikatora odwiedzin bez analitycznych cookies. Pamięć potrzebna do sesji, ustawień i nauki offline służy funkcjom, o które prosisz. Ustawienia przeglądarki pozwalają usunąć lub zablokować dane witryny."
           }
         ]
       },

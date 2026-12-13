@@ -155,9 +155,9 @@
     "deleteAccount": "Delete account",
     "premiumTerms": "Fishki Premium Purchase and Subscription Terms",
     "android": "Android testing",
-    "analytics": "Website analytics",
-    "analyticsOn": "Analytics on",
-    "analyticsOff": "Analytics off"
+    "analytics": "Interaction analytics",
+    "analyticsOn": "on",
+    "analyticsOff": "off"
   },
   "deleteAccount": {
     "badge": "Account and data",

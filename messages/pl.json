@@ -155,9 +155,9 @@
     "deleteAccount": "Usuń konto",
     "premiumTerms": "Regulamin zakupów i subskrypcji Fishki Premium",
     "android": "Testy Androida",
-    "analytics": "Analityka strony",
-    "analyticsOn": "Analityka włączona",
-    "analyticsOff": "Analityka wyłączona"
+    "analytics": "Analityka interakcji",
+    "analyticsOn": "włączona",
+    "analyticsOff": "wyłączona"
   },
   "deleteAccount": {
     "badge": "Konto i dane",
