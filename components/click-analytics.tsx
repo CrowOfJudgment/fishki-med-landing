@@ -7,7 +7,6 @@ import { indexedPaths, unlocalizedPath } from "@/lib/site";
 import { useT } from "@/lib/i18n-context";
 
 const preferenceKey = "fishki.website-analytics";
-const preferenceEvent = "fishki-analytics-preference";
 
 function approved() {
   try {
@@ -17,13 +16,14 @@ function approved() {
   }
 }
 
-function analyticsPath() {
-  const path = window.location.pathname;
+function analyticsPath(path: string) {
   return indexedPaths.some((entry) => entry === unlocalizedPath(path)) ? path : null;
 }
 
 export function trackLanding(target: string, section: string) {
-  if (approved() && analyticsPath()) track("Landing Interaction", { target, section });
+  if (approved() && analyticsPath(window.location.pathname)) {
+    track("Landing Interaction", { target, section });
+  }
 }
 
 export function AnalyticsPreference() {
@@ -41,7 +41,6 @@ export function AnalyticsPreference() {
       if (allowed) localStorage.removeItem(preferenceKey);
       else localStorage.setItem(preferenceKey, "allowed");
       setAllowed(approved());
-      window.dispatchEvent(new Event(preferenceEvent));
     } catch {
       setAllowed(false);
     }
@@ -56,12 +55,7 @@ export function AnalyticsPreference() {
 }
 
 export default function SiteAnalytics() {
-  const [allowed, setAllowed] = useState(false);
   useEffect(() => {
-    const sync = () => setAllowed(approved());
-    sync();
-    window.addEventListener(preferenceEvent, sync);
-    window.addEventListener("storage", sync);
     const handleClick = (event: MouseEvent) => {
       if (event.type === "auxclick" && event.button !== 1) return;
       const element = event.target instanceof Element
@@ -74,17 +68,17 @@ export default function SiteAnalytics() {
     document.addEventListener("click", handleClick, { capture: true });
     document.addEventListener("auxclick", handleClick, { capture: true });
     return () => {
-      window.removeEventListener(preferenceEvent, sync);
-      window.removeEventListener("storage", sync);
       document.removeEventListener("click", handleClick, { capture: true });
       document.removeEventListener("auxclick", handleClick, { capture: true });
     };
   }, []);
 
-  return allowed ? (
+  return (
     <Analytics beforeSend={(event) => {
-      const path = analyticsPath();
-      return approved() && path ? { ...event, url: new URL(path, window.location.origin).href } : null;
+      if (event.type !== "pageview" && !approved()) return null;
+      const url = new URL(event.url, window.location.origin);
+      if (url.origin !== window.location.origin || !analyticsPath(url.pathname)) return null;
+      return { ...event, url: new URL(url.pathname, url.origin).href };
     }} />
-  ) : null;
+  );
 }

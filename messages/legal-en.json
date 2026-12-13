@@ -241,7 +241,7 @@
               "Article 6(1)(b): creating and operating accounts, sign-in, storing and syncing content, reviews, planning and user-facing statistics, fulfilling purchases and Premium entitlements, exports and handling contract-related requests. This also covers steps taken at your request before admission to Android testing and administration of your participation.",
               "Article 6(1)(c): tax and accounting duties, statutory consumer and data protection requests, and other legal obligations.",
               "Article 6(1)(f): security, preventing abuse, diagnosing errors, service continuity and quality, correspondence unrelated to a contract, and establishing, pursuing or defending claims. These are our legitimate interests; you may object.",
-              "Article 6(1)(a): optional website and app analytics, including the use of Premium purchase history for the measurement described in section 4, and marketing messages within the consent given."
+              "Article 6(1)(a): optional website interaction and app usage analytics, including the use of Premium purchase history for the measurement described in section 4, and marketing messages within the consent given."
             ]
           },
           {
@@ -263,7 +263,7 @@
           },
           {
             "type": "paragraph",
-            "text": "If you enable “Website analytics” in the footer, Vercel Web Analytics measures visits, selected clicks and testing form events such as opening the form and the submission result. It covers information such as the page path, element, section and approximate region. Form events exclude the email address entered. Use the same setting to withdraw consent. We use the data to assess the site’s performance and usefulness."
+            "text": "We use Vercel Web Analytics to assess the site’s performance and usefulness. By default, we measure views of public Fishki pages, including the page path and approximate region. If you enable “Interaction analytics” in the footer, we also measure selected clicks and testing form events such as opening the form and the submission result. These events include the type of interaction and the page section. Form events exclude the email address entered. You can withdraw consent for interaction analytics in the footer."
           },
           {
             "type": "paragraph",
@@ -330,7 +330,7 @@
           },
           {
             "type": "paragraph",
-            "text": "The site automatically selects a language based on your browser settings. We store your analytics choice in your browser’s local storage. Once enabled, Vercel Web Analytics uses a short-lived visit identifier without analytics cookies. Storage for sessions, settings and offline study supports features you request. Your browser settings let you remove or block site data."
+            "text": "The site automatically selects a language based on your browser settings. We store your interaction analytics choice in your browser’s local storage. Vercel Web Analytics uses a short-lived visit identifier without analytics cookies. Storage for sessions, settings and offline study supports features you request. Your browser settings let you remove or block site data."
           }
         ]
       },
