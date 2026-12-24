@@ -3,7 +3,7 @@
     "back": "Wróć na stronę główną",
     "badge": "Warunki użytkowania",
     "title": "Warunki użytkowania Fishki",
-    "lastUpdated": "Wersja z 6 grudnia 2026 r. • Obowiązuje od publikacji, z uwzględnieniem terminów powiadomienia i ochrony nabytych praw.",
+    "lastUpdated": "Wersja 2026-12-19.2 • Obowiązuje od publikacji, z uwzględnieniem terminów powiadomienia i ochrony nabytych praw.",
     "intro": "Zasady konta, nauki, Premium i praw konsumenta.",
     "sections": [
       {
@@ -41,7 +41,7 @@
         "blocks": [
           {
             "type": "paragraph",
-            "text": "Umowa o prowadzenie konta jest zawierana przy utworzeniu konta na czas nieoznaczony. Dane powinny być aktualne; zabezpieczaj dostęp i nie udostępniaj danych logowania. Użytkownicy niepełnoletni korzystają z udziałem lub zgodą opiekuna w zakresie wymaganym prawem; Fishki nie jest usługą kierowaną do dzieci."
+            "text": "Umowa o prowadzenie konta jest zawierana przy utworzeniu konta na czas nieoznaczony. Korzystanie z aplikacji Fishki, w tym funkcji społecznościowych, wymaga akceptacji aktualnego regulaminu i zasad korzystania. Dbaj o aktualność danych i bezpieczeństwo konta. Nie udostępniaj danych logowania. Osoby niepełnoletnie korzystają z aplikacji z udziałem lub za zgodą przedstawiciela ustawowego, jeśli wymagają tego przepisy właściwe dla ich kraju. W sprawie dostępu do danych lub usunięcia konta napisz na support@fishki-med.com."
           },
           {
             "type": "paragraph",
@@ -84,6 +84,14 @@
           {
             "type": "paragraph",
             "text": "Zakazane jest dostarczanie bezprawnych treści, w tym przez import. Zgłoszenie naruszenia możesz skierować na support@fishki-med.com z informacjami potrzebnymi do jego rozpoznania."
+          },
+          {
+            "type": "paragraph",
+            "text": "Funkcje społecznościowe służą współpracy w prywatnych grupach i udostępnianiu materiałów uprawnionym osobom. Przy tworzeniu i w ustawieniach grupy administrator wybiera, czy zapraszać mogą wszyscy członkowie, czy wyłącznie administratorzy. Osoba zaproszona samodzielnie decyduje o dołączeniu. Członkowie mogą współtworzyć i edytować wspólne materiały; trwałe usuwanie wspólnych materiałów należy do uprawnionych administratorów."
+          },
+          {
+            "type": "paragraph",
+            "text": "Udostępniając treści, udzielasz uprawnionym odbiorcom w zakresie funkcji Fishki niewyłącznego prawa do współpracy oraz dozwolonego kopiowania materiału na potrzeby nauki. Legalnie powstała samodzielna kopia może pozostać po opuszczeniu grupy, zamknięciu grupy lub wycofaniu źródła. Dalsze udostępnienie wymaga odpowiednich praw. Dostęp do wersji powiązanej ze źródłem może być ograniczony, w szczególności gdy ustanie uprawnienie lub materiał narusza prawo; pobrana wersja odniesienia może działać bez połączenia przez maksymalnie 7 dni, w zakresie obowiązujących uprawnień i prawa. Zachowujemy osobiste postępy w nauce w możliwym zakresie."
           }
         ]
       },
@@ -144,6 +152,10 @@
           {
             "type": "paragraph",
             "text": "Jeżeli zakończymy świadczenie usługi, poinformujemy o terminie i sposobie odzyskania materiałów z odpowiednim wyprzedzeniem na trwałym nośniku, o ile jest to możliwe i zgodne z prawem. Po rozwiązaniu umowy konsument może otrzymać w rozsądnym terminie i w powszechnie używanym formacie treści inne niż dane osobowe, które dostarczył lub wytworzył, w zakresie przewidzianym ustawą."
+          },
+          {
+            "type": "paragraph",
+            "text": "Przed udostępnianiem obowiązują [zasady korzystania z Fishki](/community-rules). Zakazane są m.in. nękanie, groźby, dyskryminacja, seksualne krzywdzenie i wykorzystywanie dzieci, bezprawne treści seksualne, oszustwa, spam, naruszenia praw własności intelektualnej i prywatności oraz udostępnianie identyfikowalnych danych pacjentów. Dostępne są zgłoszenia i blokady kontaktu. Blokada kontaktu nie usuwa członkostwa w grupie. Oceniamy udostępniane treści i zgłoszenia, stosujemy proporcjonalne środki, a przy zwykłych naruszeniach społecznościowych ograniczenie dotyczy funkcji społecznościowych. Uzasadnienie i możliwość odwołania udostępniamy zainteresowanym osobom w możliwym zakresie. Zgłoszenie treści, naruszenia praw autorskich lub odwołanie można złożyć także bez konta zgodnie z instrukcją [bezpieczeństwo i zgłoszenia](/safety)."
           }
         ]
       },
@@ -192,7 +204,7 @@
     "back": "Wróć na stronę główną",
     "badge": "Prywatność",
     "title": "Polityka prywatności Fishki",
-    "lastUpdated": "Wersja z 6 grudnia 2026 r. • Obowiązuje od publikacji.",
+    "lastUpdated": "Wersja 2026-12-21.1 • Obowiązuje od publikacji.",
     "intro": "Jak przetwarzamy dane na stronie i w aplikacji oraz jak nimi zarządzać.",
     "sections": [
       {
@@ -229,6 +241,10 @@
           {
             "type": "paragraph",
             "text": "Informacje z innych źródeł otrzymujemy od Apple lub Google przy logowaniu, od platformy zakupowej i RevenueCat przy obsłudze Premium oraz od operatorów wcześniejszych płatności przy rozliczeniach. Dane osoby trzeciej mogą też wpłynąć od użytkownika w jego materiałach lub zgłoszeniu. Gdy art. 14 RODO wymaga poinformowania tej osoby, robimy to w terminie przewidzianym w tym przepisie, z uwzględnieniem ustawowych wyjątków."
+          },
+          {
+            "type": "paragraph",
+            "text": "W funkcjach społecznościowych przetwarzamy dane profilu, preferencje widoczności, członkostwo i role w grupach, zaproszenia, blokady kontaktu, dostawy materiałów i związane z nimi zdarzenia. W nowych profilach możliwość odnalezienia przez innych jest domyślnie wyłączona. Współdzielone materiały przetwarzamy w zakresie potrzebnym do świadczenia wybranych funkcji, kontroli dostępu i rozpatrywania nadużyć."
           }
         ]
       },
@@ -247,6 +263,10 @@
           {
             "type": "paragraph",
             "text": "Wiadomości marketingowe wysyłamy po uzyskaniu uprzedniej zgody wymaganej przez Prawo komunikacji elektronicznej. Sam zakup, utworzenie konta lub zaakceptowanie regulaminu nie oznacza zgody marketingowej. Wiadomości niezbędne do bezpieczeństwa, realizacji zakupu lub obsługi konta nie są uzależnione od zgody marketingowej. Zgodę możesz wycofać przez link rezygnacji lub e-mail do nas, bez utraty podstawowych funkcji usługi. Zgłoszenie do testów Androida służy wyłącznie udziałowi w testach i kontaktowi w tej sprawie."
+          },
+          {
+            "type": "paragraph",
+            "text": "Zgłoszenia nadużyć, decyzje i odwołania przetwarzamy w celu ochrony bezpieczeństwa, prywatności i praw użytkowników oraz rozpatrywania naruszeń, na podstawie właściwych obowiązków prawnych lub uzasadnionego interesu ochrony użytkowników i usługi. Sprawdzamy wyłącznie zgłoszone treści i dane potrzebne do rozpatrzenia sprawy. Obrazy wybrane do udostępnienia przetwarzamy technicznie, usuwając oryginalne metadane. Dane zgłaszającego są dostępne uprawnionym osobom w zakresie niezbędnym do rozpatrzenia, z uwzględnieniem obowiązków prawnych. Możemy przesyłać potwierdzenia zgłoszeń i informacje o decyzjach drogą e-mailową."
           }
         ]
       },
@@ -318,6 +338,10 @@
               "Wsparcie, logi bezpieczeństwa i diagnostyka: przez czas potrzebny do obsługi sprawy, ustalenia przyczyny błędu lub incydentu; dane potrzebne do konkretnego sporu przez właściwy okres przedawnienia i zakończenie postępowania. Nie uzasadnia to zachowania całej historii nauki po usunięciu konta.",
               "Kopie zapasowe. Dane mogą pozostać w kopiach do zakończenia cyklu retencji danego systemu, na potrzeby odtworzenia awaryjnego. Kopie mają osobne okresy przechowywania. Informacje o cyklu retencji właściwym dla Twojego żądania możesz uzyskać przez kontakt z administratorem."
             ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Dowody i opisy zgłoszeń przechowujemy co do zasady przez okres rozpatrywania i 90 dni od zamknięcia sprawy, a rejestr decyzji przez 12 miesięcy. Dłuższy okres może być konieczny w przypadku obowiązku prawnego, zabezpieczenia dowodów, sporu lub aktywnego ograniczenia dostępu wymagającego udokumentowania. Zakres danych ograniczamy do potrzeb sprawy."
           }
         ]
       },
@@ -377,7 +401,11 @@
         "blocks": [
           {
             "type": "paragraph",
-            "text": "Fishki jest narzędziem edukacyjnym kierowanym przede wszystkim do dorosłych studentów. Osoby małoletnie potrzebują udziału lub zgody przedstawiciela ustawowego w zakresie wymaganym prawem. W Polsce przy usłudze społeczeństwa informacyjnego oferowanej bezpośrednio dziecku poniżej 16 lat, jeżeli podstawą przetwarzania jest zgoda, musi ją wyrazić lub zaaprobować osoba sprawująca władzę rodzicielską lub opiekę. Jeśli podejrzewasz podanie danych dziecka bez wymaganej zgody, skontaktuj się z nami."
+            "text": "Fishki jest narzędziem edukacyjnym. Przepisy właściwe dla danego państwa mogą wymagać udziału lub zgody przedstawiciela ustawowego przy korzystaniu przez osoby niepełnoletnie. Przy akceptacji regulaminu i zasad korzystania zapisujemy ich wersję, język, skróty dokumentów i datę akceptacji. W sprawach dotyczących danych osób niepełnoletnich napisz na support@fishki-med.com."
+          },
+          {
+            "type": "paragraph",
+            "text": "Gdy dołączasz do grupy, inni członkowie mogą zobaczyć Twoją nazwę i zdjęcie profilowe, nawet jeśli nie można Cię znaleźć w wyszukiwarce. Zobaczą też materiały, które udostępnisz grupie. Ktoś może zachować kopię fiszek po Twoim wyjściu z grupy. Wybierz nazwę, która nie zdradza Twoich danych. Nie wpisuj w fiszkach adresu domu, nazwy szkoły ani numeru telefonu."
           },
           {
             "type": "paragraph",
@@ -557,6 +585,92 @@
           {
             "type": "paragraph",
             "text": "Zasady zmian umowy i zakończenia usługi opisuje /terms. Zmiany mogą wynikać z prawa, bezpieczeństwa lub zmian technicznych koniecznych do obsługi sklepu. O zmianach istotnych dla trwającej umowy informujemy z odpowiednim wyprzedzeniem na trwałym nośniku i wskazujemy prawa użytkownika. Jeśli przestaniemy oferować subskrypcję, poinformujemy o skutkach dla istniejących okresów i kolejnych odnowień. Nabyte prawa, należne zwroty i ustawowe środki ochrony pozostają w mocy."
+          }
+        ]
+      }
+    ]
+  },
+  "safety": {
+    "back": "Wróć na stronę główną",
+    "badge": "Bezpieczeństwo",
+    "title": "Bezpieczeństwo i zgłoszenia",
+    "lastUpdated": "Wersja 2026-12-21.1",
+    "intro": "Zgłoś naruszenie, problem z bezpieczeństwem, nielegalną treść lub naruszenie praw autorskich.",
+    "sections": [
+      {
+        "title": "Zgłoszenie bez konta",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Napisz na support@fishki-med.com. W temacie wpisz „Zgłoszenie treści”, „Bezpieczeństwo” lub „Prawa autorskie”. Opisz konkretną treść lub zachowanie i dlaczego uważasz je za bezprawne lub niezgodne z zasadami."
+          },
+          {
+            "type": "paragraph",
+            "text": "Podaj dokładny adres lub identyfikatory, dzięki którym znajdziemy treść, np. grupy, konta, materiału i wersji. Dodaj datę i istotne okoliczności. W sprawie praw autorskich wskaż utwór, swoje uprawnienie lub umocowanie i zgłaszany materiał."
+          },
+          {
+            "type": "paragraph",
+            "text": "Gdy zgłaszasz nielegalną treść, podaj imię i nazwisko lub nazwę organizacji oraz adres e-mail. Przy zgłoszeniu podejrzenia seksualnego krzywdzenia lub wykorzystywania dzieci nie musisz podawać tych danych. Potwierdź, że w dobrej wierze uznajesz podane informacje za dokładne i kompletne. Nie przesyłaj kopii materiałów przedstawiających krzywdzenie dzieci, haseł ani zbędnych danych osobowych."
+          }
+        ]
+      },
+      {
+        "title": "Zgłoszenie w aplikacji",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Skorzystaj z opcji Zgłoś przy użytkowniku, grupie, materiale, obrazie lub wydarzeniu. Status zgłoszeń, decyzje i możliwość odwołania znajdziesz w ustawieniach prywatności, w sekcji Zgłoszenia i bezpieczeństwo. Możesz również zablokować bezpośredni kontakt z użytkownikiem."
+          },
+          {
+            "type": "paragraph",
+            "text": "Wysyłaj link do grupy tylko osobom, którym ufasz. Mogą go przekazać dalej. Jeśli ktoś Ci grozi lub prosi Cię o prywatne zdjęcia, nie wysyłaj ich. Zablokuj tę osobę, zgłoś sprawę i poproś o pomoc zaufaną osobę dorosłą. W razie bezpośredniego zagrożenia skontaktuj się z lokalnymi służbami ratunkowymi."
+          }
+        ]
+      },
+      {
+        "title": "Rozpatrywanie i odwołania",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Jeśli mamy Twój kontakt elektroniczny, bez zbędnej zwłoki potwierdzimy odbiór zgłoszenia i po rozpatrzeniu przekażemy decyzję oraz informacje o możliwościach odwołania. Rozpatrujemy zgłoszenia na podstawie dostępnych informacji, kontekstu i właściwych zasad. W pilnej sprawie opisz zagrożenie. Jeśli masz identyfikator decyzji, uwzględnij go w odwołaniu przesłanym w aplikacji lub na support@fishki-med.com. Wyjaśnij, dlaczego proponujesz zmianę decyzji. Możesz uzupełnić potrzebne informacje. Kontakt jest dostępny również dla właściwych organów."
+          },
+          {
+            "type": "paragraph",
+            "text": "Więcej informacji zawierają [zasady korzystania](/community-rules), [warunki użytkowania](/terms) i [polityka prywatności](/privacy)."
+          }
+        ]
+      }
+    ]
+  },
+  "communityRules": {
+    "back": "Wróć na stronę główną",
+    "badge": "Zasady",
+    "title": "Zasady korzystania z Fishki",
+    "lastUpdated": "Wersja 2026-12-19.2",
+    "intro": "",
+    "sections": [
+      {
+        "title": "Zasady korzystania",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Dbaj o bezpieczeństwo swojego konta. W każdej chwili możesz skontaktować się z nami, pobrać swoje dane lub złożyć wniosek o usunięcie konta."
+          },
+          {
+            "type": "paragraph",
+            "text": "Szanuj pozostałych użytkowników. Zabronione są groźby, nękanie, dyskryminacja, seksualne wykorzystywanie i krzywdzenie dzieci, treści seksualne służące nadużyciom, oszustwa, spam oraz naruszanie cudzej prywatności. W materiałach medycznych nie umieszczaj danych umożliwiających identyfikację pacjentów."
+          },
+          {
+            "type": "paragraph",
+            "text": "Udostępniaj materiały, tylko jeśli masz do tego prawa. Zachowujesz prawa do swoich treści i udzielasz Fishki uprawnienia do ich przechowywania, przetwarzania i przekazywania osobom, którym je udostępniasz. Członkowie grupy mogą wspólnie edytować i tworzyć dozwolone kopie do nauki. Dalsze udostępnianie wymaga odpowiednich praw. Legalne kopie mogą pozostać po opuszczeniu grupy lub wycofaniu materiału. Treść naruszająca prawo może podlegać ograniczeniom."
+          },
+          {
+            "type": "paragraph",
+            "text": "Możesz zgłosić treść lub użytkownika i zablokować bezpośredni kontakt. Blokada nie usuwa wspólnego członkostwa w grupie. Fishki może oceniać udostępniane treści, ograniczać ich dostępność i stosować proporcjonalne sankcje. Uzasadnione zgłoszenia i odwołania rozpatrujemy indywidualnie. Do oceny używamy wyłącznie danych potrzebnych do sprawy. Kontakt w sprawach bezpieczeństwa, praw autorskich i decyzji moderacyjnych: support@fishki-med.com."
+          },
+          {
+            "type": "paragraph",
+            "text": "Zasady stosuje się wraz z regulaminem i polityką prywatności Fishki, dostępnymi pod https://www.fishki-med.com/terms i https://www.fishki-med.com/privacy."
           }
         ]
       }

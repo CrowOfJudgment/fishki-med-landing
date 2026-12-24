@@ -286,3 +286,18 @@ test("retired preorder preserves original contracts and removes purchase surface
     assert.doesNotMatch(source, /href=["']#preorder|href: ["']\/#preorder|<Preorder/);
   }
 });
+
+test("group privacy and reporting guidance are available in both languages", () => {
+  for (const locale of ["pl", "en"]) {
+    const documents = JSON.parse(readFileSync(new URL(`../messages/legal-${locale}.json`, import.meta.url), "utf8"));
+    const safety = JSON.stringify(documents.safety);
+    const privacy = JSON.stringify(documents.privacy);
+    assert.match(safety, /support@fishki-med\.com/);
+    assert.match(safety, /nie musisz podawać tych danych|may omit these details/);
+    assert.match(safety, /dokładne i kompletne|accurate and complete/);
+    assert.match(privacy, /zachować kopię fiszek|keep a copy of your flashcards/);
+    assert.match(privacy, /wyłącznie zgłoszone treści|only reported content/);
+    assert.doesNotMatch(safety + privacy, /\bOCR\b|manual review before sharing|ręczną ocenę przed udostępnieniem/i);
+    assert.match(documents.terms.lastUpdated, /2026-12-19\.2/);
+  }
+});

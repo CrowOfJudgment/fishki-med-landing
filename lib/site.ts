@@ -5,7 +5,7 @@ export const SUPPORT_EMAIL = "support@fishki-med.com";
 export const ANDROID_SECTION = "#android-testing";
 export const PLANS_PATH = "/plans";
 
-export const indexedPaths = ["/", PLANS_PATH, "/privacy", "/terms", "/premium-terms", "/delete-account"] as const;
+export const indexedPaths = ["/", PLANS_PATH, "/privacy", "/terms", "/premium-terms", "/delete-account", "/safety", "/community-rules"] as const;
 export type SiteLocale = "en" | "pl";
 
 export function localizedPath(path: string, locale: SiteLocale) {

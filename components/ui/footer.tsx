@@ -21,6 +21,8 @@ export default function Footer({ border = false }: { border?: boolean }) {
     { href: "/premium-terms", label: t.footer.premiumTerms },
     { href: "/privacy", label: t.footer.privacy },
     { href: "/delete-account", label: t.footer.deleteAccount },
+    { href: "/safety", label: t.safety.badge },
+    { href: "/community-rules", label: t.communityRules.badge },
     { href: "/preorder-terms", label: t.footer.preorderTerms },
   ];
 

@@ -3,7 +3,7 @@ import { useLocale } from "@/lib/i18n-context";
 import { localizedPath } from "@/lib/site";
 
 // Link explicit URLs and approved document routes without interpreting HTML.
-const documentRoute = "\\/(?:preorder-terms|premium-terms|delete-account|privacy|terms)";
+const documentRoute = "\\/(?:preorder-terms|premium-terms|delete-account|community-rules|safety|privacy|terms)";
 const namedLink = new RegExp(`^\\[([^\\]\\n]+)\\]\\((${documentRoute})\\)$`);
 const links = new RegExp(
   `(\\[[^\\]\\n]+\\]\\(${documentRoute}\\)|https:\\/\\/[^\\s)]+[^\\s).,;]|(?:support@fishki-med\\.com|rightofwithdrawal@apple\\.com)|${documentRoute}\\b)`,

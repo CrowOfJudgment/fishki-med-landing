@@ -16,6 +16,8 @@ export async function generateMetadata(): Promise<Metadata> {
     "/premium-terms": t.premiumTerms.title,
     "/preorder-terms": t.preorderTerms.title,
     "/delete-account": t.deleteAccount.title,
+    "/safety": t.safety.title,
+    "/community-rules": t.communityRules.title,
     "/preorder/thank-you": t.preorderThankYou.title,
     "/auth/confirmed": t.seo.accountTitle,
   };

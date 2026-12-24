@@ -3,7 +3,7 @@
     "back": "Back to homepage",
     "badge": "Terms of use",
     "title": "Fishki Terms of Use",
-    "lastUpdated": "Version dated 6 December 2026 • Effective on publication, subject to notice periods and protection of accrued rights.",
+    "lastUpdated": "Version 2026-12-19.2 • Effective upon publication, subject to notice periods and protection of acquired rights.",
     "intro": "Account, study, Premium and consumer rights.",
     "sections": [
       {
@@ -41,7 +41,7 @@
         "blocks": [
           {
             "type": "paragraph",
-            "text": "The account service contract starts when an account is created and continues indefinitely. Keep details current, protect access and do not share sign-in credentials. Minors need a guardian’s involvement or permission where required by law; Fishki is not directed at children."
+            "text": "The account service contract starts when an account is created and continues indefinitely. Using the Fishki app, including its Community features, requires acceptance of the current terms and rules of use. Keep your details current and your account secure. Do not share sign-in credentials. Minors may use the app with a legal representative’s involvement or permission where required under the laws of their country. For data rights or account deletion, contact support@fishki-med.com."
           },
           {
             "type": "paragraph",
@@ -84,6 +84,14 @@
           {
             "type": "paragraph",
             "text": "Providing unlawful content, including by import, is prohibited. You can report an infringement to support@fishki-med.com with the information needed to identify it."
+          },
+          {
+            "type": "paragraph",
+            "text": "Community features support collaboration in private groups and sharing material with authorised people. When creating and in the settings of a group, an administrator chooses whether all members or only administrators can invite people. The invited person decides whether to join. Members may collaborate on and edit shared materials; permanent deletion of shared material is reserved for authorised administrators."
+          },
+          {
+            "type": "paragraph",
+            "text": "By sharing content, you grant authorised recipients a non-exclusive permission within Fishki features to collaborate on it and make permitted copies for study. A lawful independent copy may remain after leaving or closing a group or withdrawing a source. Further sharing requires the necessary rights. Access to a source-linked edition may be restricted, including when permission ends or material is unlawful; a downloaded reference edition may work for up to 7 days offline, subject to applicable access rights and law. We preserve personal study progress where possible."
           }
         ]
       },
@@ -144,6 +152,10 @@
           {
             "type": "paragraph",
             "text": "If we discontinue the service, we will give advance notice on a durable medium about the end date and how to retrieve materials, where possible and lawful. Following termination, consumers may retrieve non-personal content they supplied or created within a reasonable time and in a commonly used format, to the extent required by law."
+          },
+          {
+            "type": "paragraph",
+            "text": "The [Fishki rules of use](/community-rules) apply before sharing. Harassment, threats, discrimination, child sexual abuse and exploitation, unlawful sexual content, fraud, spam, infringement of intellectual property or privacy, and sharing identifying patient information are prohibited. Reporting and contact blocking are available. Blocking does not remove shared group membership. We assess shared content and reports, apply proportionate measures and limit ordinary Community sanctions to Community features. We provide the people concerned with reasons and an opportunity to appeal where possible. Reports of content, copyright infringement and appeals may also be submitted without an account using the [safety and reporting](/safety) instructions."
           }
         ]
       },
@@ -192,7 +204,7 @@
     "back": "Back to homepage",
     "badge": "Privacy",
     "title": "Fishki Privacy Policy",
-    "lastUpdated": "Version dated 6 December 2026 • Effective on publication.",
+    "lastUpdated": "Version 2026-12-21.1 • Effective upon publication.",
     "intro": "How we process website and app data, and how you can control it.",
     "sections": [
       {
@@ -229,6 +241,10 @@
           {
             "type": "paragraph",
             "text": "We receive information from other sources, including Apple or Google for sign-in, the purchase platform and RevenueCat for Premium, and former payment providers for settlement. A user may also include another person’s data in their materials or a support request. Where Article 14 GDPR requires us to notify that person, we do so within its time limits, subject to statutory exceptions."
+          },
+          {
+            "type": "paragraph",
+            "text": "In Community features we process profile information, visibility preferences, group memberships and roles, invitations, contact blocks, material deliveries and related events. Discoverability by other users is off by default for new profiles. We process shared materials as necessary to provide the selected features, control access and address abuse."
           }
         ]
       },
@@ -247,6 +263,10 @@
           {
             "type": "paragraph",
             "text": "Marketing messages require prior consent under applicable electronic communications law. A purchase, account creation or acceptance of terms is not marketing consent. Essential security, purchase and account messages do not depend on marketing consent. Withdraw consent through the unsubscribe link or by emailing us, without losing basic service functionality. An Android testing signup is used only to administer the test and contact you about it."
+          },
+          {
+            "type": "paragraph",
+            "text": "We process abuse reports, decisions and appeals to protect users’ safety, privacy and rights and to address violations, under applicable legal obligations or legitimate interests in protecting users and the service. We review only reported content and the information needed to resolve the case. We process images selected for sharing and remove their original metadata. Reporters’ information is available to authorised people to the extent necessary to address the report, subject to legal obligations. We may send report confirmations and information about decisions by email."
           }
         ]
       },
@@ -318,6 +338,10 @@
               "Support, security logs and diagnostics: as needed to handle the matter or investigate an error or incident; records needed for a specific dispute for the applicable limitation period and proceedings. This does not justify keeping all study history after account deletion.",
               "Backups. Data may remain in backups for the applicable system’s retention cycle for disaster recovery. Backups have separate retention periods. Contact the controller for information about the retention cycle relevant to your request."
             ]
+          },
+          {
+            "type": "paragraph",
+            "text": "As a rule, evidence and report descriptions are kept during the case and for 90 days after it closes, and decision records for 12 months. A longer period may be necessary due to a legal obligation, evidence hold, dispute or an active access restriction requiring documentation. We limit the data to what is needed for the case."
           }
         ]
       },
@@ -377,7 +401,11 @@
         "blocks": [
           {
             "type": "paragraph",
-            "text": "Fishki is an educational tool aimed primarily at adult students. Minors need a legal representative’s involvement or consent where required by law. In Poland, where an information society service is offered directly to a child under 16 and processing relies on consent, the person with parental responsibility must give or authorise it. If you think a child supplied data without a required consent, contact us."
+            "text": "Fishki is an educational tool. Local laws may require a legal representative’s involvement or permission when minors use the app. When you accept the terms and rules of use, we record the document version, language, hashes and acceptance date. For matters concerning minors’ data, contact support@fishki-med.com."
+          },
+          {
+            "type": "paragraph",
+            "text": "When you join a group, other members may see your display name and profile picture even if you are hidden from search. They can also see the materials you share with the group. Someone may keep a copy of your flashcards after you leave. Choose a name that does not identify you. Keep your home address, school and phone number out of your cards."
           },
           {
             "type": "paragraph",
@@ -557,6 +585,92 @@
           {
             "type": "paragraph",
             "text": "See /terms for changes to the agreement and termination of the service. Changes may be required by law, security needs or technical changes needed to integrate with the store. We give advance notice on a durable medium of material changes to an ongoing agreement and explain the user’s rights. If we stop offering the subscription, we explain what happens to existing periods and future renewals. Accrued rights, refunds due and statutory remedies remain available."
+          }
+        ]
+      }
+    ]
+  },
+  "safety": {
+    "back": "Back to homepage",
+    "badge": "Safety",
+    "title": "Safety and reporting",
+    "lastUpdated": "Version 2026-12-21.1",
+    "intro": "Report a violation, safety concern, unlawful content or copyright infringement.",
+    "sections": [
+      {
+        "title": "Report without an account",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Email support@fishki-med.com. Use a subject such as “Content report”, “Safety” or “Copyright”. Identify the content or behaviour and explain why you believe it is unlawful or violates the rules."
+          },
+          {
+            "type": "paragraph",
+            "text": "Give the exact URL or identifiers that will help us find the content, such as the group, account, material and version. Include relevant dates and circumstances. For copyright reports, identify the work, your rights or authorisation and the material concerned."
+          },
+          {
+            "type": "paragraph",
+            "text": "When reporting illegal content, include your full name or organisation name and email address. You may omit these details for reports of suspected child sexual abuse or exploitation. Confirm that you believe in good faith that the information is accurate and complete. Never send copies of child abuse material, passwords or unnecessary personal information."
+          }
+        ]
+      },
+      {
+        "title": "Report in the app",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Use Report on a user, group, material, image or event. Find report status, decisions and appeal options in Privacy settings, under Reports and safety. You can also block direct contact with a user."
+          },
+          {
+            "type": "paragraph",
+            "text": "Only send group links to people you trust. They can forward the link. If anyone threatens you or asks for private photos, do not send photos. Block them, report what happened and ask a trusted adult for help. In immediate danger, contact local emergency services."
+          }
+        ]
+      },
+      {
+        "title": "Review and appeals",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "If we have your electronic contact details, we will acknowledge your report without undue delay and, after review, tell you our decision and how to appeal. We assess reports based on available information, context and applicable rules. For urgent matters, describe the threat. If you have a decision identifier, include it in your appeal in the app or by email to support@fishki-med.com. Explain why the decision should change and provide necessary additional information. Competent authorities can also use this contact."
+          },
+          {
+            "type": "paragraph",
+            "text": "See the [rules of use](/community-rules), [terms of service](/terms) and [privacy policy](/privacy) for further information."
+          }
+        ]
+      }
+    ]
+  },
+  "communityRules": {
+    "back": "Back to homepage",
+    "badge": "Rules",
+    "title": "Fishki rules of use",
+    "lastUpdated": "Version 2026-12-19.2",
+    "intro": "",
+    "sections": [
+      {
+        "title": "Rules of use",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Keep your account secure. You may contact us, obtain your data or request account deletion at any time."
+          },
+          {
+            "type": "paragraph",
+            "text": "Respect other users. Threats, harassment, discrimination, child sexual exploitation or abuse, abusive sexual content, fraud, spam and violations of other people's privacy are prohibited. Do not include information identifying patients in medical study materials."
+          },
+          {
+            "type": "paragraph",
+            "text": "Share materials only if you have the necessary rights. You retain the rights to your content and grant Fishki permission to store, process and deliver it to the people with whom you share it. Group members may collaborate on materials and create permitted copies for study. Redistribution requires appropriate rights. Lawful copies may remain after leaving a group or withdrawing material. Unlawful content may be restricted."
+          },
+          {
+            "type": "paragraph",
+            "text": "You can report content or users and block direct contact. Blocking does not remove shared group membership. Fishki may assess shared content, restrict its availability and apply proportionate sanctions. We consider substantiated reports and appeals individually. We use only the data necessary for the case. Contact for safety, copyright and moderation decisions: support@fishki-med.com."
+          },
+          {
+            "type": "paragraph",
+            "text": "These rules apply together with Fishki's terms and privacy policy, available at https://www.fishki-med.com/terms and https://www.fishki-med.com/privacy."
           }
         ]
       }
