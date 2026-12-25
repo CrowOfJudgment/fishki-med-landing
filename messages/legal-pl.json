@@ -3,7 +3,7 @@
     "back": "Wróć na stronę główną",
     "badge": "Warunki użytkowania",
     "title": "Warunki użytkowania Fishki",
-    "lastUpdated": "Wersja 2026-12-19.2 • Obowiązuje od publikacji, z uwzględnieniem terminów powiadomienia i ochrony nabytych praw.",
+    "lastUpdated": "Wersja 2026-12-25.1 • Obowiązuje od publikacji, z uwzględnieniem terminów powiadomienia i ochrony nabytych praw.",
     "intro": "Zasady konta, nauki, Premium i praw konsumenta.",
     "sections": [
       {
@@ -58,7 +58,7 @@
         "blocks": [
           {
             "type": "paragraph",
-            "text": "Fishki Free obejmuje tworzenie fiszek, naukę i powtórki z limitami wybranych funkcji, m.in. planera, maskowania obrazów i importów. Premium rozszerza te funkcje. Szczegóły oferty, warunki aktywacji, płatności, odnawiania i zwrotów określa [Regulamin zakupów i subskrypcji Fishki Premium](/premium-terms)."
+            "text": "Fishki Free obejmuje tworzenie fiszek, naukę, powtórki i jedno wydarzenie w planerze. W obu planach liczba importów i fiszek z maskowaniem obrazu jest nieograniczona. Premium umożliwia dodawanie wydarzeń bez limitu i udostępnia zaawansowane statystyki. Szczegóły oferty, warunki aktywacji, płatności, odnawiania i zwrotów określa [Regulamin zakupów i subskrypcji Fishki Premium](/premium-terms)."
           },
           {
             "type": "paragraph",
@@ -204,7 +204,7 @@
     "back": "Wróć na stronę główną",
     "badge": "Prywatność",
     "title": "Polityka prywatności Fishki",
-    "lastUpdated": "Wersja 2026-12-21.1 • Obowiązuje od publikacji.",
+    "lastUpdated": "Wersja 2026-12-25.1 • Obowiązuje od publikacji.",
     "intro": "Jak przetwarzamy dane na stronie i w aplikacji oraz jak nimi zarządzać.",
     "sections": [
       {
@@ -257,7 +257,7 @@
               "Art. 6 ust. 1 lit. b: utworzenie i obsługa konta, logowanie, przechowywanie i synchronizacja materiałów, powtórki, planowanie i statystyki widoczne dla użytkownika, realizacja zakupu i uprawnień Premium, eksport oraz obsługa żądań związanych z umową. Obejmuje także działania na Twoje żądanie przed dopuszczeniem do testów Androida i obsługę udziału w testach.",
               "Art. 6 ust. 1 lit. c: obowiązki podatkowe i rachunkowe, obsługa ustawowych praw konsumenta i żądań dotyczących danych oraz inne obowiązki wynikające z prawa.",
               "Art. 6 ust. 1 lit. f: bezpieczeństwo, zapobieganie nadużyciom, diagnozowanie błędów, zapewnienie ciągłości i jakości usługi, obsługa korespondencji niezwiązanej z umową oraz ustalenie, dochodzenie i obrona roszczeń. Są to nasze prawnie uzasadnione interesy; możesz wnieść sprzeciw.",
-              "Art. 6 ust. 1 lit. a: dobrowolna analityka interakcji na stronie i korzystania z aplikacji, w tym wykorzystanie historii zakupów Premium do pomiaru opisanego w sekcji 4, oraz wiadomości marketingowe w zakresie udzielonej zgody."
+              "Art. 6 ust. 1 lit. a: dobrowolna analityka korzystania z aplikacji, w tym wykorzystanie historii zakupów Premium do pomiaru opisanego w sekcji 4, oraz wiadomości marketingowe w zakresie udzielonej zgody."
             ]
           },
           {
@@ -283,7 +283,7 @@
           },
           {
             "type": "paragraph",
-            "text": "Do oceny działania i użyteczności strony korzystamy z Vercel Web Analytics. Domyślnie mierzymy odsłony publicznych stron Fishki, w tym ścieżkę strony i przybliżony region. Po włączeniu „Analityki interakcji” w stopce mierzymy także wybrane kliknięcia i zdarzenia formularza testów, np. jego rozpoczęcie i wynik wysłania. Pomiar tych zdarzeń obejmuje rodzaj interakcji i sekcję strony. Zdarzenia formularza nie zawierają wpisanego adresu e-mail. Zgodę na pomiar interakcji możesz wycofać w stopce."
+            "text": "Do oceny działania i użyteczności strony korzystamy z Vercel Web Analytics. Domyślnie mierzymy odsłony publicznych stron Fishki, wybrane kliknięcia oraz rozpoczęcie i wynik wysłania formularza testów. Pomiar obejmuje ścieżkę strony, przybliżony region, rodzaj zdarzenia i sekcję strony. Do zdarzeń nie dołączamy adresu e-mail z formularza ani parametrów z adresu strony."
           },
           {
             "type": "paragraph",
@@ -354,7 +354,7 @@
           },
           {
             "type": "paragraph",
-            "text": "Strona automatycznie dobiera język na podstawie ustawień przeglądarki. Wybór dotyczący analityki interakcji zapisujemy w lokalnej pamięci przeglądarki. Vercel Web Analytics używa krótkotrwałego identyfikatora odwiedzin bez analitycznych cookies. Pamięć potrzebna do sesji, ustawień i nauki offline służy funkcjom, o które prosisz. Ustawienia przeglądarki pozwalają usunąć lub zablokować dane witryny."
+            "text": "Strona automatycznie dobiera język na podstawie ustawień przeglądarki. Vercel Web Analytics używa krótkotrwałego identyfikatora odwiedzin bez analitycznych cookies. Pamięć potrzebna do sesji, ustawień i nauki offline służy funkcjom, o które prosisz. Ustawienia przeglądarki pozwalają usunąć lub zablokować dane witryny."
           }
         ]
       },
@@ -432,7 +432,7 @@
     "back": "Wróć na stronę główną",
     "badge": "Warunki użytkowania",
     "title": "Regulamin zakupów i subskrypcji Fishki Premium",
-    "lastUpdated": "Wersja z 6 grudnia 2026 r. • Obowiązuje od publikacji, z uwzględnieniem terminów powiadomienia i ochrony nabytych praw.",
+    "lastUpdated": "Wersja 2026-12-25.1 • Obowiązuje od publikacji, z uwzględnieniem terminów powiadomienia i ochrony nabytych praw.",
     "sections": [
       {
         "title": "1. Dostawca Fishki i sprzedawca w App Store",
@@ -460,7 +460,7 @@
           },
           {
             "type": "paragraph",
-            "text": "Premium obejmuje dodatkowe plany i wydarzenia, znosi limity liczby fiszek z maskowaniem obrazu i liczby obsługiwanych importów, zwiększa limity rozmiaru plików oraz udostępnia zaawansowane statystyki, prognozę powtórek i gotowość do egzaminu. Obsługiwane formaty i techniczne limity plików nadal mają zastosowanie. Podstawowa nauka, powtórki, synchronizacja i praca offline są dostępne również w planie Free."
+            "text": "Premium pozwala planować naukę do wielu egzaminów jednocześnie i dodawać wydarzenia bez limitu. Daje dostęp do zaawansowanych statystyk, prognozy powtórek i oceny gotowości do egzaminu. W obu planach liczba importów i fiszek z maskowaniem obrazu jest nieograniczona. Oba plany obsługują te same formaty plików i mają takie same limity rozmiaru plików. Podstawowa nauka, powtórki, synchronizacja i praca offline są dostępne również w planie Free."
           },
           {
             "type": "paragraph",

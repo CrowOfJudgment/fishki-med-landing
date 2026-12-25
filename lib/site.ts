@@ -20,6 +20,16 @@ export function unlocalizedPath(path: string) {
   return localeFromPath(path) ? path.slice(3) || "/" : path;
 }
 
+// Only known public routes may be measured. Drop query strings and fragments
+// for both page views and custom events, including links from email.
+export function analyticsUrl(value: string, origin: string) {
+  const url = new URL(value, origin);
+  if (url.origin !== origin || !indexedPaths.some((path) => path === unlocalizedPath(url.pathname))) {
+    return null;
+  }
+  return origin + url.pathname;
+}
+
 export function languageAlternates(path: string) {
   return {
     en: localizedPath(path, "en"),

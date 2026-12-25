@@ -1,4 +1,5 @@
 import Link from "next/link";
+import PlatformActions from "@/components/platform-actions";
 import { getMessages, type Messages } from "@/lib/i18n";
 import { localizedPath } from "@/lib/site";
 import { siteRequest } from "@/lib/site-request";
@@ -6,7 +7,7 @@ import { siteRequest } from "@/lib/site-request";
 export default async function PlansPage({ searchParams }: {
   searchParams: Promise<{ from?: string | string[] }>;
 }) {
-  const { locale } = await siteRequest();
+  const { locale, android } = await siteRequest();
   const copy = getMessages(locale).premium;
   const { from } = await searchParams;
   const returnSection = from === "faq" ? "#faq-premium" : "#premium";
@@ -18,7 +19,7 @@ export default async function PlansPage({ searchParams }: {
         {copy.back}
       </Link>
       <header className="pb-1 pt-3 text-center">
-        <h1 className="text-2xl font-bold text-[#002838]">{copy.title}</h1>
+        <h1 className="display">{copy.comparePlans}</h1>
         <p className="mt-1.5 text-sm text-[#274D53]">{copy.description}</p>
       </header>
       <div className="mt-4 grid gap-4">
@@ -28,6 +29,10 @@ export default async function PlansPage({ searchParams }: {
             <PlanComparisonTable copy={copy} group={group} />
           </section>
         ))}
+      </div>
+      <div className="plan-actions mt-12 text-center">
+        <h2 className="mb-5 text-2xl font-semibold">{copy.title}</h2>
+        <PlatformActions android={android} section="plans" />
       </div>
     </div>
   );

@@ -3,7 +3,7 @@
     "back": "Back to homepage",
     "badge": "Terms of use",
     "title": "Fishki Terms of Use",
-    "lastUpdated": "Version 2026-12-19.2 • Effective upon publication, subject to notice periods and protection of acquired rights.",
+    "lastUpdated": "Version 2026-12-25.1 • Effective upon publication, subject to notice periods and protection of acquired rights.",
     "intro": "Account, study, Premium and consumer rights.",
     "sections": [
       {
@@ -58,7 +58,7 @@
         "blocks": [
           {
             "type": "paragraph",
-            "text": "Fishki Free includes flashcard creation, study and review with limits on selected features, including planning, image occlusion and imports. Premium expands these features. The [Fishki Premium Purchase and Subscription Terms](/premium-terms) describe the offer, activation, payments, renewals and refunds."
+            "text": "Fishki Free includes flashcard creation, study, review and one event in the planner. Both plans include unlimited imports and image occlusion cards. Premium provides unlimited planner events and advanced statistics. The [Fishki Premium Purchase and Subscription Terms](/premium-terms) describe the offer, activation, payments, renewals and refunds."
           },
           {
             "type": "paragraph",
@@ -204,7 +204,7 @@
     "back": "Back to homepage",
     "badge": "Privacy",
     "title": "Fishki Privacy Policy",
-    "lastUpdated": "Version 2026-12-21.1 • Effective upon publication.",
+    "lastUpdated": "Version 2026-12-25.1 • Effective upon publication.",
     "intro": "How we process website and app data, and how you can control it.",
     "sections": [
       {
@@ -257,7 +257,7 @@
               "Article 6(1)(b): creating and operating accounts, sign-in, storing and syncing content, reviews, planning and user-facing statistics, fulfilling purchases and Premium entitlements, exports and handling contract-related requests. This also covers steps taken at your request before admission to Android testing and administration of your participation.",
               "Article 6(1)(c): tax and accounting duties, statutory consumer and data protection requests, and other legal obligations.",
               "Article 6(1)(f): security, preventing abuse, diagnosing errors, service continuity and quality, correspondence unrelated to a contract, and establishing, pursuing or defending claims. These are our legitimate interests; you may object.",
-              "Article 6(1)(a): optional website interaction and app usage analytics, including the use of Premium purchase history for the measurement described in section 4, and marketing messages within the consent given."
+              "Article 6(1)(a): optional app usage analytics, including the use of Premium purchase history for the measurement described in section 4, and marketing messages within the consent given."
             ]
           },
           {
@@ -283,7 +283,7 @@
           },
           {
             "type": "paragraph",
-            "text": "We use Vercel Web Analytics to assess the site’s performance and usefulness. By default, we measure views of public Fishki pages, including the page path and approximate region. If you enable “Interaction analytics” in the footer, we also measure selected clicks and testing form events such as opening the form and the submission result. These events include the type of interaction and the page section. Form events exclude the email address entered. You can withdraw consent for interaction analytics in the footer."
+            "text": "We use Vercel Web Analytics to assess the site’s performance and usefulness. By default, we measure public page views, selected clicks, and starts and submission results for the testing form. Measurements include the page path, approximate region, type of event and page section. We exclude email addresses entered in the form and page URL parameters from these events."
           },
           {
             "type": "paragraph",
@@ -354,7 +354,7 @@
           },
           {
             "type": "paragraph",
-            "text": "The site automatically selects a language based on your browser settings. We store your interaction analytics choice in your browser’s local storage. Vercel Web Analytics uses a short-lived visit identifier without analytics cookies. Storage for sessions, settings and offline study supports features you request. Your browser settings let you remove or block site data."
+            "text": "The site automatically selects a language based on your browser settings. Vercel Web Analytics uses a short-lived visit identifier without analytics cookies. Storage for sessions, settings and offline study supports features you request. Your browser settings let you remove or block site data."
           }
         ]
       },
@@ -432,7 +432,7 @@
     "back": "Back to homepage",
     "badge": "Terms of use",
     "title": "Fishki Premium Purchase and Subscription Terms",
-    "lastUpdated": "Version dated 6 December 2026 • Effective on publication, subject to notice periods and protection of accrued rights.",
+    "lastUpdated": "Version 2026-12-25.1 • Effective on publication, subject to notice periods and protection of accrued rights.",
     "sections": [
       {
         "title": "1. Fishki provider and App Store seller",
@@ -460,7 +460,7 @@
           },
           {
             "type": "paragraph",
-            "text": "Premium adds plans and events, removes the number limits on image occlusion cards and supported imports, raises file size limits, and provides advanced statistics, review forecasts and exam readiness. Supported formats and technical file limits still apply. Core study, review, sync and offline features are also available on Free."
+            "text": "Premium lets you plan for multiple exams at once and add unlimited events. It provides advanced statistics, review forecasts and exam readiness estimates. Both plans include unlimited imports and image occlusion cards. The same supported file formats and file size limits apply to both plans. Core study, review, sync and offline features are also available on Free."
           },
           {
             "type": "paragraph",
