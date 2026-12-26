@@ -8,6 +8,14 @@ export const PLANS_PATH = "/plans";
 export const indexedPaths = ["/", PLANS_PATH, "/privacy", "/terms", "/premium-terms", "/delete-account", "/safety", "/community-rules"] as const;
 export type SiteLocale = "en" | "pl";
 
+export type SitePlatform = "desktop" | "ios" | "android";
+
+export function sitePlatform(agent: string | null): SitePlatform {
+  if (/Android/i.test(agent ?? "")) return "android";
+  if (/iPhone|iPad|iPod|Macintosh.*Mobile/i.test(agent ?? "")) return "ios";
+  return "desktop";
+}
+
 export function localizedPath(path: string, locale: SiteLocale) {
   return `/${locale}${path === "/" ? "" : path}`;
 }

@@ -1,10 +1,10 @@
-"use client";
-
 import LegalDocument, { LegalDocumentCopy } from "@/components/legal-document";
-import { useT } from "@/lib/i18n-context";
+import { currentPlans } from "@/lib/current-plans";
+import { siteRequest } from "@/lib/site-request";
 
-export default function TermsPage() {
-  const t = useT();
+export default async function TermsPage() {
+  const {locale} = await siteRequest();
+  const {messages:t,scope} = await currentPlans(locale);
 
-  return <LegalDocument copy={t.terms as LegalDocumentCopy} />;
+  return <LegalDocument offerScope={scope} copy={t.terms as LegalDocumentCopy} />;
 }

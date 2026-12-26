@@ -58,7 +58,8 @@
         "blocks": [
           {
             "type": "paragraph",
-            "text": "Fishki Free obejmuje tworzenie fiszek, naukę, powtórki i jedno wydarzenie w planerze. W obu planach liczba importów i fiszek z maskowaniem obrazu jest nieograniczona. Premium umożliwia dodawanie wydarzeń bez limitu i udostępnia zaawansowane statystyki. Szczegóły oferty, warunki aktywacji, płatności, odnawiania i zwrotów określa [Regulamin zakupów i subskrypcji Fishki Premium](/premium-terms)."
+            "premiumScope": true,
+            "text": "Fishki Free obejmuje tworzenie fiszek, naukę i powtórki. W obu planach liczba importów i fiszek z maskowaniem obrazu jest nieograniczona. Szczegóły oferty, warunki aktywacji, płatności, odnawiania i zwrotów określa [Regulamin zakupów i subskrypcji Fishki Premium](/premium-terms)."
           },
           {
             "type": "paragraph",
@@ -460,7 +461,8 @@
           },
           {
             "type": "paragraph",
-            "text": "Premium pozwala planować naukę do wielu egzaminów jednocześnie i dodawać wydarzenia bez limitu. Daje dostęp do zaawansowanych statystyk, prognozy powtórek i oceny gotowości do egzaminu. W obu planach liczba importów i fiszek z maskowaniem obrazu jest nieograniczona. Oba plany obsługują te same formaty plików i mają takie same limity rozmiaru plików. Podstawowa nauka, powtórki, synchronizacja i praca offline są dostępne również w planie Free."
+            "premiumScope": true,
+            "text": "W obu planach liczba importów i fiszek z maskowaniem obrazu jest nieograniczona. Oba plany obsługują te same formaty plików i mają takie same limity rozmiaru plików. Podstawowa nauka, powtórki, synchronizacja i praca offline są dostępne również w planie Free."
           },
           {
             "type": "paragraph",
@@ -498,7 +500,7 @@
           },
           {
             "type": "paragraph",
-            "text": "Okres próbny, rabat lub oferta promocyjna obowiązują tylko wtedy, gdy Apple pokaże je dla Twojego konta przed zakupem. Ekran Apple określa kwalifikację, długość i cenę oferty oraz cenę i datę pierwszej opłaty po jej zakończeniu. Jeżeli oferta przechodzi w płatną subskrypcję, możesz wyłączyć odnowienie przed terminem wskazanym przez Apple, co najmniej 24 godziny przed końcem okresu próbnego."
+            "text": "Subskrypcja nie obejmuje bezpłatnego okresu próbnego. Przed potwierdzeniem zakupu sprawdź cenę i termin płatności na ekranie Apple."
           }
         ]
       },
@@ -520,7 +522,7 @@
         "blocks": [
           {
             "type": "paragraph",
-            "text": "Po wygaśnięciu lub skutecznym cofnięciu zakupu w wyniku zwrotu dostęp wraca do Free, chyba że zachowujesz inne ważne uprawnienie. Wygaśnięcie samo w sobie nie usuwa zapisanych fiszek, talii ani historii. Podstawowe funkcje pozostają dostępne. Zaawansowane statystyki, korzystanie z części wydarzeń oraz tworzenie lub edycja elementów objętych limitami mogą być ograniczone w planie Free, także w odniesieniu do materiałów utworzonych w Premium."
+            "text": "Po wygaśnięciu lub skutecznym cofnięciu zakupu w wyniku zwrotu dostęp wraca do Free, chyba że zachowujesz inne ważne uprawnienie. Wygaśnięcie samo w sobie nie usuwa zapisanych fiszek, talii ani historii. Podstawowe funkcje pozostają dostępne. Obowiązują zasady i limity planu Free, również w odniesieniu do materiałów utworzonych w Premium."
           },
           {
             "type": "paragraph",

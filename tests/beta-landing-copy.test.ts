@@ -2,13 +2,13 @@ import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import test from "node:test";
 import { getPricingRegion } from "../lib/pricing-region.ts";
-import { analyticsUrl, languageAlternates, preferredLocale } from "../lib/site.ts";
+import { analyticsUrl, languageAlternates, preferredLocale, sitePlatform } from "../lib/site.ts";
 import {
-  LANDING_DETAILS,
-  LANDING_SCREENSHOTS,
+  captures,
+  recording,
   SCREENSHOT_WIDTH,
   SCREENSHOT_HEIGHT,
-  studySession,
+  tourKeys,
 } from "../lib/landing-screenshots.ts";
 
 test("Premium pricing follows the detected country and always has a currency", () => {
@@ -31,10 +31,10 @@ test("public pages offer stable locale URLs with automatic language at the entry
 });
 
 type LandingMessages = {
-  hero: { appStore: string; android: string; androidAvailability: string };
+  hero: { appStore: string; android: string; androidAvailability: string; free: string; subtitle: string };
   demo: {
     showcaseIntro: string;
-    fixedScreens: Array<{ key: string; label: string; title: string; description: string }>;
+    fixedScreens: Array<{ key: string; label: string; shortLabel: string; alt: string; description: string }>;
   };
   faq: { items: Array<{ question: string; answer: string }> };
   premium: { sections: { rows: string[][] }[] };
@@ -50,11 +50,22 @@ function messages(locale: "pl" | "en") {
   ) as LandingMessages;
 }
 
+test("platform detection handles iPhones, iPad desktop browsing, Android and unknown browsers", () => {
+  assert.equal(sitePlatform("Mozilla/5.0 (iPhone; CPU iPhone OS 18_5 like Mac OS X)"), "ios");
+  assert.equal(sitePlatform("Mozilla/5.0 (Macintosh; Intel Mac OS X) Mobile/15E148 Safari/604.1"), "ios");
+  assert.equal(sitePlatform("Mozilla/5.0 (Linux; Android 15; Pixel 8) Mobile"), "android");
+  assert.equal(sitePlatform("Mozilla/5.0 (Macintosh; Intel Mac OS X) Safari/605.1"), "desktop");
+  assert.equal(sitePlatform(null), "desktop");
+});
+
 test("hero communicates public iOS availability and closed Android testing", () => {
   for (const locale of ["en", "pl"] as const) {
     const { hero } = messages(locale);
     assert.match(hero.appStore, /App Store/);
     assert.match(hero.android, /Android/);
+    assert.match(hero.subtitle, /Anki.*Quizlet/);
+    assert.match(hero.subtitle, /exam|egzamin/);
+    assert.match(hero.free, /bez limitu|unlimited/i);
     assert.match(hero.androidAvailability, /closed testing|testy zamknięte/);
     assert.doesNotMatch(JSON.stringify(hero), /preorder|waitlist|lista oczekujących|beta/i);
   }
@@ -73,23 +84,18 @@ test("interaction measurement uses public paths without form data, callback link
 });
 
 test("product showcase contains only released features", () => {
-  const expectedScreens = [
-    "dailyStudy",
-    "editor",
-    "cloze",
-    "examPlanner",
-    "smartReview",
-    "imageOcclusion",
-  ];
-
+  assert.deepEqual(tourKeys, ["plan", "import", "mask", "review", "groups"]);
   for (const locale of ["pl", "en"] as const) {
     const copy = messages(locale);
     const showcase = JSON.stringify(copy.demo.fixedScreens);
 
     assert.deepEqual(
       copy.demo.fixedScreens.map((screen) => screen.key),
-      expectedScreens,
+      tourKeys,
     );
+    for (const screen of copy.demo.fixedScreens) {
+      assert.ok(screen.alt && screen.label && screen.shortLabel && screen.description);
+    }
     assert.doesNotMatch(showcase, /test.?mode|tryb test|coming soon|wkrótce/i);
     assert.doesNotMatch(showcase, /folder|entire subject|cały przedmiot/i);
   }
@@ -154,35 +160,10 @@ test("screenshot introduction describes real app screens without card-count fill
 
 function screenshotDimensions(src: string) {
   const image = readFileSync(new URL(`../public${src}`, import.meta.url));
-  if (src.endsWith(".png")) {
-    assert.equal(image.subarray(0, 8).toString("hex"), "89504e470d0a1a0a");
-    return [image.readUInt32BE(16), image.readUInt32BE(20)];
-  }
-
   assert.equal(image.toString("ascii", 8, 16), "WEBPVP8 ");
   assert.equal(image.subarray(23, 26).toString("hex"), "9d012a");
   return [image.readUInt16LE(26) & 0x3fff, image.readUInt16LE(28) & 0x3fff];
 }
-
-test("carousel contains only full iPhone screens, with detail crops outside it", () => {
-  const screenshots = Object.values(LANDING_SCREENSHOTS).flat();
-  assert.equal(new Set(screenshots.map(({ src }) => src)).size, screenshots.length);
-  for (const { src } of screenshots) {
-    assert.match(src, /\/landing\//);
-    assert.deepEqual(screenshotDimensions(src), [SCREENSHOT_WIDTH, SCREENSHOT_HEIGHT]);
-  }
-
-  for (const { src, width, height } of Object.values(LANDING_DETAILS)) {
-    assert.notEqual(height, SCREENSHOT_HEIGHT);
-    assert.deepEqual(screenshotDimensions(src), [width, height]);
-  }
-
-  const showcase = readFileSync(
-    new URL("../components/product-showcase-section.tsx", import.meta.url),
-    "utf8",
-  );
-  assert.doesNotMatch(showcase, /storeArtwork|storeScreens|LANDING_DETAILS/);
-});
 
 test("the carousel supports swipe, pause, reduced motion and a full video before advancing", () => {
   const showcaseSection = readFileSync(
@@ -190,8 +171,8 @@ test("the carousel supports swipe, pause, reduced motion and a full video before
     "utf8",
   );
 
-  assert.match(showcaseSection, /AUTOPLAY_INTERVAL_MS = 5000/);
-  assert.match(showcaseSection, /setInterval/);
+  assert.doesNotMatch(showcaseSection, /setInterval/);
+  assert.match(showcaseSection, /visibilitychange/);
   assert.match(showcaseSection, /SWIPE_THRESHOLD_PX = 48/);
   assert.match(showcaseSection, /aria-roledescription="carousel"/);
   assert.match(showcaseSection, /IntersectionObserver/);
@@ -203,19 +184,24 @@ test("the carousel supports swipe, pause, reduced motion and a full video before
 });
 
 for (const locale of ["pl", "en"] as const) {
-  test(`${locale} includes a localized iOS session and its original full-screen captures`, () => {
-    const captures = studySession(locale);
-    for (const { src } of captures) {
+  test(`${locale} uses localized screenshots and five silent, fast-start iOS clips`, () => {
+    const images = captures(locale);
+    assert.deepEqual(screenshotDimensions(images.editor.src), [SCREENSHOT_WIDTH, SCREENSHOT_HEIGHT]);
+    for (const { src, width, height } of Object.values(images)) {
       assert.ok(src.endsWith(`-${locale}.webp`));
-      assert.deepEqual(screenshotDimensions(src), [SCREENSHOT_WIDTH, SCREENSHOT_HEIGHT]);
+      assert.deepEqual(screenshotDimensions(src), [width, height], src);
     }
-    const { video } = captures[0];
-    assert.ok(video.endsWith(`-${locale}.mp4`));
-    const file = readFileSync(new URL(`../public${video}`, import.meta.url));
-    assert.equal(file.toString("ascii", 4, 8), "ftyp");
-    assert.ok(file.indexOf("moov") < file.indexOf("mdat"));
-    assert.ok(file.includes("avc1"));
-    assert.ok(!file.includes("soun"));
+    for (const key of tourKeys) {
+      const { src, video } = recording(key, locale);
+      assert.ok(src.endsWith(`/${key}-${locale}.webp`));
+      assert.deepEqual(screenshotDimensions(src), [SCREENSHOT_WIDTH, SCREENSHOT_HEIGHT], src);
+      assert.ok(video.endsWith(`/${key}-${locale}.mp4`));
+      const file = readFileSync(new URL(`../public${video}`, import.meta.url));
+      assert.equal(file.toString("ascii", 4, 8), "ftyp");
+      assert.ok(file.indexOf("moov") > 0 && file.indexOf("moov") < file.indexOf("mdat"), video);
+      assert.ok(file.includes("avc1"));
+      assert.ok(!file.includes("soun"));
+    }
   });
 
   test(`${locale} free study includes unlimited imports and image occlusion`, () => {
@@ -248,8 +234,13 @@ test("screenshot documentation covers the supplied real app flows", () => {
     "utf8",
   );
   assert.match(plan, /wyłącznie zrzuty.*działającej aplikacji/is);
-  const images = [...Object.values(LANDING_SCREENSHOTS).flat(), ...studySession("pl"), ...Object.values(LANDING_DETAILS)];
-  for (const { src } of images) assert.ok(plan.includes(src.split("/").at(-1)!));
+  for (const locale of ["pl", "en"] as const) {
+    const clips = tourKeys.map((key) => recording(key, locale));
+    for (const { src } of [...Object.values(captures(locale)), ...clips]) {
+      assert.ok(plan.includes(src.split("/").at(-1)!), src);
+    }
+    for (const { video } of clips) assert.ok(plan.includes(video.split("/").at(-1)!), video);
+  }
 });
 
 test("offline section describes local study", () => {
