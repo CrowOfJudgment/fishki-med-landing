@@ -1,27 +1,31 @@
-# Ekrany Fishki na stronie
+# Materiały na stronie Fishki
 
-W pokazie znajdują się wyłącznie zrzuty i nagrania z działającej aplikacji. Mapowanie ekranów jest w `lib/landing-screenshots.ts`. Źródła graficzne znajdują się w `public/images/app-screenshots`.
+Strona pokazuje wyłącznie zrzuty i nagrania z działającej aplikacji Fishki na iOS. Wersje polska i angielska mają osobne materiały w `public/images/app-screenshots/landing`. Komponenty wybierają je przez `lib/landing-screenshots.ts`.
 
-## Nagranie z iOS
+## Źródło
 
-Na osobnym symulatorze iPhone Air z iOS 27 nagrano dwa przejścia przez „Inteligentne powtórki”. Lokalną wersję Fishki Test uruchomiono z pakietem JavaScript z gałęzi develop aplikacji (`dca3afe`), bez logowania. Talia zawiera osiem przykładowych fiszek z hiszpańskiego zaimportowanych ze schowka. Nagranie pokazuje odsłonięcie odpowiedzi i ocenę dwóch kart przesunięciem w prawo. Wszystkie widoczne gesty, podpowiedzi i animacje pochodzą z aplikacji iOS.
+Na osobnym symulatorze iPhone Air z iOS 27 uruchomiono lokalną aplikację Fishki Test z pakietem JavaScript z `fishki-app`, gałąź `develop`, wersja `f12e467`. Jako bazę natywną wykorzystano lokalną kompilację symulatorową Fishki Test 1.0.4 (6).
 
-- Polska wersja używa `review-pl.mp4`, `review-pl.webp` i `deck-pl.webp`.
-- Angielska wersja używa `review-en.mp4`, `review-en.webp` i `deck-en.webp`.
+Talie, terminy i postęp są przykładowe. Na symulatorze zapisano talie biologiczne i fiszkę z przygotowanym do tego ćwiczenia rysunkiem komórki. Plan egzaminu z biologii obejmuje 48 i 34 fiszki z dwóch talii. W dniu nagrania aplikacja wybrała 9 powtórek i 6 nowych fiszek. Talię hiszpańską zaimportowano ze schowka.
 
-Wideo trwa około 9 sekund. Pliki MP4 mają 700 × 1520 px, 30 klatek na sekundę i nie zawierają audio. Pełne ekrany WebP mają 1260 × 2736 px. Odtwarzanie zależy od widoczności pokazu i preferencji ograniczenia ruchu. Przyciski pozwalają zatrzymać pokaz oraz wybrać jeden z widoków.
+Tylko w scenie Grup tymczasowa wersja symulatorowa dostarczała przykładowy profil, talie i wydarzenia z pamięci zamiast z serwera. Widoki, gesty i przejścia pochodzą z aplikacji. Nagranie prezentuje interfejs. Nie sprawdza synchronizacji między kontami.
 
-## Pozostałe widoki
+## Ekrany i nagrania
 
-Obie wersje językowe korzystają również z dostarczonych w repozytorium zrzutów po angielsku. Podpisy są lokalizowane.
+| Widok | Polski | Angielski |
+| --- | --- | --- |
+| Edytor fiszki obrazkowej | `editor-pl.webp` | `editor-en.webp` |
+| Wycinek listy talii | `decks-pl.webp` | `decks-en.webp` |
+| Wycinek planu na dziś | `today-pl.webp` | `today-en.webp` |
+| Postęp materiału | `progress-pl.webp` | `progress-en.webp` |
+| Sesja na dziś | `session-pl.webp` | `session-en.webp` |
+| Kalendarz, egzamin i rozpoczęcie nauki | `plan-pl.webp`, `plan-pl.mp4` | `plan-en.webp`, `plan-en.mp4` |
+| Podgląd i import ze schowka | `import-pl.webp`, `import-pl.mp4` | `import-en.webp`, `import-en.mp4` |
+| Odsłonięcie podpisów na rysunku | `mask-pl.webp`, `mask-pl.mp4` | `mask-en.webp`, `mask-en.mp4` |
+| Szybka nauka i ocena gestem | `review-pl.webp`, `review-pl.mp4` | `review-en.webp`, `review-en.mp4` |
+| Grupa, talie i wspólne wydarzenia | `groups-pl.webp`, `groups-pl.mp4` | `groups-en.webp`, `groups-en.mp4` |
 
-- Edytor fiszki korzysta z `editor-current.webp`.
-- Fiszka z luką pokazuje `cloze-question.png` oraz `cloze-answer.png`.
-- Planer egzaminów pokazuje `exam-calendar.png` i `exam-details.png`.
-- Przykład FSRS używa `smart-review-current.webp` i `smart-review-swipe.webp` z tej samej sesji Cell Biology.
-- Maskowanie podpisów na ilustracji serca widać w `image-occlusion-editor.webp`. Ten ekran otwiera też stronę.
-
-Wycinki w głównej kompozycji to `study-decks.webp` i `study-consistency.webp`. W sekcji planu i postępów znajdują się `today-plan.webp`, `study-mode.webp`, `study-effectiveness.webp` oraz `memory-status.webp`. Wyniki dotyczą przykładowej nauki.
+Pełne ekrany WebP mają 1260 × 2736 px. Każde nagranie ma swój zrzut początkowy. Klipy MP4 wykorzystują H.264, 700 × 1520 px, 30 klatek na sekundę i nie zawierają audio. Pokaz odtwarza widoczny klip do końca, po czym przechodzi do następnego. Przy ograniczeniu ruchu odtwarzanie wymaga naciśnięcia przycisku.
 
 Kod w `public/images/ios-qr.svg` prowadzi bezpośrednio do `APP_STORE_URL` z `lib/site.ts`. Po zmianie adresu aplikacji trzeba wygenerować go ponownie.
 

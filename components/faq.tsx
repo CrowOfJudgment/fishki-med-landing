@@ -1,11 +1,11 @@
 "use client";
 
 import Icon from "./ui/icon";
-import { useLocale, useT } from "@/lib/i18n-context";
+import type { Messages } from "@/lib/i18n";
+import { useLocale } from "@/lib/i18n-context";
 import { ANDROID_SECTION, APP_STORE_URL, localizedPath, PLANS_PATH, SUPPORT_EMAIL } from "@/lib/site";
 
-export default function Faq() {
-  const { faq } = useT();
+export default function Faq({faq}: {faq: Messages["faq"]}) {
   const locale = useLocale();
   const links: Record<string, { href: string; event?: string }> = {
     store: { href: APP_STORE_URL, event: "app_store" },

@@ -6,7 +6,7 @@ import { localizedPath } from "@/lib/site";
 import LegalText from "./legal-text";
 
 export type LegalBlock =
-  | { type: "paragraph"; text: string }
+  | { type: "paragraph"; text: string; premiumScope?: boolean }
   | { type: "list"; items: string[] }
   | { type: "quote"; text: string };
 
@@ -19,7 +19,7 @@ export type LegalDocumentCopy = {
   sections: { title: string; blocks: LegalBlock[] }[];
 };
 
-export default function LegalDocument({ copy }: { copy: LegalDocumentCopy }) {
+export default function LegalDocument({ copy, offerScope }: { copy: LegalDocumentCopy; offerScope?: string }) {
   const locale = useLocale();
 
   return (
@@ -76,7 +76,11 @@ export default function LegalDocument({ copy }: { copy: LegalDocumentCopy }) {
                         </blockquote>
                       );
                     }
-                    return <p key={`${section.title}-paragraph-${index}`} className="whitespace-pre-line text-sm leading-7 text-[#274D53]"><LegalText text={block.text} /></p>;
+                    return <p key={`${section.title}-paragraph-${index}`} className="whitespace-pre-line text-sm leading-7 text-[#274D53]"><LegalText text={block.text} />
+                      {block.premiumScope && <span className="mt-2 block">{offerScope ?? (locale === "pl"
+                        ? "Aktualny zakres i limity obu planów sprawdzisz w aplikacji przed zakupem."
+                        : "Check the current features and limits of both plans in the app before purchasing.")}</span>}
+                    </p>;
                   })}
                 </div>
               </article>

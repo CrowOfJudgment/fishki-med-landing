@@ -1,37 +1,23 @@
-"use client";
-
 import Image from "next/image";
-import { useState } from "react";
-import { LANDING_DETAILS } from "@/lib/landing-screenshots";
-import { useT } from "@/lib/i18n-context";
+import type { Locale, Messages } from "@/lib/i18n";
+import { captures } from "@/lib/landing-screenshots";
 import Icon from "./ui/icon";
 
-const captures = [LANDING_DETAILS.todayPlan, LANDING_DETAILS.studyMode, LANDING_DETAILS.effectiveness, LANDING_DETAILS.memory];
-
-export default function StudyDetails() {
-  const { screenshotDetails: copy } = useT();
-  const [selected, setSelected] = useState(0);
+export default function StudyDetails({ locale, copy }: { locale: Locale; copy: Messages["screenshotDetails"] }) {
+  const images = captures(locale);
 
   return (
     <section className="study-details" id="exam-planning" aria-labelledby="details-title">
       <div className="wrap">
         <div>
-          <h2 id="details-title" className="display">{copy.title}</h2>
-          {copy.tabs.map(([title, description], index) => (
-            <div key={title} className="study-option">
-              <h3>
-                <button type="button" onClick={() => setSelected(index)}
-                  aria-expanded={selected === index} aria-controls={"detail-" + index}>
-                  {title}<Icon name={selected === index ? "down" : "arrow"} size={19} />
-                </button>
-              </h3>
-              <p id={"detail-" + index} hidden={selected !== index}>{description}</p>
-            </div>
-          ))}
+          <p className="eyebrow"><Icon name="calendar" size={18} />{copy.badge}</p>
+          <h2 id="details-title" className="display">{copy.title} <em>{copy.accent}</em></h2>
+          <p className="example-text">{copy.description}</p>
+          <p id="offline" className="offline-note"><Icon name="offline" size={20} />{copy.note}</p>
         </div>
         <div className="study-preview">
-          <Image key={selected} {...captures[selected]} alt={copy.tabs[selected][2]}
-            sizes="(min-width: 960px) 410px, (min-width: 780px) 40vw, (min-width:480px) 340px, 83vw" />
+          <Image {...images.progress} alt={copy.progressAlt} sizes="(min-width: 780px) 370px, 70vw" />
+          <Image {...images.session} alt={copy.sessionAlt} sizes="(min-width: 780px) 400px, 72vw" />
         </div>
       </div>
     </section>

@@ -57,7 +57,7 @@ export default function Header({ android }: { android: boolean }) {
             ["#premium", t.header.premium],
             [ANDROID_SECTION, t.header.android],
             ["#faq", t.header.faq],
-          ].map(([hash, label]) => (
+          ].filter(([hash]) => !android || hash !== ANDROID_SECTION).map(([hash, label]) => (
             <a key={hash} href={home + hash}
               data-analytics-click={hash === ANDROID_SECTION ? "android_test" : hash === "#premium" ? "premium_navigation" : undefined}
               data-analytics-section="header">
@@ -75,7 +75,7 @@ export default function Header({ android }: { android: boolean }) {
           data-analytics-click={android ? "android_test" : "app_store"}
           data-analytics-section="header" className="action header-action">
           {android ? t.header.join : t.header.ios}
-          <Icon name={android ? "down" : "external"} size={16} />
+          <Icon name={android ? "android" : "external"} size={16} />
         </a>
       </div>
     </header>

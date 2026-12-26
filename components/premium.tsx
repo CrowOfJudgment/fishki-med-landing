@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { useLocale, useT } from "@/lib/i18n-context";
+import type { Messages } from "@/lib/i18n";
 import type { PricingRegion } from "@/lib/pricing-region";
 import Icon from "./ui/icon";
 import { ANDROID_SECTION, APP_STORE_URL, localizedPath, PLANS_PATH } from "@/lib/site";
@@ -12,10 +13,9 @@ const appStorePrices = {
   us: { currency: "USD", monthly: 5.99, yearly: 34.99 },
 } as const satisfies Record<PricingRegion, { currency: string; monthly: number; yearly: number }>;
 
-export default function Premium({ pricingRegion, android }: { pricingRegion: PricingRegion; android: boolean }) {
+export default function Premium({ pricingRegion, android, copy, selling }: { copy: Messages["premium"]; selling: boolean; pricingRegion: PricingRegion; android: boolean }) {
   const t = useT();
   const locale = useLocale();
-  const copy = t.premium;
   const prices = appStorePrices[pricingRegion];
   const formatter = new Intl.NumberFormat(locale === "pl" ? "pl-PL" : "en-US", {
     style: "currency",
@@ -41,10 +41,10 @@ export default function Premium({ pricingRegion, android }: { pricingRegion: Pri
         <article>
           <h3><span aria-hidden="true">✦</span> Premium</h3>
           <p>{copy.summary.paid}</p>
-          <dl>
+          {selling && <dl>
             <div><dt>{copy.pricing.monthly}</dt><dd>{formatter.format(prices.monthly)}</dd></div>
             <div><dt>{copy.pricing.yearly}</dt><dd>{formatter.format(prices.yearly)}</dd></div>
-          </dl>
+          </dl>}
         </article>
         <div className="plan-links">
           <Link href={localizedPath(PLANS_PATH, locale)} data-analytics-click="premium_navigation"

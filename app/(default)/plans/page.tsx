@@ -1,14 +1,15 @@
 import Link from "next/link";
 import PlatformActions from "@/components/platform-actions";
-import { getMessages, type Messages } from "@/lib/i18n";
+import { type Messages } from "@/lib/i18n";
+import { currentPlans } from "@/lib/current-plans";
 import { localizedPath } from "@/lib/site";
 import { siteRequest } from "@/lib/site-request";
 
 export default async function PlansPage({ searchParams }: {
   searchParams: Promise<{ from?: string | string[] }>;
 }) {
-  const { locale, android } = await siteRequest();
-  const copy = getMessages(locale).premium;
+  const { locale, platform } = await siteRequest();
+  const { messages: { premium: copy }, scope } = await currentPlans(locale);
   const { from } = await searchParams;
   const returnSection = from === "faq" ? "#faq-premium" : "#premium";
 
@@ -30,9 +31,10 @@ export default async function PlansPage({ searchParams }: {
           </section>
         ))}
       </div>
+      <p className="mt-5 text-sm text-[#274D53]">{scope ?? copy.summary.paid}</p>
       <div className="plan-actions mt-12 text-center">
         <h2 className="mb-5 text-2xl font-semibold">{copy.title}</h2>
-        <PlatformActions android={android} section="plans" />
+        <PlatformActions platform={platform} section="plans" />
       </div>
     </div>
   );

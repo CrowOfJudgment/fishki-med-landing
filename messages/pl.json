@@ -1,7 +1,7 @@
 {
   "seo": {
-    "title": "Fishki na iPhone’a – fiszki i inteligentne powtórki",
-    "description": "Fiszki z tekstem, obrazami i lukami, inteligentne powtórki i plan nauki. Pobierz Fishki z App Store lub zgłoś się do testów Androida.",
+    "title": "Fishki – fiszki i plan nauki do egzaminu",
+    "description": "Przenieś fiszki z Anki i Quizlet, maskuj podpisy na obrazach i ucz się w grupie. Pobierz Fishki na iPhone’a lub zgłoś się do testów Androida.",
     "accountTitle": "Potwierdzenie konta Fishki"
   },
   "header": {
@@ -15,110 +15,91 @@
     "switchLanguage": "Switch to English",
     "skip": "Przejdź do treści",
     "ios": "Pobierz na iOS",
-    "join": "Testuj aplikację"
+    "join": "Testuj Fishki"
   },
   "hero": {
     "appStore": "Pobierz z App Store",
     "android": "Testuj na Androidzie",
-    "title": "Ucz się mądrzej.",
-    "subtitle": "Twórz własne fiszki lub przenieś je z Anki i Quizlet. Fishki podpowie, co dziś powtórzyć i jak rozłożyć naukę przed egzaminem.",
     "androidAvailability": "Android · testy zamknięte",
-    "kicker": "Inteligentne fiszki",
-    "accent": "Pamiętaj dłużej.",
-    "free": "Zacznij za darmo",
-    "qr": "Kod QR na iPhone’a",
+    "title": "Twoje fiszki.",
+    "accent": "Plan do egzaminu.",
+    "subtitle": "Przenieś fiszki z Anki lub Quizlet. Podaj datę egzaminu, a Fishki pokaże, czego uczyć się dziś i co powtórzyć.",
+    "kicker": "Inteligentne powtórki",
+    "free": "Za darmo. Import i maskowanie obrazów bez limitu.",
+    "qr": "Kod do App Store",
     "qrTitle": "Pobierz Fishki na iPhone’a",
     "qrBody": "Zeskanuj kod aparatem iPhone’a, aby otworzyć Fishki w App Store.",
-    "screenAlt": "Edytor Fishki z ukrytymi i odsłoniętymi podpisami na ilustracji serca",
+    "screenAlt": "Edytor fiszki w Fishki na iPhonie z zakrytymi podpisami na schemacie komórki zwierzęcej",
     "highlights": [
       [
         "Import bez limitu",
         "Anki, Quizlet, PDF i inne"
       ],
       [
+        "Maskowanie obrazów",
+        "Fiszki prosto ze schematu"
+      ],
+      [
         "Powtórki z FSRS",
-        "W rytmie Twojej nauki"
+        "Częściej ćwicz trudne karty"
       ],
       [
-        "Plan do egzaminu",
-        "Materiał podzielony na dni"
-      ],
-      [
-        "Nauka offline",
-        "Powtarzaj w podróży"
+        "Nauka w grupie",
+        "Wspólne talie i terminy"
       ]
     ],
-    "closing": "Czas na pierwszą fiszkę."
+    "closing": "Czas na pierwszą fiszkę.",
+    "qrAction": "Powiększ kod"
   },
   "demo": {
     "showcaseBadge": "Jak to działa",
     "showcaseHeading": "Zajrzyj do Fishki.",
-    "showcaseIntro": "Wybierz funkcję i zobacz, jak korzystać z niej w Fishki.",
+    "showcaseIntro": "Wybierz funkcję Fishki",
     "fixedScreens": [
       {
-        "key": "dailyStudy",
-        "number": "01",
-        "label": "Nauka gestami",
-        "title": "Jak powtarzać słówka?",
-        "description": "Dotknij fiszki, żeby sprawdzić tłumaczenie. Udało Ci się przypomnieć słowo? Przesuń kartę w prawo."
+        "key": "plan",
+        "label": "Plan do egzaminu",
+        "shortLabel": "Plan",
+        "description": "Wybierz talie i datę egzaminu. W planie na dziś zobaczysz nowe fiszki, powtórki i przewidywany czas nauki.",
+        "alt": "Z ekranu Nauka otwieramy kalendarz, wybieramy egzamin z biologii i zaczynamy sesję."
       },
       {
-        "key": "editor",
-        "number": "02",
-        "label": "Tworzenie fiszek",
-        "title": "Zapisz pytanie i odpowiedź",
-        "description": "Dodaj zdjęcie, oznacz fiszkę gwiazdką i wybierz, w którą stronę chcesz ją powtarzać."
+        "key": "import",
+        "label": "Import materiałów",
+        "shortLabel": "Import",
+        "description": "Przenieś talię z Anki lub Quizlet albo wklej listę słówek. Przed zapisem sprawdź każdą kartę w podglądzie.",
+        "alt": "W podglądzie importu ze schowka widać osiem hiszpańskich zwrotów z tłumaczeniami. Po imporcie można od razu zacząć naukę."
       },
       {
-        "key": "cloze",
-        "number": "03",
-        "label": "Fiszki z lukami",
-        "title": "Przypomnij sobie brakujące słowo",
-        "description": "Ukryj ważny fragment zdania. Spróbuj go odtworzyć, a potem odsłoń odpowiedź."
+        "key": "mask",
+        "label": "Maskowanie obrazów",
+        "shortLabel": "Maski",
+        "description": "Zakryj podpisy na ilustracji. Spróbuj nazwać każdą część z pamięci, a potem odwróć kartę i sprawdź odpowiedzi.",
+        "alt": "Na odwrocie fiszki z komórką zwierzęcą widać cztery wcześniej zakryte nazwy jej części."
       },
       {
-        "key": "examPlanner",
-        "number": "04",
-        "label": "Planer egzaminów",
-        "title": "Rozłóż materiał na dni",
-        "description": "Wybierz talie i termin egzaminu. Fishki podzieli naukę na dni i uwzględni Twoje postępy."
+        "key": "review",
+        "label": "Powtórki gestami",
+        "shortLabel": "Powtórki",
+        "description": "Odsłoń odpowiedź. Pamiętasz? Przesuń kartę w prawo. W inteligentnych powtórkach FSRS ustala kolejne terminy na podstawie Twoich ocen.",
+        "alt": "Szybka nauka hiszpańskiego. Po odsłonięciu tłumaczenia przesunięcie w prawo oznacza „Umiem” i pokazuje kolejną kartę."
       },
       {
-        "key": "smartReview",
-        "number": "05",
-        "label": "Inteligentne powtórki",
-        "title": "Kiedy wrócisz do tej fiszki?",
-        "description": "Algorytm FSRS uwzględnia Twoje oceny. Trudne fiszki zobaczysz częściej, a te, które dobrze pamiętasz, wrócą po dłuższej przerwie."
-      },
-      {
-        "label": "Maskowanie obrazu",
-        "title": "Sprawdź się na ilustracji",
-        "description": "Zakryj nazwy na schemacie, mapie lub zdjęciu. Przypomnij je sobie i odsłoń podpisy na odwrocie fiszki.",
-        "key": "imageOcclusion",
-        "number": "06"
+        "key": "groups",
+        "label": "Wspólna nauka",
+        "shortLabel": "Grupy",
+        "description": "Zbierzcie talie w jednej grupie i dodajcie termin kolokwium. Każdy może powtarzać materiał we własnym tempie.",
+        "alt": "W przykładowej grupie z biologii otwieramy wspólne talie i listę wydarzeń."
       }
     ],
+    "recording": "Nagranie z iOS",
     "carouselControls": {
-      "previous": "Poprzedni ekran",
-      "next": "Następny ekran",
-      "pause": "Wstrzymaj pokaz",
-      "play": "Włącz pokaz",
-      "playVideo": "Odtwórz nagranie",
-      "pauseVideo": "Wstrzymaj nagranie"
-    },
-    "screenshotViews": "Widoki ekranu",
-    "screenshotViewLabels": {
-      "editor": "Edytor fiszek",
-      "question": "Pytanie",
-      "answer": "Odpowiedź",
-      "calendar": "Kalendarz",
-      "examDetails": "Szczegóły egzaminu",
-      "imageOcclusion": "Maskowanie obrazu",
-      "swipe": "Ocena gestem",
-      "recording": "Nagranie z iOS",
-      "deck": "Talia słówek"
-    },
-    "recordingAlt": "Powtórka w Fishki na iPhonie. Po dotknięciu fiszki z napisem „Buenos días” widać „Dzień dobry”. Po przesunięciu w prawo pojawia się ocena „Dobrze” i następne słowo."
+      "previous": "Poprzednie nagranie",
+      "next": "Następne nagranie",
+      "pause": "Wstrzymaj",
+      "play": "Odtwórz",
+      "replay": "Powtórz"
+    }
   },
   "footer": {
     "tagline": "Fiszki do codziennej nauki i powtórek przed egzaminem. Tworzone z udziałem studentów medycyny.",
@@ -547,7 +528,7 @@
       },
       {
         "question": "Czym różnią się Free i Premium?",
-        "answer": "W planie Free możesz dodać jedno wydarzenie. Z Premium zaplanujesz wiele egzaminów naraz i uzyskasz dostęp do szczegółowych statystyk, prognozy powtórek oraz oceny gotowości do egzaminu.",
+        "answer": "Aktualny zakres Premium i limity planu Free sprawdzisz w aplikacji przed zakupem.",
         "link": "premium",
         "label": "Porównaj plany"
       },
@@ -573,12 +554,12 @@
   },
   "premium": {
     "title": "Zacznij za darmo.",
-    "description": "Porównaj bezpłatną naukę w Fishki z dodatkowymi planami egzaminów i statystykami w Premium.",
+    "description": "Porównaj funkcje i limity planów Free i Premium w Fishki.",
     "comparePlans": "Porównaj plany",
     "back": "Wróć",
     "summary": {
-      "free": "Twórz fiszki, importuj materiały i maskuj obrazy bez limitu. Korzystaj z powtórek FSRS, nauki offline i jednego wydarzenia.",
-      "paid": "Planuj wiele egzaminów naraz. Sprawdzaj prognozę powtórek, gotowość do egzaminu i szczegółowe statystyki."
+      "free": "Twórz fiszki, importuj materiały i maskuj obrazy bez limitu. Korzystaj z powtórek FSRS i nauki offline.",
+      "paid": "Aktualny zakres Premium i limity planu Free sprawdzisz w aplikacji przed zakupem."
     },
     "feature": "Funkcja",
     "fullAccess": "Pełny dostęp",
@@ -600,13 +581,6 @@
         ]
       },
       {
-        "title": "Planowanie",
-        "rows": [
-          ["Wydarzenia z nauką lub bez", "1 darmowe wydarzenie", "Bez limitu"],
-          ["Wiele planów egzaminacyjnych jednocześnie", "—", "Pełny dostęp"]
-        ]
-      },
-      {
         "title": "Import i obrazy",
         "rows": [
           ["Maskowanie obrazu", "Bez limitu", "Bez limitu"],
@@ -615,14 +589,6 @@
           ["Pliki Anki", "Do 100 MB", "Do 100 MB"],
           ["PDF / DOCX", "Do 25 MB", "Do 25 MB"],
           ["XLSX", "Do 15 MB", "Do 15 MB"]
-        ]
-      },
-      {
-        "title": "Analityka ✦ Premium",
-        "rows": [
-          ["Zaawansowane statystyki", "—", "Pełny dostęp"],
-          ["Gotowość do egzaminu", "—", "Pełny dostęp"],
-          ["Prognoza liczby powtórek", "—", "Pełny dostęp"]
         ]
       }
     ],
@@ -646,15 +612,17 @@
     "error": "Nie udało się zapisać zgłoszenia. Spróbuj ponownie lub napisz na",
     "noScript": "Aby zgłosić się bez JavaScriptu, napisz na",
     "invitation": "Jeśli otrzymasz dostęp, wyślemy Ci e-mail z instrukcją instalacji.",
-    "placeholder": "twoj@email.com"
+    "placeholder": "twoj@email.com",
+    "apply": "Zgłoś się",
+    "shortNote": "Na ten adres wyślemy instrukcję, jeśli otrzymasz dostęp."
   },
   "screenshotDetails": {
-    "title": "Od planu do postępów.",
-    "tabs": [
-      ["Plan na dziś", "Każda sesja ma swój koniec. Sprawdź, ile fiszek zostało Ci na dziś i do którego egzaminu Cię przygotują.", "Ukończony plan z podziałem na nowe fiszki i powtórki"],
-      ["Tryb nauki", "Wybierz szybką naukę przed zajęciami albo powtórki w odstępach. Możesz skupić się tylko na trudnych fiszkach.", "Wybór trybu nauki i kolejności fiszek"],
-      ["Skuteczność", "Porównaj, ile odpowiedzi pamiętasz w szybkiej nauce i podczas inteligentnych powtórek.", "Skuteczność nauki w obu trybach na przykładowych danych"],
-      ["Pamięć", "Zobacz, które fiszki już dobrze pamiętasz, a które warto sobie odświeżyć.", "Stan zapamiętania fiszek na przykładowych danych"]
-    ]
+    "badge": "Przykładowy plan nauki",
+    "title": "82 fiszki do egzaminu.",
+    "accent": "Dziś tylko 15.",
+    "description": "Do egzaminu z biologii zostało 12 dni. Z dwóch talii Fishki wybiera na dziś 9 powtórek i 6 nowych fiszek. To około 5 minut nauki.",
+    "note": "Zapisane fiszki powtórzysz też offline.",
+    "progressAlt": "Postęp przygotowań do egzaminu z biologii. Poznano już 9 z 82 fiszek.",
+    "sessionAlt": "Dzisiejsza sesja zawiera 15 fiszek i zajmie około 5 minut."
   }
 }

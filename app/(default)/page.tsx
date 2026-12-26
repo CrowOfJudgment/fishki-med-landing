@@ -7,11 +7,11 @@ import PlatformActions from "@/components/platform-actions";
 import Faq from "@/components/faq";
 import { APP_STORE_URL, localizedPath, SITE_URL } from "@/lib/site";
 import { siteRequest } from "@/lib/site-request";
-import { getMessages } from "@/lib/i18n";
+import { currentPlans } from "@/lib/current-plans";
 
 export default async function Home() {
-  const { android, locale, pricingRegion } = await siteRequest();
-  const t = getMessages(locale);
+  const { android, platform, locale, pricingRegion } = await siteRequest();
+  const {messages:t, selling} = await currentPlans(locale);
   const schema = {
     "@context": "https://schema.org",
     "@type": "MobileApplication",
@@ -29,16 +29,16 @@ export default async function Home() {
   return (
     <div id="top" className="landing">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema).replace(/</g, "\\u003c") }} />
-      <Hero android={android} copy={t.hero} />
+      <Hero platform={platform} locale={locale} copy={t.hero} />
       <ProductShowcaseSection />
-      <StudyDetails />
-      <Premium pricingRegion={pricingRegion} android={android} />
-      <AndroidTesting />
-      <Faq />
+      <StudyDetails locale={locale} copy={t.screenshotDetails} />
+      <Premium copy={t.premium} selling={selling} pricingRegion={pricingRegion} android={android} />
+      {!android && <AndroidTesting />}
+      <Faq faq={t.faq} />
       <section className="closing">
         <div className="wrap">
           <h2 className="display">{t.hero.closing}</h2>
-          <PlatformActions android={android} section="closing" />
+          <PlatformActions platform={platform} section="closing" />
         </div>
       </section>
     </div>

@@ -58,7 +58,8 @@
         "blocks": [
           {
             "type": "paragraph",
-            "text": "Fishki Free includes flashcard creation, study, review and one event in the planner. Both plans include unlimited imports and image occlusion cards. Premium provides unlimited planner events and advanced statistics. The [Fishki Premium Purchase and Subscription Terms](/premium-terms) describe the offer, activation, payments, renewals and refunds."
+            "premiumScope": true,
+            "text": "Fishki Free includes flashcard creation, study and review. Both plans include unlimited imports and image occlusion cards. The [Fishki Premium Purchase and Subscription Terms](/premium-terms) describe the offer, activation, payments, renewals and refunds."
           },
           {
             "type": "paragraph",
@@ -460,7 +461,8 @@
           },
           {
             "type": "paragraph",
-            "text": "Premium lets you plan for multiple exams at once and add unlimited events. It provides advanced statistics, review forecasts and exam readiness estimates. Both plans include unlimited imports and image occlusion cards. The same supported file formats and file size limits apply to both plans. Core study, review, sync and offline features are also available on Free."
+            "premiumScope": true,
+            "text": "Both plans include unlimited imports and image occlusion cards. The same supported file formats and file size limits apply to both plans. Core study, review, sync and offline features are also available on Free."
           },
           {
             "type": "paragraph",
@@ -498,7 +500,7 @@
           },
           {
             "type": "paragraph",
-            "text": "A trial, discount or promotional offer applies only if Apple shows it for your account before purchase. The Apple sheet specifies eligibility, duration and price, and the date and price of the first charge after the offer. If the offer converts to a paid subscription, turn off renewal by Apple’s deadline and at least 24 hours before the trial ends."
+            "text": "The subscription does not include a free trial. Check the price and payment date on the Apple purchase screen before confirming."
           }
         ]
       },
@@ -520,7 +522,7 @@
         "blocks": [
           {
             "type": "paragraph",
-            "text": "When access expires or a refund revokes the purchase, the account returns to Free unless another valid entitlement applies. Expiry itself does not delete saved cards, decks or history. Core features remain available. Advanced statistics, use of some events, and creation or editing subject to limits can be restricted on Free, including for materials created with Premium."
+            "text": "When access expires or a refund revokes the purchase, the account returns to Free unless another valid entitlement applies. Expiry itself does not delete saved cards, decks or history. Core features remain available. The features and limits of Free apply, including to materials created with Premium."
           },
           {
             "type": "paragraph",
