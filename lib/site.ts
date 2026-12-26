@@ -5,7 +5,7 @@ export const SUPPORT_EMAIL = "support@fishki-med.com";
 export const ANDROID_SECTION = "#android-testing";
 export const PLANS_PATH = "/plans";
 
-export const indexedPaths = ["/", PLANS_PATH, "/privacy", "/terms", "/premium-terms", "/delete-account"] as const;
+export const indexedPaths = ["/", PLANS_PATH, "/privacy", "/terms", "/premium-terms", "/delete-account", "/safety", "/community-rules"] as const;
 export type SiteLocale = "en" | "pl";
 
 export function localizedPath(path: string, locale: SiteLocale) {
@@ -18,6 +18,16 @@ export function localeFromPath(path: string): SiteLocale | undefined {
 
 export function unlocalizedPath(path: string) {
   return localeFromPath(path) ? path.slice(3) || "/" : path;
+}
+
+// Only known public routes may be measured. Drop query strings and fragments
+// for both page views and custom events, including links from email.
+export function analyticsUrl(value: string, origin: string) {
+  const url = new URL(value, origin);
+  if (url.origin !== origin || !indexedPaths.some((path) => path === unlocalizedPath(url.pathname))) {
+    return null;
+  }
+  return origin + url.pathname;
 }
 
 export function languageAlternates(path: string) {

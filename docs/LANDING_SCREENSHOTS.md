@@ -1,22 +1,28 @@
-# Screenshoty aplikacji na landing
+# Ekrany Fishki na stronie
 
-Karuzela pokazuje wyłącznie zrzuty pełnego ekranu z działającej aplikacji Fishki. Angielskie ekrany są wspólne dla polskiej i angielskiej wersji landingu. Podpisy i opisy są lokalizowane. Mapowanie obrazów znajduje się w `lib/landing-screenshots.ts`.
+W pokazie znajdują się wyłącznie zrzuty i nagrania z działającej aplikacji. Mapowanie ekranów jest w `lib/landing-screenshots.ts`. Źródła graficzne znajdują się w `public/images/app-screenshots`.
 
-## Karuzela
+## Nagranie z iOS
 
-1. Codzienna nauka — `daily-study.png`.
-2. Edytor fiszek — `editor-current.webp` (IMG_0832).
-3. Fiszki z lukami — `cloze-question.png`, `cloze-answer.png`.
-4. Planer egzaminów — `exam-calendar.png`, `exam-details.png`.
-5. Inteligentne powtórki — fiszka z talii Anatomy ze zdjęciem nerki i odpowiedzią „Kidney”. Zrzuty przedstawiają przód (`smart-review-question.png`), tył (`smart-review-answer.png`) i cztery oceny (`smart-review-again.png`, `smart-review-hard.png`, `smart-review-good.png`, `smart-review-easy.png`).
-6. Maskowanie obrazu — `image-occlusion-editor.webp` (IMG_0872).
+Na osobnym symulatorze iPhone Air z iOS 27 nagrano dwa przejścia przez „Inteligentne powtórki”. Lokalną wersję Fishki Test uruchomiono z pakietem JavaScript z gałęzi develop aplikacji (`dca3afe`), bez logowania. Talia zawiera osiem przykładowych fiszek z hiszpańskiego zaimportowanych ze schowka. Nagranie pokazuje odsłonięcie odpowiedzi i ocenę dwóch kart przesunięciem w prawo. Wszystkie widoczne gesty, podpowiedzi i animacje pochodzą z aplikacji iOS.
 
-Przyciski „Widoki ekranu” przełączają zapisane zrzuty. Każdy temat zaczyna się od pierwszego widoku.
+- Polska wersja używa `review-pl.mp4`, `review-pl.webp` i `deck-pl.webp`.
+- Angielska wersja używa `review-en.mp4`, `review-en.webp` i `deck-en.webp`.
 
-## Wycinki interfejsu
+Wideo trwa około 9 sekund. Pliki MP4 mają 700 × 1520 px, 30 klatek na sekundę i nie zawierają audio. Pełne ekrany WebP mają 1260 × 2736 px. Odtwarzanie zależy od widoczności pokazu i preferencji ograniczenia ruchu. Przyciski pozwalają zatrzymać pokaz oraz wybrać jeden z widoków.
 
-- Wybór materiału i trybu nauki — `study-decks.webp` (IMG_0822) i `study-mode.webp` (IMG_0826).
-- Planer egzaminów — `today-plan.webp` (IMG_0854).
-- Statystyki — `study-effectiveness.webp` (IMG_0873), `memory-status.webp` (IMG_0874) i `study-consistency.webp` (IMG_0820). Dane są przykładowe.
+## Pozostałe widoki
 
-Nowe obrazy z folderu `nowescreeny` przekonwertowano na WebP z zachowaniem wymiarów i kadru. Wycinki są prezentowane bez ramki urządzenia. Plansze zawierające hasła i kompozycje ze zrzutami pozostały w `public/images/app-screenshots/showcase` jako materiały App Store.
+Obie wersje językowe korzystają również z dostarczonych w repozytorium zrzutów po angielsku. Podpisy są lokalizowane.
+
+- Edytor fiszki korzysta z `editor-current.webp`.
+- Fiszka z luką pokazuje `cloze-question.png` oraz `cloze-answer.png`.
+- Planer egzaminów pokazuje `exam-calendar.png` i `exam-details.png`.
+- Przykład FSRS używa `smart-review-current.webp` i `smart-review-swipe.webp` z tej samej sesji Cell Biology.
+- Maskowanie podpisów na ilustracji serca widać w `image-occlusion-editor.webp`. Ten ekran otwiera też stronę.
+
+Wycinki w głównej kompozycji to `study-decks.webp` i `study-consistency.webp`. W sekcji planu i postępów znajdują się `today-plan.webp`, `study-mode.webp`, `study-effectiveness.webp` oraz `memory-status.webp`. Wyniki dotyczą przykładowej nauki.
+
+Kod w `public/images/ios-qr.svg` prowadzi bezpośrednio do `APP_STORE_URL` z `lib/site.ts`. Po zmianie adresu aplikacji trzeba wygenerować go ponownie.
+
+Podglądy udostępnianych linków `fishki-share-pl.jpg` i `fishki-share-en.jpg` mają 1200 × 630 px. To zrzuty uproszczonej sekcji otwierającej stronę, z nazwą aplikacji i tekstem w języku linku.

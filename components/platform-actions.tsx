@@ -1,53 +1,70 @@
 "use client";
 
-import { useState } from "react";
+import Image from "next/image";
+import { useRef } from "react";
 import { useLocale, useT } from "@/lib/i18n-context";
-import { ANDROID_SECTION, APP_STORE_URL } from "@/lib/site";
+import { ANDROID_SECTION, APP_STORE_URL, localizedPath } from "@/lib/site";
+import Icon from "./ui/icon";
 
-const badgeLocales = { en: "en-us", pl: "pl-pl" };
-
-export default function PlatformActions({ android }: { android: boolean }) {
-  const { hero } = useT();
+export default function PlatformActions({ android, section = "hero" }: {
+  android: boolean;
+  section?: "hero" | "closing" | "plans";
+}) {
+  const { hero, header } = useT();
   const locale = useLocale();
-  const [badgeFailed, setBadgeFailed] = useState(false);
-
-  const appStore = (
-    <div key="ios" className="flex flex-col items-center gap-2">
-      <a href={APP_STORE_URL} aria-label={hero.appStore} data-analytics-click="app_store"
-        data-analytics-section="hero" className="inline-flex min-h-12 items-center justify-center rounded-lg">
-        {badgeFailed ? (
-          <span className="inline-flex min-h-12 items-center rounded-lg bg-[#002838] px-4 text-sm font-semibold text-white">
-            {hero.appStore}
-          </span>
-        ) : (
-          /* eslint-disable-next-line @next/next/no-img-element */
-          <img
-            src={`https://tools.applemediaservices.com/api/badges/download-on-the-app-store/black/${badgeLocales[locale]}?size=250x83`}
-            width="150" height="50" alt={hero.appStore}
-            referrerPolicy="no-referrer" onError={() => setBadgeFailed(true)}
-            className="h-[50px] w-[150px] object-contain"
-          />
-        )}
-      </a>
-      <p className="text-sm text-[#274D53]">{hero.iosAvailability}</p>
-    </div>
+  const home = section === "plans" ? localizedPath("/", locale) : "";
+  const dialog = useRef<HTMLDialogElement>(null);
+  const ios = (
+    <a key="ios" href={APP_STORE_URL} data-analytics-click="app_store" data-analytics-section={section}
+      className={android ? "action secondary" : "action"}>
+      <Icon name="apple" size={22} />{hero.appStore}
+    </a>
   );
-
-  const androidTest = (
-    <div key="android" className="flex flex-col items-center gap-2">
-      <a href={ANDROID_SECTION} data-analytics-click="android_test" data-analytics-section="hero"
-        className={`inline-flex min-h-[50px] items-center justify-center rounded-full border border-[#0F766E] px-5 py-3 text-sm font-semibold transition ${android
-          ? "bg-[#0F766E] text-white hover:bg-[#002838]"
-          : "text-[#0F766E] hover:bg-[#E7F1EE]"}`}>
-        {hero.android}
-      </a>
-      <p className="text-sm text-[#274D53]">{hero.androidAvailability}</p>
-    </div>
+  const testing = (
+    <a key="android" href={home + ANDROID_SECTION} data-analytics-click="android_test" data-analytics-section={section}
+      className={android ? "action" : "action secondary"}>
+      <Icon name="android" size={24} />{hero.android}
+    </a>
   );
 
   return (
-    <div className="mt-8 flex flex-wrap items-start justify-center gap-x-6 gap-y-4">
-      {android ? [androidTest, appStore] : [appStore, androidTest]}
+    <div className="platform-actions">
+      <div className="action-row">{android ? [testing, ios] : [ios, testing]}</div>
+      {section === "hero" && (
+        <div className="action-notes">
+          <span><Icon name="check" size={18} />{hero.free}</span>
+          {!android && (
+            <>
+              <button type="button" className="qr-open" aria-haspopup="dialog"
+                data-analytics-click="app_store_qr" data-analytics-section={section}
+                onClick={(event) => {
+                  // Safari does not focus clicked buttons. Give the dialog a return target.
+                  event.currentTarget.focus({ preventScroll: true });
+                  dialog.current?.showModal();
+                }}>
+                <Icon name="qr" size={17} />{hero.qr}
+              </button>
+              <dialog ref={dialog} aria-labelledby="qr-title" aria-describedby="qr-body"
+                className="qr-dialog" onClick={(event) => {
+                  if (event.target === dialog.current) dialog.current.close();
+                }}>
+                <div>
+                  <button type="button" className="round-control" aria-label={header.close} onClick={() => dialog.current?.close()}>
+                    <Icon name="close" />
+                  </button>
+                  <h2 id="qr-title" className="display">{hero.qrTitle}</h2>
+                  <p id="qr-body">{hero.qrBody}</p>
+                  <Image unoptimized src="/images/ios-qr.svg" alt={hero.qr} width={222} height={222} />
+                  <a href={APP_STORE_URL} className="action" data-analytics-click="app_store" data-analytics-section="qr">
+                    <Icon name="apple" />{hero.appStore}
+                  </a>
+                </div>
+              </dialog>
+              <noscript><style>{".qr-open { display: none !important }"}</style></noscript>
+            </>
+          )}
+        </div>
+      )}
     </div>
   );
 }

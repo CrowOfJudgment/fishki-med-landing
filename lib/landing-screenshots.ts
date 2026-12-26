@@ -1,14 +1,19 @@
-// Genuine user-supplied English app captures, shared by both landing locales.
+import type { SiteLocale } from "./site";
 export const SCREENSHOT_WIDTH = 1260;
 export const SCREENSHOT_HEIGHT = 2736;
 
+const landingPath = "/images/app-screenshots/landing";
+
+// Real iOS captures from the same study session in each language.
+export function studySession(locale: SiteLocale) {
+  return [
+    { src: `${landingPath}/review-${locale}.webp`, video: `${landingPath}/review-${locale}.mp4`, view: "recording" },
+    { src: `${landingPath}/deck-${locale}.webp`, view: "deck" },
+  ] as const;
+}
+
 export const LANDING_SCREENSHOTS = {
-  dailyStudy: [
-    {
-      src: "/images/app-screenshots/landing/daily-study.png",
-      view: "dailyStudy",
-    },
-  ],
+  dailyStudy: studySession("en"),
   editor: [
     {
       src: "/images/app-screenshots/landing/editor-current.webp",
@@ -39,30 +44,8 @@ export const LANDING_SCREENSHOTS = {
     },
   ],
   smartReview: [
-    {
-      src: "/images/app-screenshots/landing/smart-review-question.png",
-      view: "question",
-    },
-    {
-      src: "/images/app-screenshots/landing/smart-review-answer.png",
-      view: "answer",
-    },
-    {
-      src: "/images/app-screenshots/landing/smart-review-again.png",
-      view: "again",
-    },
-    {
-      src: "/images/app-screenshots/landing/smart-review-hard.png",
-      view: "hard",
-    },
-    {
-      src: "/images/app-screenshots/landing/smart-review-good.png",
-      view: "good",
-    },
-    {
-      src: "/images/app-screenshots/landing/smart-review-easy.png",
-      view: "easy",
-    },
+    { src: "/images/app-screenshots/landing/smart-review-current.webp", view: "question" },
+    { src: "/images/app-screenshots/landing/smart-review-swipe.webp", view: "swipe" },
   ],
 } as const;
 

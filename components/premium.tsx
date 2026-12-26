@@ -3,7 +3,8 @@
 import Link from "next/link";
 import { useLocale, useT } from "@/lib/i18n-context";
 import type { PricingRegion } from "@/lib/pricing-region";
-import { APP_STORE_URL, localizedPath, PLANS_PATH } from "@/lib/site";
+import Icon from "./ui/icon";
+import { ANDROID_SECTION, APP_STORE_URL, localizedPath, PLANS_PATH } from "@/lib/site";
 
 const appStorePrices = {
   pl: { currency: "PLN", monthly: 14.99, yearly: 129.99 },
@@ -11,7 +12,7 @@ const appStorePrices = {
   us: { currency: "USD", monthly: 5.99, yearly: 34.99 },
 } as const satisfies Record<PricingRegion, { currency: string; monthly: number; yearly: number }>;
 
-export default function Premium({ pricingRegion }: { pricingRegion: PricingRegion }) {
+export default function Premium({ pricingRegion, android }: { pricingRegion: PricingRegion; android: boolean }) {
   const t = useT();
   const locale = useLocale();
   const copy = t.premium;
@@ -19,41 +20,37 @@ export default function Premium({ pricingRegion }: { pricingRegion: PricingRegio
   const formatter = new Intl.NumberFormat(locale === "pl" ? "pl-PL" : "en-US", {
     style: "currency",
     currency: prices.currency,
+    minimumFractionDigits: 0,
   });
 
   return (
-    <section id="premium" className="scroll-mt-24 py-10 sm:py-16">
-      <div className="mx-auto max-w-6xl px-4 sm:px-6">
-        <h2 className="text-center text-2xl font-bold text-[#002838]">{copy.title}</h2>
-
-        <div className="mt-4 grid gap-4 sm:grid-cols-2">
-          <div className="rounded-[22px] border border-[#B9DDD5] bg-white p-[18px]">
-            <h3 className="text-lg font-bold text-[#002838]">Free</h3>
-            <p className="mt-1.5 text-sm leading-6 text-[#274D53]">{copy.summary.free}</p>
-          </div>
-          <div className="rounded-[22px] border border-[#E8D19C] bg-[#F7EAC8] p-[18px]">
-            <h3 className="text-lg font-bold text-[#805C16]">✦ Premium</h3>
-            <p className="mt-1.5 text-sm leading-6 text-[#002838]">{copy.summary.paid}</p>
-            <dl className="mt-4 grid w-full max-w-[18rem] grid-cols-2 gap-2 sm:gap-3">
-              <div className="rounded-2xl border border-[#E8D19C] bg-white/70 px-3 py-2.5">
-                <dt className="text-sm font-semibold">{copy.pricing.monthly}</dt>
-                <dd className="mt-1 font-semibold tabular-nums">{formatter.format(prices.monthly)}</dd>
-              </div>
-              <div className="rounded-2xl border border-[#E8D19C] bg-white/70 px-3 py-2.5">
-                <dt className="text-sm font-semibold">{copy.pricing.yearly}</dt>
-                <dd className="mt-1 font-semibold tabular-nums">{formatter.format(prices.yearly)}</dd>
-              </div>
-            </dl>
-          </div>
-        </div>
-
-        <div className="mt-5 flex flex-wrap items-center gap-x-5 gap-y-2">
-          <a href={APP_STORE_URL} data-analytics-click="app_store" data-analytics-section="premium"
-            className="inline-flex min-h-11 items-center rounded-full bg-[#0F766E] px-5 text-sm font-semibold text-white hover:bg-[#002838]">{t.hero.appStore}</a>
-          <Link href={localizedPath(PLANS_PATH, locale)} data-analytics-click="premium_navigation" data-analytics-section="premium"
-            className="inline-flex min-h-11 items-center text-sm font-semibold text-[#0F766E] underline underline-offset-2">{copy.comparePlans}</Link>
-          <Link href={localizedPath("/premium-terms", locale)} data-analytics-click="premium_terms" data-analytics-section="premium"
-            className="inline-flex min-h-11 items-center text-sm font-semibold text-[#0F766E] underline underline-offset-2">{t.footer.premiumTerms}</Link>
+    <section id="premium" className="wrap plans" aria-labelledby="plans-title">
+      <div>
+        <p className="eyebrow">{t.header.premium}</p>
+        <h2 id="plans-title" className="display">{copy.title}</h2>
+        <a href={android ? ANDROID_SECTION : APP_STORE_URL}
+          data-analytics-click={android ? "android_test" : "app_store"} data-analytics-section="premium" className="action">
+          <Icon name={android ? "android" : "apple"} />{android ? t.hero.android : t.hero.appStore}
+        </a>
+      </div>
+      <div className="plan-list">
+        <article>
+          <h3>Free <span>{formatter.format(0)}</span></h3>
+          <p>{copy.summary.free}</p>
+        </article>
+        <article>
+          <h3><span aria-hidden="true">✦</span> Premium</h3>
+          <p>{copy.summary.paid}</p>
+          <dl>
+            <div><dt>{copy.pricing.monthly}</dt><dd>{formatter.format(prices.monthly)}</dd></div>
+            <div><dt>{copy.pricing.yearly}</dt><dd>{formatter.format(prices.yearly)}</dd></div>
+          </dl>
+        </article>
+        <div className="plan-links">
+          <Link href={localizedPath(PLANS_PATH, locale)} data-analytics-click="premium_navigation"
+            data-analytics-section="premium">{copy.comparePlans} <Icon name="arrow" size={17} /></Link>
+          <Link href={localizedPath("/premium-terms", locale)} data-analytics-click="premium_terms"
+            data-analytics-section="premium">{t.footer.premiumTerms}</Link>
         </div>
       </div>
     </section>

@@ -1,31 +1,50 @@
-"use client";
-
+import Image from "next/image";
+import type { Messages } from "@/lib/i18n";
+import { LANDING_DETAILS, LANDING_SCREENSHOTS, SCREENSHOT_WIDTH, SCREENSHOT_HEIGHT } from "@/lib/landing-screenshots";
 import PlatformActions from "./platform-actions";
-import { useT } from "@/lib/i18n-context";
+import Icon from "./ui/icon";
 
-export default function HeroHome({ android }: { android: boolean }) {
-  const t = useT();
+const highlightIcons = ["imports", "review", "calendar", "offline"] as const;
 
+export default function HeroHome({ android, copy }: { android: boolean; copy: Messages["hero"] }) {
   return (
-    <section className="relative overflow-hidden scroll-mt-28 py-12 sm:py-16 lg:py-20">
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute inset-0 -z-10 bg-[radial-gradient(circle_at_12%_18%,rgba(185,221,213,0.65),transparent_30%),radial-gradient(circle_at_88%_22%,rgba(120,194,183,0.2),transparent_28%)]"
-      />
-      <div className="mx-auto max-w-6xl px-4 sm:px-6">
-        <div className="mx-auto max-w-5xl text-center">
-          <h1 className="mx-auto max-w-5xl font-display text-5xl font-semibold leading-[1.04] tracking-tight text-balance text-[#002838] sm:text-6xl lg:text-7xl">
-            {t.hero.title}
-          </h1>
-
-          <p className="mx-auto mt-6 max-w-3xl text-lg leading-8 text-[#274D53] sm:text-xl">
-            {t.hero.subtitle}
-          </p>
-
+    <section className="hero" aria-labelledby="hero-title">
+      <div className="wrap hero-grid">
+        <div className="hero-copy">
+          <p className="eyebrow"><Icon name="cards" size={19} />{copy.kicker}</p>
+          <h1 className="display" id="hero-title">{copy.title} <em>{copy.accent}</em></h1>
+          <p className="hero-intro">{copy.subtitle}</p>
           <PlatformActions android={android} />
-
-
         </div>
+
+        <div className="hero-art">
+          <div className="hero-ribbon">
+            <Image src="/images/fold.svg" alt="" fill unoptimized priority fetchPriority="high" />
+          </div>
+          <div className="device">
+            <Image src={LANDING_SCREENSHOTS.imageOcclusion[0].src}
+              alt={copy.screenAlt} width={SCREENSHOT_WIDTH} height={SCREENSHOT_HEIGHT}
+              loading="eager" fetchPriority="high" quality={90}
+              sizes="(min-width: 780px) 480px, 72vw" />
+          </div>
+          <div className="floating-screen decks">
+            <Image {...LANDING_DETAILS.decks} priority unoptimized alt="" />
+          </div>
+          <div className="floating-screen consistency">
+            <Image {...LANDING_DETAILS.consistency} priority unoptimized alt="" />
+          </div>
+        </div>
+      </div>
+
+      <div className="benefit-strip" id="why-fishki">
+        <ul className="wrap">
+          {copy.highlights.map(([name, text], index) => (
+            <li key={name} id={index === 3 ? "offline" : undefined}>
+              <Icon name={highlightIcons[index]} size={29} />
+              <div><strong>{name}</strong><span>{text}</span></div>
+            </li>
+          ))}
+        </ul>
       </div>
     </section>
   );

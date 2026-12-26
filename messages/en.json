@@ -8,87 +8,92 @@
     "how": "How it works",
     "faq": "FAQ",
     "navigation": "Main navigation",
-    "premium": "Premium",
-    "android": "Android testing"
+    "premium": "Plans",
+    "android": "Android testing",
+    "menu": "Menu",
+    "close": "Close",
+    "switchLanguage": "Przełącz na polski",
+    "skip": "Skip to content",
+    "ios": "Get for iOS",
+    "join": "Join testing"
   },
   "hero": {
-    "appStore": "Download on the App Store",
-    "android": "Join Android testing",
-    "title": "Study with flashcards. Review when it counts.",
-    "subtitle": "Make your own flashcards, import your materials and study at your own pace. Fishki helps you decide what to review and how to spread out your study before an exam.",
-    "iosAvailability": "iPhone · available on the App Store",
-    "androidAvailability": "Android · closed testing"
-  },
-  "problem": {
-    "badge": "Why Fishki",
-    "heading": "Everything you need to create, remember and prepare.",
-    "intro": "The simplicity of a modern flashcard app, the power of spaced repetition, and a study plan built around your exams.",
-    "tools": [
-      {
-        "name": "Create faster",
-        "text": "No complicated setup. Create flashcards with text, images and cloze deletion in a clean, focused editor."
-      },
-      {
-        "name": "Remember longer",
-        "text": "Smart FSRS scheduling helps you review cards at the right time, so you can spend less time repeating what you already know."
-      },
-      {
-        "name": "Prepare with a plan",
-        "text": "Set your exam date, choose your decks, and let Fishki organize your study workload around your deadline."
-      }
-    ]
-  },
-  "features": {
-    "offlineHighlight": {
-      "badge": "Offline-first",
-      "heading": "Study anywhere. Even without Wi-Fi.",
-      "text": "Study from flashcards saved on your device, even without a connection. When you’re back online, Fishki syncs changes across devices signed in to the same account."
-    }
+    "appStore": "Get it on the App Store",
+    "android": "Test on Android",
+    "title": "Study smarter.",
+    "subtitle": "Create flashcards or import them from Anki and Quizlet. Fishki shows you what to review today and plans your study time before exams.",
+    "androidAvailability": "Android · closed testing",
+    "kicker": "Smart flashcards",
+    "accent": "Remember longer.",
+    "free": "Start for free",
+    "qr": "QR code for iPhone",
+    "qrTitle": "Get Fishki on your iPhone",
+    "qrBody": "Scan with your iPhone camera to open Fishki on the App Store.",
+    "screenAlt": "Fishki editor with labels hidden and revealed on a diagram of the heart",
+    "highlights": [
+      [
+        "Unlimited imports",
+        "Anki, Quizlet, PDF and more"
+      ],
+      [
+        "Smart reviews",
+        "Timed by FSRS"
+      ],
+      [
+        "Exam planner",
+        "Daily study goals"
+      ],
+      [
+        "Offline study",
+        "Review on the go"
+      ]
+    ],
+    "closing": "Ready for your first card?"
   },
   "demo": {
-    "showcaseBadge": "How Fishki works",
-    "showcaseHeading": "See what real studying looks like in Fishki",
-    "showcaseIntro": "Explore the real Fishki app — from creating flashcards to daily reviews and exam planning.",
+    "showcaseBadge": "How it works",
+    "showcaseHeading": "Inside Fishki.",
+    "showcaseIntro": "Choose a feature to see how it works in Fishki.",
     "fixedScreens": [
       {
         "key": "dailyStudy",
         "number": "01",
-        "label": "Daily Study",
-        "title": "Your daily study, organized",
-        "description": "Open Fishki and see what needs your attention today."
+        "label": "Swipe to review",
+        "title": "How do you review new words?",
+        "description": "Tap a card to check the translation. Got the word right? Swipe to the right to rate your answer."
       },
       {
         "key": "editor",
         "number": "02",
-        "label": "Flashcard Editor",
-        "title": "Create flashcards without the hassle",
-        "description": "Build focused flashcards with text and images in a clean, simple editor."
+        "label": "Card editor",
+        "title": "Write a question and an answer",
+        "description": "Add a picture, star a card and choose which side you want to see first."
       },
       {
         "key": "cloze",
         "number": "03",
-        "label": "Cloze Deletion",
-        "title": "Turn notes into active recall",
-        "description": "Select a key phrase and turn it into a cloze without rewriting the same fact twice."
+        "label": "Fill in the blank",
+        "title": "Recall the missing word",
+        "description": "Hide part of a sentence. Try to fill in the blank before you reveal the answer."
       },
       {
         "key": "examPlanner",
         "number": "04",
-        "label": "Exam Planner",
-        "title": "Stay on track for every exam",
-        "description": "Choose your exam date and study material. Fishki helps organize your daily workload."
+        "label": "Exam planner",
+        "title": "Spread the work over several days",
+        "description": "Choose your decks and exam date. Fishki divides the work into daily sessions and adjusts as you progress."
       },
       {
         "key": "smartReview",
         "number": "05",
-        "label": "Smart Reviews",
-        "title": "Review what matters, when it matters",
-        "description": "Use smart FSRS scheduling to focus on the cards that need reviewing."
+        "label": "Smart reviews",
+        "title": "When will this card come back?",
+        "description": "FSRS uses your ratings to schedule each review. You’ll see difficult cards more often and get a longer break between cards you know well."
       },
       {
-        "label": "Image Occlusion",
-        "title": "Remember what you see",
-        "description": "Hide labels on maps, diagrams and other images, then reveal them as you study.",
+        "label": "Image occlusion",
+        "title": "Test yourself on a diagram",
+        "description": "Cover the labels on a diagram, map or photo. Recall the names and check them on the back of the card.",
         "key": "imageOcclusion",
         "number": "06"
       }
@@ -96,57 +101,27 @@
     "carouselControls": {
       "previous": "Previous screen",
       "next": "Next screen",
-      "goTo": "Go to screen",
       "pause": "Pause slideshow",
-      "play": "Resume slideshow"
+      "play": "Play slideshow",
+      "playVideo": "Play recording",
+      "pauseVideo": "Pause recording"
     },
     "screenshotViews": "Screen views",
     "screenshotViewLabels": {
-      "dailyStudy": "Daily Study",
       "editor": "Flashcard Editor",
       "question": "Question",
       "answer": "Answer",
       "calendar": "Calendar",
       "examDetails": "Exam details",
-      "again": "Again",
-      "hard": "Hard",
-      "good": "Good",
-      "easy": "Easy",
-      "imageOcclusion": "Image Occlusion"
-    }
-  },
-  "useCases": {
-    "badge": "Use cases",
-    "heading": "Turn any subject into something you can review",
-    "intro": "Combine text, gaps and images to make flashcards that fit what you’re learning.",
-    "items": [
-      {
-        "label": "Languages",
-        "title": "Remember vocabulary in context",
-        "text": "Hide a word in an example sentence and try to recall it before revealing the answer."
-      },
-      {
-        "label": "Anatomy",
-        "title": "Identify structures in illustrations",
-        "text": "Cover labels on a diagram and recall each name before revealing it."
-      },
-      {
-        "label": "Exams",
-        "title": "Spread the work across days",
-        "text": "Assign decks to a deadline and check what’s on your study plan today."
-      }
-    ]
-  },
-  "proof": {
-    "badge": "BUILT WITH MEDICAL STUDENTS",
-    "heading": "Shaped by feedback from medical students.",
-    "description": "We spoke with medical students about what slows down their studying. Their feedback helped shape Fishki’s approach to flashcard creation, smart reviews and offline learning.",
-    "facts": [
-      "Medical student feedback"
-    ]
+      "imageOcclusion": "Image Occlusion",
+      "swipe": "Swipe to rate",
+      "recording": "iOS recording",
+      "deck": "Vocabulary deck"
+    },
+    "recordingAlt": "Fishki review on an iPhone. Tapping the card with “Buenos días” reveals “Good morning”. A swipe to the right rates the card “Good” and shows the next word."
   },
   "footer": {
-    "tagline": "Flashcards, smart review and a study planner in one app.",
+    "tagline": "Flashcards for daily study and exam prep, shaped by feedback from medical students.",
     "product": "Product",
     "how": "How it works",
     "terms": "Terms of use",
@@ -155,9 +130,8 @@
     "deleteAccount": "Delete account",
     "premiumTerms": "Fishki Premium Purchase and Subscription Terms",
     "android": "Android testing",
-    "analytics": "Interaction analytics",
-    "analyticsOn": "on",
-    "analyticsOff": "off"
+    "legal": "Legal",
+    "help": "Help & safety"
   },
   "deleteAccount": {
     "badge": "Account and data",
@@ -532,29 +506,15 @@
     ],
     "archiveNotice": "Archived document. Preorder sales have ended. The text below preserves the previous terms and is not a current offer. Ending sales does not change the rights of existing purchasers."
   },
-  "examPlanning": {
-    "badge": "SMART EXAM PLANNING",
-    "heading": "A smarter way to prepare for exams.",
-    "intro": "Tell Fishki when your exam is and which decks you need to master. Get a daily study plan that adapts as you make progress.",
-    "steps": [
-      {
-        "title": "Choose your exam date",
-        "text": "Set the deadline you’re working toward."
-      },
-      {
-        "title": "Select your decks",
-        "text": "Choose the material you need to study."
-      },
-      {
-        "title": "Follow your daily plan",
-        "text": "See what to learn and review each day."
-      }
-    ],
-    "screenshotAlt": "Today’s plan is complete. Fishki shows daily progress and the events included in the plan."
-  },
   "faq": {
     "title": "Frequently asked questions",
     "items": [
+      {
+        "question": "Can I use Fishki for free?",
+        "answer": "Yes. Make cards, import materials and hide labels on images for free, with no limit on the number of cards or imports. Offline study, sync and smart reviews are also free.",
+        "link": "",
+        "label": ""
+      },
       {
         "question": "Can I get Fishki on iPhone?",
         "answer": "Yes. Download Fishki from the App Store on an iPhone running iOS 16.4 or later.",
@@ -563,37 +523,13 @@
       },
       {
         "question": "Is Fishki available on Android?",
-        "answer": "The Android app is available through closed testing on Google Play. A public download is not available yet.",
+        "answer": "Fishki is in closed testing on Google Play. Apply with your Google Play email address. If you’re accepted, we’ll email you installation instructions.",
         "link": "android",
         "label": "Apply for Android testing"
       },
       {
-        "question": "How do I join Android testing?",
-        "answer": "Enter the email address of the Google Account you use with Google Play. If you’re given access, we’ll email you installation instructions.",
-        "link": "android",
-        "label": "Go to the signup form"
-      },
-      {
-        "question": "Can I use Fishki for free?",
-        "answer": "Yes. The Free plan includes flashcard creation, Quick Study, Smart Review, offline study and sync.",
-        "link": "",
-        "label": ""
-      },
-      {
-        "question": "What’s the difference between Free and Premium?",
-        "answer": "Premium removes the quotas for planner events, image occlusion cards and the imports listed in the plan comparison. It also unlocks advanced statistics and larger file imports.",
-        "link": "premium",
-        "label": "Compare plans"
-      },
-      {
-        "question": "How do I subscribe, cancel or restore Premium?",
-        "answer": "In Fishki, open Profile → Fishki Premium and choose a monthly or yearly subscription. Turn off renewal in Apple’s subscription settings. To restore access, choose “Restore purchases” while using the Fishki account and Apple Account associated with the original purchase.",
-        "link": "terms",
-        "label": "Purchase and subscription terms"
-      },
-      {
-        "question": "Do my flashcards sync across devices?",
-        "answer": "Yes. Sign in to the same Fishki account on both devices. Syncing cards and progress requires an internet connection.",
+        "question": "Can I import my existing flashcards?",
+        "answer": "Yes. Fishki supports imports from Anki and Quizlet and from CSV and TSV files. You can also create flashcards from supported PDF, Word and Excel files.",
         "link": "",
         "label": ""
       },
@@ -604,10 +540,22 @@
         "label": ""
       },
       {
-        "question": "Can I import my existing flashcards?",
-        "answer": "Yes. Fishki supports imports from Anki and Quizlet and from CSV and TSV files. You can also create flashcards from supported PDF, Word and Excel files.",
+        "question": "Do my flashcards sync across devices?",
+        "answer": "Yes. Sign in to the same Fishki account on both devices. Syncing cards and progress requires an internet connection.",
         "link": "",
         "label": ""
+      },
+      {
+        "question": "What’s the difference between Free and Premium?",
+        "answer": "Free includes one planner event. Premium lets you plan multiple exams at once and adds advanced statistics, review forecasts and exam readiness.",
+        "link": "premium",
+        "label": "Compare plans"
+      },
+      {
+        "question": "How do I subscribe, cancel or restore Premium?",
+        "answer": "In Fishki, open Profile → Fishki Premium and choose a monthly or yearly subscription. Turn off renewal in Apple’s subscription settings. To restore access, choose “Restore purchases” while using the Fishki account and Apple Account associated with the original purchase.",
+        "link": "terms",
+        "label": "Purchase and subscription terms"
       },
       {
         "question": "How do I delete my account and data?",
@@ -624,13 +572,13 @@
     ]
   },
   "premium": {
-    "title": "Find your plan",
-    "description": "Complete study in Free. More freedom in ✦ Premium.",
+    "title": "Start for free.",
+    "description": "Compare free study in Fishki with the additional exam plans and statistics in Premium.",
     "comparePlans": "Compare plans",
     "back": "Back",
     "summary": {
-      "free": "Create unlimited flashcards and decks, study offline, and use FSRS reviews and basic statistics.",
-      "paid": "Plan multiple exams, use unlimited Image Occlusion and imports, and track your progress with advanced statistics."
+      "free": "Create cards, import decks and hide image labels without limits. Get FSRS reviews, offline study and one planner event.",
+      "paid": "Plan several exams at once. See upcoming review loads, exam readiness and detailed statistics."
     },
     "feature": "Feature",
     "fullAccess": "Full access",
@@ -647,7 +595,7 @@
           ["Today’s study", "Full access", "Full access"],
           ["Quick Mode and Intelligent Mode", "Full access", "Full access"],
           ["Offline", "Full access", "Full access"],
-          ["CSV / TXT imports", "Unlimited", "Unlimited"],
+          ["CSV / TXT / TSV imports", "Unlimited", "Unlimited"],
           ["Basic statistics", "Full access", "Full access"]
         ]
       },
@@ -659,14 +607,14 @@
         ]
       },
       {
-        "title": "Faster creation",
+        "title": "Imports and images",
         "rows": [
-          ["Image Occlusion", "20 free cards", "Unlimited"],
-          ["Anki / Quizlet imports", "2 free imports", "Unlimited"],
-          ["PDF / DOCX / XLSX imports", "3 free imports", "Unlimited"],
-          ["Anki files", "Up to 25 MB", "Up to 100 MB"],
-          ["PDF / DOCX", "Up to 10 MB", "Up to 25 MB"],
-          ["XLSX", "Up to 10 MB", "Up to 15 MB"]
+          ["Image Occlusion", "Unlimited", "Unlimited"],
+          ["Anki / Quizlet imports", "Unlimited", "Unlimited"],
+          ["PDF / DOCX / XLSX imports", "Unlimited", "Unlimited"],
+          ["Anki files", "Up to 100 MB", "Up to 100 MB"],
+          ["PDF / DOCX", "Up to 25 MB", "Up to 25 MB"],
+          ["XLSX", "Up to 15 MB", "Up to 15 MB"]
         ]
       },
       {
@@ -684,14 +632,10 @@
     }
   },
   "androidTesting": {
-    "title": "Join Fishki testing on Android",
-    "description": "Fishki for Android is available through closed testing on Google Play. We’re looking for people to try the app and share their feedback.",
-    "benefits": [
-      "Get early access to the Android app.",
-      "Report bugs and help shape what we improve in future versions."
-    ],
-    "emailLabel": "Email address",
-    "emailHint": "Use the email address of the Google Account you use in Google Play on your test device.",
+    "title": "Test Fishki on Android.",
+    "description": "Try Fishki before its public release on Google Play. Your feedback will help us improve the Android app.",
+    "emailLabel": "Google Play email",
+    "emailHint": "Use the email address you sign in to Google Play with.",
     "privacyNote": "We’ll use your email address to process your application and contact you about the test.",
     "privacyLink": "Privacy Policy",
     "submit": "Apply for testing",
@@ -700,21 +644,17 @@
     "nextSteps": "If you’re granted access, we’ll email you instructions.",
     "invalid": "Enter a valid email address.",
     "error": "We couldn’t save your application. Try again or email",
-    "noScript": "To apply without JavaScript, email"
+    "noScript": "To apply without JavaScript, email",
+    "invitation": "If you’re accepted, we’ll email you instructions to install the app.",
+    "placeholder": "you@example.com"
   },
   "screenshotDetails": {
-    "setup": {
-      "title": "Choose what and how to study",
-      "description": "Pick a deck and start with Quick Study or let Smart Review schedule your reviews. Study all cards or focus on starred or difficult ones.",
-      "decks": "Decks ready to study",
-      "studyMode": "Study mode and flashcard order settings"
-    },
-    "statistics": {
-      "title": "See how your studying is going",
-      "description": "Track your learning progress and study habits. Compare your results in both study modes and see which cards need attention.",
-      "effectiveness": "Study effectiveness in both modes",
-      "memory": "Flashcard memory status",
-      "consistency": "Study consistency calendar"
-    }
+    "title": "From plan to progress.",
+    "tabs": [
+      ["Today’s plan", "Know when you’re done for the day. See how many cards you have left and which exam they’ll help you prepare for.", "Completed study plan with new cards and reviews"],
+      ["Study mode", "Pick a quick session before class or use spaced repetition. You can also focus on just the cards you find difficult.", "Study mode and card order settings"],
+      ["Results", "Compare how many answers you remember in Quick Study and Smart Review.", "Study effectiveness in both modes with sample data"],
+      ["Memory", "See which cards you remember well and which ones might need another look.", "Memory status of flashcards with sample data"]
+    ]
   }
 }

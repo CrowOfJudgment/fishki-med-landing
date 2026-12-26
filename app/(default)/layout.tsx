@@ -11,8 +11,8 @@ export default async function DefaultLayout({
   return (
     <>
       <Header android={android} />
-      <main className="grow pt-16 sm:pt-24 lg:pt-28">{children}</main>
-      <Footer border={true} />
+      <main id="main" className="grow">{children}</main>
+      <Footer />
     </>
   );
 }

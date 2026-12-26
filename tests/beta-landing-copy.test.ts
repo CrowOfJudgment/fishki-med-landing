@@ -2,12 +2,13 @@ import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import test from "node:test";
 import { getPricingRegion } from "../lib/pricing-region.ts";
-import { languageAlternates, preferredLocale } from "../lib/site.ts";
+import { analyticsUrl, languageAlternates, preferredLocale } from "../lib/site.ts";
 import {
   LANDING_DETAILS,
   LANDING_SCREENSHOTS,
   SCREENSHOT_WIDTH,
   SCREENSHOT_HEIGHT,
+  studySession,
 } from "../lib/landing-screenshots.ts";
 
 test("Premium pricing follows the detected country and always has a currency", () => {
@@ -30,12 +31,14 @@ test("public pages offer stable locale URLs with automatic language at the entry
 });
 
 type LandingMessages = {
-  hero: { iosAvailability: string; androidAvailability: string };
+  hero: { appStore: string; android: string; androidAvailability: string };
   demo: {
     showcaseIntro: string;
     fixedScreens: Array<{ key: string; label: string; title: string; description: string }>;
   };
   faq: { items: Array<{ question: string; answer: string }> };
+  premium: { sections: { rows: string[][] }[] };
+  footer: Record<string, string>;
 };
 
 function messages(locale: "pl" | "en") {
@@ -50,9 +53,22 @@ function messages(locale: "pl" | "en") {
 test("hero communicates public iOS availability and closed Android testing", () => {
   for (const locale of ["en", "pl"] as const) {
     const { hero } = messages(locale);
-    assert.match(hero.iosAvailability, /App Store/);
+    assert.match(hero.appStore, /App Store/);
+    assert.match(hero.android, /Android/);
     assert.match(hero.androidAvailability, /closed testing|testy zamknięte/);
     assert.doesNotMatch(JSON.stringify(hero), /preorder|waitlist|lista oczekujących|beta/i);
+  }
+});
+
+test("interaction measurement uses public paths without form data, callback links or URL parameters", () => {
+  const origin = "https://example.test";
+  assert.equal(analyticsUrl("/pl?email=a@b.test#android-testing", origin), origin + "/pl");
+  assert.equal(analyticsUrl("/en/plans?from=faq", origin), origin + "/en/plans");
+  for (const path of ["/auth/confirmed", "/en/auth/confirmed?code=abc", "/pl/preorder/thank-you", "/api/android-testers", "https://other.test/pl"]) {
+    assert.equal(analyticsUrl(path, origin), null);
+  }
+  for (const locale of ["en", "pl"] as const) {
+    assert.ok(!Object.keys(messages(locale).footer).some((key) => key.startsWith("analytics")));
   }
 });
 
@@ -168,7 +184,7 @@ test("carousel contains only full iPhone screens, with detail crops outside it",
   assert.doesNotMatch(showcase, /storeArtwork|storeScreens|LANDING_DETAILS/);
 });
 
-test("screenshots use one large automatically advancing carousel", () => {
+test("the carousel supports swipe, pause, reduced motion and a full video before advancing", () => {
   const showcaseSection = readFileSync(
     new URL("../components/product-showcase-section.tsx", import.meta.url),
     "utf8",
@@ -178,14 +194,53 @@ test("screenshots use one large automatically advancing carousel", () => {
   assert.match(showcaseSection, /setInterval/);
   assert.match(showcaseSection, /SWIPE_THRESHOLD_PX = 48/);
   assert.match(showcaseSection, /aria-roledescription="carousel"/);
-  assert.match(showcaseSection, /max-w-\[27rem\]/);
-  assert.match(showcaseSection, /rounded-\[4\.5rem\]/);
-  assert.match(showcaseSection, /border-\[10px\]/);
-  assert.match(showcaseSection, /rounded-\[3\.75rem\]/);
+  assert.match(showcaseSection, /IntersectionObserver/);
+  assert.match(showcaseSection, /onEnded=/);
+  assert.match(showcaseSection, /muted playsInline preload="none"/);
   assert.match(showcaseSection, /prefers-reduced-motion/);
   assert.match(showcaseSection, /controls\.pause/);
   assert.doesNotMatch(showcaseSection, /xl:grid-cols-5|lg:grid-cols-3/);
 });
+
+for (const locale of ["pl", "en"] as const) {
+  test(`${locale} includes a localized iOS session and its original full-screen captures`, () => {
+    const captures = studySession(locale);
+    for (const { src } of captures) {
+      assert.ok(src.endsWith(`-${locale}.webp`));
+      assert.deepEqual(screenshotDimensions(src), [SCREENSHOT_WIDTH, SCREENSHOT_HEIGHT]);
+    }
+    const { video } = captures[0];
+    assert.ok(video.endsWith(`-${locale}.mp4`));
+    const file = readFileSync(new URL(`../public${video}`, import.meta.url));
+    assert.equal(file.toString("ascii", 4, 8), "ftyp");
+    assert.ok(file.indexOf("moov") < file.indexOf("mdat"));
+    assert.ok(file.includes("avc1"));
+    assert.ok(!file.includes("soun"));
+  });
+
+  test(`${locale} free study includes unlimited imports and image occlusion`, () => {
+    const copy = messages(locale);
+    const rows = copy.premium.sections.flatMap((group) => group.rows);
+    const unlimited = locale === "pl" ? "Bez limitu" : "Unlimited";
+    for (const name of [/Anki \/ Quizlet/, /PDF \/ DOCX \/ XLSX/, /CSV \/ TXT/, /Maskowanie obrazu|Image Occlusion/]) {
+      assert.deepEqual(rows.find(([label]) => name.test(label))?.slice(1), [unlimited, unlimited]);
+    }
+    for (const [, free, paid] of rows.filter(([, value]) => value.includes(" MB"))) {
+      assert.equal(free, paid);
+    }
+    assert.doesNotMatch(JSON.stringify(copy.faq), /import quotas|limity liczby.*importów/i);
+  });
+
+  test(`${locale} current terms reflect the same free imports and image occlusion as the comparison`, () => {
+    const documents = JSON.parse(readFileSync(new URL(`../messages/legal-${locale}.json`, import.meta.url), "utf8"));
+    for (const document of [documents.terms, documents.premiumTerms]) {
+      const text = JSON.stringify(document.sections);
+      assert.match(text, /liczba importów i fiszek z maskowaniem obrazu jest nieograniczona|unlimited imports and image occlusion cards/i);
+      assert.doesNotMatch(text, /zwiększa limity rozmiaru|raises file size limits|planera, maskowania|planning, image occlusion/i);
+    }
+    assert.match(JSON.stringify(documents.premiumTerms.sections), /takie same limity rozmiaru plików|same supported file formats and file size limits/i);
+  });
+}
 
 test("screenshot documentation covers the supplied real app flows", () => {
   const plan = readFileSync(
@@ -193,7 +248,7 @@ test("screenshot documentation covers the supplied real app flows", () => {
     "utf8",
   );
   assert.match(plan, /wyłącznie zrzuty.*działającej aplikacji/is);
-  const images = [...Object.values(LANDING_SCREENSHOTS).flat(), ...Object.values(LANDING_DETAILS)];
+  const images = [...Object.values(LANDING_SCREENSHOTS).flat(), ...studySession("pl"), ...Object.values(LANDING_DETAILS)];
   for (const { src } of images) assert.ok(plan.includes(src.split("/").at(-1)!));
 });
 
@@ -284,5 +339,20 @@ test("retired preorder preserves original contracts and removes purchase surface
   for (const file of ["app/(default)/page.tsx", "components/hero-home.tsx", "components/product-showcase-section.tsx", "components/ui/header.tsx"]) {
     const source = readFileSync(new URL(`../${file}`, import.meta.url), "utf8");
     assert.doesNotMatch(source, /href=["']#preorder|href: ["']\/#preorder|<Preorder/);
+  }
+});
+
+test("group privacy and reporting guidance are available in both languages", () => {
+  for (const locale of ["pl", "en"]) {
+    const documents = JSON.parse(readFileSync(new URL(`../messages/legal-${locale}.json`, import.meta.url), "utf8"));
+    const safety = JSON.stringify(documents.safety);
+    const privacy = JSON.stringify(documents.privacy);
+    assert.match(safety, /support@fishki-med\.com/);
+    assert.match(safety, /nie musisz podawać tych danych|may omit these details/);
+    assert.match(safety, /dokładne i kompletne|accurate and complete/);
+    assert.match(privacy, /zachować kopię fiszek|keep a copy of your flashcards/);
+    assert.match(privacy, /wyłącznie zgłoszone treści|only reported content/);
+    assert.doesNotMatch(safety + privacy, /\bOCR\b|manual review before sharing|ręczną ocenę przed udostępnieniem/i);
+    assert.match(documents.terms.lastUpdated, /2026-12-25\.1/);
   }
 });
