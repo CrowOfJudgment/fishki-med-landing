@@ -28,7 +28,7 @@ export async function generateMetadata(): Promise<Metadata> {
   const canonical = localizedPath(path, locale);
   const index = indexedPaths.some((entry) => entry === path);
   const image = {
-    url: `/images/fishki-share-${locale}.jpg`,
+    url: `/images/fishki-share-${locale}.jpg?v=1.0.6`,
     width: 1200,
     height: 630,
     alt: `Fishki – ${t.hero.title} ${t.hero.accent} ${t.header.ios} · ${t.header.android}`,

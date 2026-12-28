@@ -1,7 +1,7 @@
 import type { SiteLocale } from "./site";
 
-export const SCREENSHOT_WIDTH = 1260;
-export const SCREENSHOT_HEIGHT = 2736;
+export const SCREENSHOT_WIDTH = 1320;
+export const SCREENSHOT_HEIGHT = 2868;
 const directory = "/images/app-screenshots/landing";
 
 export const tourKeys = ["plan", "import", "mask", "review", "groups"] as const;
@@ -19,9 +19,9 @@ export function captures(locale: SiteLocale) {
 
   return {
     editor: asset("editor", SCREENSHOT_WIDTH, SCREENSHOT_HEIGHT),
-    decks: asset("decks", 1140, 591),
-    today: asset("today", 1140, 426),
-    progress: asset("progress", 1164, 622),
-    session: asset("session", 1164, 738),
+    decks: asset("decks", 1320, 1020),
+    today: asset("today", 1224, 582),
+    progress: asset("progress", 1224, 568),
+    session: asset("session", 1320, 1042),
   };
 }

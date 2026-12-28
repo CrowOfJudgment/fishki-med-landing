@@ -201,6 +201,14 @@ for (const locale of ["pl", "en"] as const) {
       assert.ok(file.indexOf("moov") > 0 && file.indexOf("moov") < file.indexOf("mdat"), video);
       assert.ok(file.includes("avc1"));
       assert.ok(!file.includes("soun"));
+      // The final two 16.16 fields of the video track header are its display dimensions.
+      const header = file.indexOf("tkhd");
+      assert.ok(header > 4 && header < file.indexOf("mdat"), video);
+      const end = header - 4 + file.readUInt32BE(header - 4);
+      const width = file.readUInt32BE(end - 8) / 65536;
+      const height = file.readUInt32BE(end - 4) / 65536;
+      assert.ok(width > 0 && height > 0, video);
+      assert.equal(width * SCREENSHOT_HEIGHT, height * SCREENSHOT_WIDTH, video);
     }
   });
 

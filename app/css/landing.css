@@ -260,7 +260,7 @@ html { scroll-padding-top: var(--nav-height); }
   z-index: -1;
 }
 .device::after { left: auto; right: -.7%; top: 31%; height: 13%; border-radius: 0 3px 3px 0; box-shadow: none; }
-.device :is(img, video) { width: 100%; height: auto; aspect-ratio: 1260/2736; object-fit: cover; border-radius: 13.8% / 6.35%; }
+.device :is(img, video) { width: 100%; height: auto; aspect-ratio: 1320 / 2868; border-radius: 13.8% / 6.35%; }
 .hero-art .device {
   position: absolute;
   width: 47%;
@@ -277,7 +277,7 @@ html { scroll-padding-top: var(--nav-height); }
   border: 1px solid #fff;
 }
 .floating-screen img { width: 100%; height: auto; }
-.decks { width: 39%; top: 13%; right: -5%; transform: rotate(5deg); }
+.decks { width: 39%; top: 6%; right: -5%; border-radius: 8% / 10%; transform: rotate(5deg); }
 .daily { width: 43%; top: 73%; left: -2%; transform: rotate(-6deg); }
 @media (prefers-reduced-motion: no-preference) {
   .hero-art { animation: settle .76s cubic-bezier(.15,.64,.33,1); }
@@ -536,7 +536,7 @@ html { scroll-padding-top: var(--nav-height); }
   width: 78%;
   transform: rotate(4deg);
   border: 5px solid white;
-  border-radius: 6% / 10%;
+  border-radius: 6% / 7.6%;
 }
 @media (prefers-reduced-motion: no-preference) {
   .tour-option p, .showcase-stage video { animation: reveal-screen .32s ease-out; }

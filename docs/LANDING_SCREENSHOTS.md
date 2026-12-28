@@ -4,11 +4,11 @@ Strona pokazuje wyłącznie zrzuty i nagrania z działającej aplikacji Fishki n
 
 ## Źródło
 
-Na osobnym symulatorze iPhone Air z iOS 27 uruchomiono lokalną aplikację Fishki Test z pakietem JavaScript z `fishki-app`, gałąź `develop`, wersja `f12e467`. Jako bazę natywną wykorzystano lokalną kompilację symulatorową Fishki Test 1.0.4 (6).
+28 grudnia 2026 r. na osobnym symulatorze iPhone 17 Pro Max z iOS 27 uruchomiono lokalną kompilację Fishki Test 1.0.6. Źródłem interfejsu była lokalna wersja `fishki-app` z gałęzi `develop` z bieżącymi zmianami na bazie `61b2e1b`.
 
-Talie, terminy i postęp są przykładowe. Na symulatorze zapisano talie biologiczne i fiszkę z przygotowanym do tego ćwiczenia rysunkiem komórki. Plan egzaminu z biologii obejmuje 48 i 34 fiszki z dwóch talii. W dniu nagrania aplikacja wybrała 9 powtórek i 6 nowych fiszek. Talię hiszpańską zaimportowano ze schowka.
+Talie, terminy i postęp są przykładowe. Plan do egzaminu za 12 dni obejmuje 82 fiszki z biologii komórki i genetyki. Dzisiejsza sesja obejmuje 9 powtórek i 6 nowych fiszek. Zajmuje około 5 minut. W edytorze i powtórkach wykorzystano schemat komórki z materiałów Fishki oraz ilustracje jeziora z aplikacji.
 
-Tylko w scenie Grup tymczasowa wersja symulatorowa dostarczała przykładowy profil, talie i wydarzenia z pamięci zamiast z serwera. Widoki, gesty i przejścia pochodzą z aplikacji. Nagranie prezentuje interfejs. Nie sprawdza synchronizacji między kontami.
+W tymczasowej wersji aplikacji dostarczono lokalne dane planu, grupy i listę ośmiu zwrotów do importu ze schowka. Ekrany, gesty, podgląd importu i zapis talii pochodzą z aplikacji. Nagrania prezentują interfejs. Nie sprawdzają synchronizacji między kontami ani uprawnień systemowego schowka.
 
 ## Ekrany i nagrania
 
@@ -25,7 +25,7 @@ Tylko w scenie Grup tymczasowa wersja symulatorowa dostarczała przykładowy pro
 | Szybka nauka i ocena gestem | `review-pl.webp`, `review-pl.mp4` | `review-en.webp`, `review-en.mp4` |
 | Grupa, talie i wspólne wydarzenia | `groups-pl.webp`, `groups-pl.mp4` | `groups-en.webp`, `groups-en.mp4` |
 
-Pełne ekrany WebP mają 1260 × 2736 px. Każde nagranie ma swój zrzut początkowy. Klipy MP4 wykorzystują H.264, 700 × 1520 px, 30 klatek na sekundę i nie zawierają audio. Pokaz odtwarza widoczny klip do końca, po czym przechodzi do następnego. Przy ograniczeniu ruchu odtwarzanie wymaga naciśnięcia przycisku.
+Pełne ekrany WebP mają 1320 × 2868 px. Obrazy startowe pochodzą z pierwszych klatek filmów. Klipy MP4 wykorzystują H.264, mają 660 × 1434 px i 30 klatek na sekundę oraz nie zawierają audio. Pokaz odtwarza widoczny klip do końca, po czym przechodzi do następnego. Przy ograniczeniu ruchu odtwarzanie wymaga naciśnięcia przycisku.
 
 Kod w `public/images/ios-qr.svg` prowadzi bezpośrednio do `APP_STORE_URL` z `lib/site.ts`. Po zmianie adresu aplikacji trzeba wygenerować go ponownie.
 
